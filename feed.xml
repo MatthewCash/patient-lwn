@@ -8,11 +8,46 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Tue, 01 Dec 2026 10:53:33 +0000</pubDate>
-        <lastBuildDate>Tue, 1 Dec 2026 11:50:32 +0000</lastBuildDate>
+        <pubDate>Wed, 02 Dec 2026 09:30:18 +0000</pubDate>
+        <lastBuildDate>Wed, 2 Dec 2026 10:10:46 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
+        <item>
+            <title>Final 5.x stable kernels</title>
+            <link>https://lwn.net/Articles/1110634/</link>
+            <description><![CDATA[<p>Greg Kroah-Hartman has announced the release of the <a
+href="https://lwn.net/Articles/1110635/">5.15.227</a> and <a
+href="https://lwn.net/Articles/1110636/">5.10.276</a> kernels. These are the last releases for
+the 5.15.x and 5.10.x series, they are now at their end of life. Users are
+advised to move to a newer kernel series.
+<p>
+In fact, they are <a
+href="https://git.kernel.org/pub/scm/docs/kernel/website.git/commit/?id=88ab2aae5c0a747cc7cc5277466a24a99368e3d1">strongly
+advised</a> to do so:
+<p>
+<blockquote class="bq">
+	For some "proof" for why no one should be using these trees anymore, as
+	of this moment in time, the last 5.15.y and 5.10.y kernel releases still
+	have the following numbers of unfixed CVEs in their tree:
+	<blockquote>
+	Total Vulnerable CVEs in 5.10.276 : 2366<br>
+	Total Vulnerable CVEs in 5.15.227 : 2264
+	</blockquote>
+	that number will only just increase now over time.
+</blockquote>]]></description>
+            <guid>https://lwn.net/Articles/1110634/</guid>
+            <pubDate>Tue, 01 Dec 2026 13:25:49 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
+        <item>
+            <title>Security updates for Tuesday</title>
+            <link>https://lwn.net/Articles/1110805/</link>
+            <description><![CDATA[Security updates have been issued by <b>AlmaLinux</b> (edk2, git, gpgme, libreswan, mariadb11.8, mysql8.4, mysql:8.4, nodejs22, nodejs24, nodejs26, opentelemetry-collector, python-urwid, sqlite, and tomcat), <b>Debian</b> (hsqldb1.8.0, imagemagick, libapache2-mod-perl2, libreoffice, opensaml, pdns, poetry, shibboleth-sp, and wordpress), <b>Fedora</b> (coturn, mariadb12.3, perl-JSON-XS, perl-libnet, perl-Mail-SPF, perl-Net-DNS, python-pillow, python3.15, tuned, and xen), <b>Mageia</b> (brotli, git, mariadb, net-snmp, packages, python-pillow, rclone, roundcubemail, rply, and virtualbox-kvm, kmod-virtualbox, virtualbox), <b>Oracle</b> (emacs, git, gpgme, grafana, kernel, krb5, nodejs24, python-urwid, python3.12, sqlite, tomcat, and xorg-x11-server), <b>Red Hat</b> (freerdp, nodejs24, nodejs26, nodejs:24, and nodejs:26), <b>SUSE</b> (bson-devel, bubblewrap, flatpak, eog, java-11-openj9, java-17-openj9, java-21-openj9, java-25-openj9, krb5, krb5-mini, libevent, libinih-devel-63, libQt6HttpServer6, libtirpc, libyang, podman, proftpd, python3-libmount, util-linux, util-linux-systemd, python313-autobahn, python313-tornado6, spice, unbound, util-linux, and xwayland), and <b>Ubuntu</b> (activemq, aom, apache-log4j2, awstats, ca-certificates, caddy, courier-authlib, cyrus-sasl2, e2guardian, eglibc, glibc, exim4, firebird3.0, fluidsynth, gdal, gdcm, golang-glog, grpc, gsasl, hyperkitty, icu, inkscape, isync, jackson-core, leptonlib, libcommons-fileupload-java, libdbi-perl, libevent, libgetdata, libowasp-esapi-java, libspring-java, libssh2, libyaml-syck-perl, lightdm, mat2, mbedtls, mutt, mydumper, nagios4, nasm, nbconvert, network-manager-iodine, node-loader-utils, node-shell-quote, ntfs-3g, octavia, openrazer, pam, php-horde-turba, phppgadmin, powerline-gitstatus, puredata, python-flask-httpauth, python-pip, python3.12, qt6-base, qt6-5compat, qtbase-opensource-src, qtsvg-opensource-src, request-tracker4, ros-actionlib, rsync, rsyslog, ruby-git, ruby-json, ruby-oauth2, ruby-saml, slang2, tcpflow, tesseract, vlc, xmlbeans, zaqar, zip, and znc).]]></description>
+            <guid>https://lwn.net/Articles/1110805/</guid>
+            <pubDate>Tue, 01 Dec 2026 13:29:04 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
         <item>
             <title>openSUSE 2026 board election results</title>
             <link>https://lwn.net/Articles/1110329/</link>
@@ -268,34 +303,6 @@ he richly deserved.]]></description>
             <guid>https://lwn.net/Articles/1109691/</guid>
             <pubDate>Wed, 25 Nov 2026 18:16:51 +0000</pubDate>
             <dc:creator>corbet</dc:creator>
-        </item>
-        <item>
-            <title>Security updates for Tuesday</title>
-            <link>https://lwn.net/Articles/1109472/</link>
-            <description><![CDATA[Security updates have been issued by <b>AlmaLinux</b> (aspell, curl, fence-agents, flatpak, flatpak-builder, freerdp, git-lfs, golang, grafana, grafana-pcp, gstreamer1-plugins-good, kernel, kernel-rt, libgsf, liblerc, mutter, netpbm, nodejs26, openssh, patch, perl-CGI, php, php:8.2, php:8.3, php:8.4, podman, python-oauthlib, python36:3.6, qt6-qtbase, rsync, ruby, ruby4.0, skopeo, sqlite, virt:rhel and virt-devel:rhel, wayland, webkit2gtk3, and xdg-desktop-portal), <b>Debian</b> (chromium, mediawiki, pymongo, and radsecproxy), <b>Fedora</b> (c-ares, clamav, libmodulemd, mimedefang, mycli, poppler, sqlite, tpm2-tss, xfsprogs, and xorg-x11-server-Xwayland), <b>Gentoo</b> (GPGME and GPL Ghostscript), <b>Oracle</b> (bind, bind9.18, cifs-utils, cockpit-files, cockpit-machines, curl, dovecot, edk2, expat, fence-agents, firefox, freerdp, gfs2-utils, grafana-pcp, java-1.8.0-openjdk, kernel, libgsf, librabbitmq, mingw-expat, netpbm, nginx, nodejs:26, openssh, perl-URI, php8.4, python-oauthlib, python3.9, qt5-qtbase, skopeo, sos, thunderbird, and xdg-desktop-portal), <b>Red Hat</b> (curl, libevent, libvirt, mariadb-connector-c, php8.4, php:8.2, python, python3, python3.11, python3.9, sssd, and thunderbird), <b>SUSE</b> (bind, cockpit, dpdk, helm, libXi, mozilla-nss, MozillaFirefox, mtools, nginx, parted, pcre2, python-M2Crypto, python-maturin, python-tornado, ruby2.5, ruby3.4, sbc, and shadow), and <b>Ubuntu</b> (libssh, linux-aws, linux-azure, linux-azure-fde, linux-gcp, linux-oracle, linux-azure, linux-azure-5.15, linux-azure-fde-5.15, linux-raspi, linux-azure, linux-azure-6.8, linux-azure-fde, linux-azure-fde-6.8, linux-azure-fips, linux-azure-5.4, linux-azure-fips, linux-azure-fde, linux-azure-fips, linux-azure-fde, linux-oracle, linux-oracle-7.0, linux-raspi, linux-realtime, linux-nvidia, linux-nvidia-6.8, linux-nvidia-lowlatency, python-oauthlib, qt6-5compat, ruby2.7, ruby2.5, ruby2.3, and tomcat10, tomcat11).]]></description>
-            <guid>https://lwn.net/Articles/1109472/</guid>
-            <pubDate>Tue, 24 Nov 2026 14:03:12 +0000</pubDate>
-            <dc:creator>jzb</dc:creator>
-        </item>
-        <item>
-            <title>Firefox 161.0 released</title>
-            <link>https://lwn.net/Articles/1109478/</link>
-            <description><![CDATA[<p><a href="https://www.firefox.com/en-US/firefox/161.0/releasenotes/">Version
-161.0</a> of the Firefox web browser has been released. Notable changes in this
-release include the <a
-href="https://support.mozilla.org/en-US/kb/customize-keyboard-shortcuts-firefox">ability
-to assign a shortcut</a> to copy the current tab's URL, addition of a menu item
-for <a href="https://www.firefox.com/en-US/features/tab-groups/">Tab Groups</a>,
-and the <a
-href="https://connect.mozilla.org/t5/discussions/coming-in-firefox-161-choose-which-websites-always-use-the-built/td-p/147674#M60589">built-in
-VPN can be turned off or on for specific sites</a>. There are also a <a
-href="https://www.mozilla.org/en-US/security/advisories/mfsa2026-131/">number of
-security fixes</a> in this release.</p>
-
-<p></p>]]></description>
-            <guid>https://lwn.net/Articles/1109478/</guid>
-            <pubDate>Tue, 24 Nov 2026 16:18:02 +0000</pubDate>
-            <dc:creator>jzb</dc:creator>
         </item>
         <item>
             <title>Kernel prepatch 7.4-rc4</title>
