@@ -8,11 +8,138 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Wed, 02 Dec 2026 09:30:18 +0000</pubDate>
-        <lastBuildDate>Wed, 2 Dec 2026 10:10:46 +0000</lastBuildDate>
+        <pubDate>Thu, 03 Dec 2026 11:45:59 +0000</pubDate>
+        <lastBuildDate>Thu, 3 Dec 2026 12:37:08 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
+        <item>
+            <title>Security updates for Wednesday</title>
+            <link>https://lwn.net/Articles/1111100/</link>
+            <description><![CDATA[Security updates have been issued by <b>AlmaLinux</b> (emacs, fence-agents, frr, gimp, gimp:2.8, git, grafana, grafana-pcp, json-glib, kernel, kernel-rt, krb5, libfontenc, libgsf, libmodulemd, maven:3.9, nodejs:22, nodejs:24, nodejs:26, perl-Net-DNS, postgresql16, postgresql:18, python-markdown, python-pyasn1, python3.9, qt6-qt5compat, resource-agents, rsyslog, sqlite, tomcat, xorg-x11-server, and xorg-x11-server-Xwayland), <b>Debian</b> (libheif and okular), <b>Fedora</b> (chromium, copyparty, coturn, flatpak, fluidsynth, fontconfig, java-25-openjdk, krb5, libfontenc, libgsf, libXfont2, mariadb-connector-c, mediawiki, mod_auth_openidc, nodejs-pnpm12, p11-kit, perl-Cpanel-JSON-XS, perl-Net-DNS, python-pillow, rust-crypto-primes, rust-pkcs1, rust-pkcs1_0.7, rust-rsa, rust-rsa0.9, tcpreplay, and thunderbird), <b>Red Hat</b> (golang-github-openprinting-ipp-usb, grafana, and oci-seccomp-bpf-hook), <b>SUSE</b> (alloy, ansible-14, ansible-core, libQt6Core5Compat6, open-vm-tools, poppler, python, python-grpcio, rsync, scribus, tpm2.0-tools, and xrdp), and <b>Ubuntu</b> (admesh, axis, bacula, boost1.83, burp, ca-certificates, cfitsio, chicken, commons-io, commons-vfs, condor, dropbear, duktape, expat, fort-validator, freeplane, g810-led, gajim, geographiclib, git, golang-github-gorilla-csrf, gst-plugins-good1.0, gunicorn, hdf5, hsqldb, imagemagick, ioquake3, jq, junit4, kildclient, knot, libapreq2, libetpan, libgit2, libjettison-java, libofx, libpam-tacplus, libpdfbox-java, libsmpp34, libspreadsheet-xlsx-perl, libtext-csv-xs-perl, libtorrent-rasterbar, lightdm-gtk-greeter, log4cxx, mactelnet, miniupnpd, mosquitto, network-manager-l2tp, node-bl, node-cached-path-relative, node-ini, node-send, novnc, openexr, partclone, pgagent, pgpdump, pgpool2, php-horde-mime-viewer, php-nesbot-carbon, phpunit, poco, python-bottle, python-scciclient, qbittorrent, rtpengine, ruby-excon, ruby-gon, ruby-haml, ruby-json-jwt, ruby-kaminari, ruby-nokogiri, ruby-rack-cors, ruby-tzinfo, ruby-zip, sleuthkit, sphinxsearch, sqlite3, tnef, tryton-proteus, usbguard, xmedcon, xmltooling, xtrlock, and zvbi).]]></description>
+            <guid>https://lwn.net/Articles/1111100/</guid>
+            <pubDate>Wed, 02 Dec 2026 14:05:07 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
+        <item>
+            <title>Mastodon 5.0 released</title>
+            <link>https://lwn.net/Articles/1111126/</link>
+            <description><![CDATA[<p><a href="https://blog.joinmastodon.org/2026/12/mastodon-5.0/">Version 5.0</a>
+of the Mastodon fediverse platform has been released. Notable changes in this
+release include a number of user-interface changes, moving moderation tools into
+a single page, a performance fix that reduces the number of notifications sent
+to other servers when accounts are deleted, and more.</p>
+
+<p></p>]]></description>
+            <guid>https://lwn.net/Articles/1111126/</guid>
+            <pubDate>Wed, 02 Dec 2026 17:57:49 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
+        <item>
+            <title>[$] LWN.net Weekly Edition for November 19, 2026</title>
+            <link>https://lwn.net/Articles/1107147/</link>
+            <description><![CDATA[Inside this week's LWN.net Weekly Edition:
+        <p>
+        <ul>
+<li> <a href="https://lwn.net/Articles/1107147/">Front</a>: C++26 standard; Buildroot; Faster futexes; Zellij; Julia language.
+            <li> <a href="https://lwn.net/Articles/1107149/">Briefs</a>: Glasswing; NGINX RCE; XRAID; Manjaro nonprofit; 30 years of curl; MATE; Redict deprecated; Rust 1.100; Quotes; ...
+            <li> <a href="https://lwn.net/Articles/1107150/">Announcements</a>: Newsletters, conferences, security updates, patches, and more.
+            </ul>]]></description>
+            <guid>https://lwn.net/Articles/1107147/</guid>
+            <pubDate>Thu, 19 Nov 2026 01:05:03 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
+        <item>
+            <title>[$] Julia 1.13 brings REPL improvements and more</title>
+            <link>https://lwn.net/Articles/1108153/</link>
+            <description><![CDATA[Version&#160;1.13 of <a href="https://julialang.org/">Julia</a> was <a
+href="https://julialang.org/blog/2026/09/julia-1.13-highlights/index.html">released</a>
+on September 10, 2026. Julia is a general-purpose language especially well
+suited to high-performance numerical computing. Its expressiveness, speed, and <a href="https://arstechnica.com/science/2020/10/the-unreasonable-effectiveness-of-the-julia-programming-language/">composability</a> have made it increasingly popular with scientists and mathematicians.
+We last looked at Julia <a href="https://lwn.net/Articles/1044280/">one year ago</a>, in a
+review of the 1.12&#160;release. The newest version features an enhanced
+read-eval-print loop (REPL), a GUI for installation, a smoother developer experience, and an assortment of performance improvements.]]></description>
+            <guid>https://lwn.net/Articles/1108153/</guid>
+            <pubDate>Wed, 18 Nov 2026 15:56:18 +0000</pubDate>
+            <dc:creator>jake</dc:creator>
+        </item>
+        <item>
+            <title>[$] Zellij manages terminal workspaces with style</title>
+            <link>https://lwn.net/Articles/1106913/</link>
+            <description><![CDATA[<p><a href="https://zellij.dev">Zellij</a> is a relatively new entrant in the
+<a
+href="https://en.wikipedia.org/wiki/Terminal_multiplexer">terminal-multiplexer</a>
+category. Like <a href="https://www.gnu.org/software/screen/">GNU
+Screen</a> and <a href="https://github.com/tmux/tmux/wiki">tmux</a> it gives
+users the ability to manage a workspace inside a terminal with split panes,
+provides session management, and so forth; but Zellij also includes a web server for
+browser access to a terminal session, is extensible via a plugin API, and is likely
+more beginner-friendly than its predecessors. Its most recent release, <a
+href="https://github.com/zellij-org/zellij/releases/tag/v0.46.0">version&#160;0.46</a>,
+adds a standalone terminal emulator, a built-in inbox for notifications, and a settings
+screen so users can configure the application without fussing with
+configuration files. While the low version number might suggest that it is not
+yet ready for serious use, it seems stable and full-featured enough to
+meet the needs of many users.</p>]]></description>
+            <guid>https://lwn.net/Articles/1106913/</guid>
+            <pubDate>Tue, 17 Nov 2026 15:27:38 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
+        <item>
+            <title>[$] A new generation of futexes</title>
+            <link>https://lwn.net/Articles/1102988/</link>
+            <description><![CDATA[<a href="https://man7.org/linux/man-pages/man7/futex.7.html">Futexes</a>
+are a kernel subsystem that provides support for fast mutexes
+in user space.  While futexes can indeed be fast, they are not fast enough
+for a number of users.  Partly as a result of that, the implementation of
+futexes has grown in complexity over the years, with two basic variants
+on offer.  The desire for faster futexes remains, though, and that inspires
+new patches, including <a
+href="https://lwn.net/ml/all/20260917043339.2093426-1-suleiman@google.com">this series
+from Suleiman Souhlal</a> adding a third futex class called "futex PING"
+for "priority inheritance next generation".]]></description>
+            <guid>https://lwn.net/Articles/1102988/</guid>
+            <pubDate>Mon, 16 Nov 2026 15:06:04 +0000</pubDate>
+            <dc:creator>corbet</dc:creator>
+        </item>
+        <item>
+            <title>[$] 25 years of Buildroot</title>
+            <link>https://lwn.net/Articles/1103395/</link>
+            <description><![CDATA[<a href="https://buildroot.org/">Buildroot</a> maintainer Peter Korsgaard
+gave a <a href="https://osselceu2026.sched.com/event/f9c6efe062af6ec8de28f2b67b84e112">presentation</a> about the long history of the build tool for embedded
+Linux systems at the 2026 <a
+href="https://events.linuxfoundation.org/embedded-linux-conference-europe/">Embedded
+Linux Conference Europe</a>.  In it, he covered more than just the past 25
+years, looking at the current status of the project as well as what to
+expect in Buildroot's future. It was an interesting view inside this long-running project that
+has been a mainstay of the embedded-Linux world throughout almost all of
+this century.]]></description>
+            <guid>https://lwn.net/Articles/1103395/</guid>
+            <pubDate>Fri, 13 Nov 2026 16:35:03 +0000</pubDate>
+            <dc:creator>jake</dc:creator>
+        </item>
+        <item>
+            <title>[$] C++26 contract confusion</title>
+            <link>https://lwn.net/Articles/1105400/</link>
+            <description><![CDATA[<p>
+The
+<a href="https://en.wikipedia.org/wiki/International_Organization_for_Standardization">
+International Organization for Standardization</a> (ISO) has blessed seven C++
+language revisions since 1998.
+The language is mostly developed by ISO's
+<a href="https://www.open-std.org/jtc1/sc22/wg21/">
+Working Group 21</a>, which
+considers proposed additions and amendments, integrates them into a document,
+and then presents that document to the main ISO body to be voted on as a
+standard. On October&#160;23, for the first time ever, ISO declined to ratify a document
+presented by Working Group 21, leaving the future of the C++26 standard in
+doubt. The decision was driven by controversy around a proposed new "contracts"
+feature that would add pre- and post-conditions to function signatures.
+</p>]]></description>
+            <guid>https://lwn.net/Articles/1105400/</guid>
+            <pubDate>Thu, 12 Nov 2026 14:29:04 +0000</pubDate>
+            <dc:creator>daroc</dc:creator>
+        </item>
         <item>
             <title>Final 5.x stable kernels</title>
             <link>https://lwn.net/Articles/1110634/</link>
@@ -251,58 +378,6 @@ identifier.</p>]]></description>
             <guid>https://lwn.net/Articles/1109990/</guid>
             <pubDate>Thu, 26 Nov 2026 14:06:22 +0000</pubDate>
             <dc:creator>jzb</dc:creator>
-        </item>
-        <item>
-            <title>Security updates for Wednesday</title>
-            <link>https://lwn.net/Articles/1109650/</link>
-            <description><![CDATA[Security updates have been issued by <b>AlmaLinux</b> (emacs, go-toolset:rhel8, xorg-x11-server-Xwayland, and yggdrasil-worker-package-manager), <b>Debian</b> (flatpak, libeot, libzstd, mapserver, rails, request-tracker5, and runc), <b>Fedora</b> (age, chromium, cri-o1.35, cri-o1.36, cri-o1.37, fluxbox, git-annex, libreswan, mariadb-connector-c, mimedefang, mycli, nextcloud, openssh, perl-Data-Dump, php-smarty4, python-pydantic, python-pydantic-core, sbsigntools, and sqlite), <b>Mageia</b> (awslc, haproxy, java-11-openjdk, java-1.8.0-openjdk, miniupnpc, perl-Imager, python3-loguru, and scapy), <b>Oracle</b> (.NET 10.0, .NET 8.0, .NET 9.0, aspell, bind, buildah, cockpit, dogtag-pki, dovecot, emacs, fence-agents, fetchmail, flatpak, freerdp, gcc-toolset-15-gcc, glib2, go-fdo-server, grafana, gstreamer1-plugins-base, gstreamer1-plugins-good, guava, ipa, librsvg2, libXi, libXrender, mysql8.4, NetworkManager, openexr, openssh, perl-CGI, python-oauthlib, rsync, ruby, tesseract, tomcat9, util-linux, xdg-dbus-proxy, and xorg-x11-server), <b>Slackware</b> (mozilla-firefox and mozilla-thunderbird), <b>SUSE</b> (alsa, aws-nitro-enclaves-cli, bson-devel, busybox, chromedriver, chromium, efivar-39, epiphany, gegl, golang-github-prometheus-prometheus, grafana, system-user-grafana, grub2, gssproxy, haproxy, hugo, java-21-openjdk, java-25-openjdk, keepassxc, libeot, libwebp, webkit2gtk3, mutt, openCryptoki, openssl-1_0_0, python-cairosvg, python-Twisted-doc, python-urllib3, python313-virtualenv, ruby3.4, screen, warewulf4, and xorg-x11-server), and <b>Ubuntu</b> (libheif, libxrender, and pcre3).]]></description>
-            <guid>https://lwn.net/Articles/1109650/</guid>
-            <pubDate>Wed, 25 Nov 2026 14:06:22 +0000</pubDate>
-            <dc:creator>jzb</dc:creator>
-        </item>
-        <item>
-            <title>Pop!_OS 26.04 LTS released</title>
-            <link>https://lwn.net/Articles/1109662/</link>
-            <description><![CDATA[<p>System76 has <a
-href="https://system76.com/blog/post/pop_os-26-04-lts-has-landed">announced</a>
-the release of Pop!_OS&#160;26.04&#160;LTS, which is based on
-Ubuntu&#160;26.04&#160;LTS. Notable features in this release include drawing
-tablet support, automatic updates, a number of new COSMIC applications, and
-more. Updates for users on Pop!_OS&#160;24.04&#160;LTS will be enabled in
-December.</p>
-
-<p>LWN <a href="https://lwn.net/Articles/984638/">last covered</a> Pop!_OS and
-an early version of its COSMIC desktop in August 2024.</p>
-
-<p></p>]]></description>
-            <guid>https://lwn.net/Articles/1109662/</guid>
-            <pubDate>Wed, 25 Nov 2026 14:34:00 +0000</pubDate>
-            <dc:creator>jzb</dc:creator>
-        </item>
-        <item>
-            <title>Dave Täht given the Jonathan B. Postel Service Award</title>
-            <link>https://lwn.net/Articles/1109691/</link>
-            <description><![CDATA[The Internet Society has <a
-href="https://www.internetsociety.org/blog/2026/11/postel-awardee-dave-taht-made-every-millisecond-count/">announced</a>
-that the Jonathan B. Postel Service Award has been awarded to Dave Täht for
-his many efforts to improve the Internet.
-<p>
-<blockquote class="bq">
-	Täht's legacy can be found in community hubs in Nicaragua, where he
-	worked to expand connectivity, and first discovered the urgency of
-	solving bufferbloat. It can be found in every lag-free video call
-	with a loved one. It can be found in outer space—Täht helped
-	Starlink solve its latency challenges. And it can be found in the
-	countless people he mentored and befriended over the years, who
-	will not stop until bufferbloat stops getting in the way of band
-	practice. 
-</blockquote>
-<p>
-Dave is still deeply missed by those of us who knew him; this is an award
-he richly deserved.]]></description>
-            <guid>https://lwn.net/Articles/1109691/</guid>
-            <pubDate>Wed, 25 Nov 2026 18:16:51 +0000</pubDate>
-            <dc:creator>corbet</dc:creator>
         </item>
         <item>
             <title>Kernel prepatch 7.4-rc4</title>
