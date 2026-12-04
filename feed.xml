@@ -8,8 +8,8 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Fri, 04 Dec 2026 16:28:57 +0000</pubDate>
-        <lastBuildDate>Fri, 4 Dec 2026 17:00:42 +0000</lastBuildDate>
+        <pubDate>Fri, 04 Dec 2026 22:10:44 +0000</pubDate>
+        <lastBuildDate>Fri, 4 Dec 2026 23:47:56 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
@@ -338,60 +338,6 @@ testing.
             <dc:creator>corbet</dc:creator>
         </item>
         <item>
-            <title>Vim Classic 8.3.1 released</title>
-            <link>https://lwn.net/Articles/1108817/</link>
-            <description><![CDATA[<p><a href="https://vim-classic.org/news/vim-8.3.1-released.html">Version
-8.3.1</a> of <a href="https://vim-classic.org/">Vim Classic</a>&mdash;a
-long-term support fork of Vim maintained without LLM assistance&mdash;has been
-released.</p>
-
-<blockquote class="bq">
-This release includes applicable Vim patches up to Vim 8.2.3237, including
-numerous bug fixes, minor features, and compatibility improvements for Vim
-plugins. This release also removes Python 2 support from Vim Classic.
-</blockquote>
-
-<p>The <a href="https://git.sr.ht/~sircmpwn/vim-classic/refs/v8.3.1">full list
-of changes</a> in this release is available on sourcehut.</p>
-
-<p></p>]]></description>
-            <guid>https://lwn.net/Articles/1108817/</guid>
-            <pubDate>Fri, 20 Nov 2026 14:17:33 +0000</pubDate>
-            <dc:creator>jzb</dc:creator>
-        </item>
-        <item>
-            <title>Beyls: Wrapping up LLVM&apos;s relicensing effort</title>
-            <link>https://lwn.net/Articles/1108818/</link>
-            <description><![CDATA[<p>Kristof Beyls has <a
-href="https://discourse.llvm.org/t/wrapping-up-llvms-relicensing-effort/92906">published
-a summary</a> to the LLVM discussion forum to announce that the project is
-declaring success and bringing its <a
-href="https://discourse.llvm.org/t/holiday-update-on-llvms-relicensing-effort/50649">relicensing
-effort</a> to a close after eight years.</p>
-
-<blockquote class="bq">
-<p>We've been asking past contributors to relicense their work since 2018. New
-contributions have come in under Apache-2.0 WITH LLVM-exception since January
-19, 2019. Code contributed before that date was under LLVM's earlier licenses
-(UIUC/NCSA, plus MIT for some runtime libraries), so we needed permission from
-its authors to move it over. [...]</p>
-
-<p>Today, more than 99.5% of all lines of code ever contributed to LLVM are
-either covered by the new license, too small for copyright to apply, or no
-longer in the repository.</p>
-</blockquote>
-
-<p>Rather than trying to "<q>chase the last tiny fraction forever</q>" LLVM is
-winding up the effort. Any contributors with code contributed before January 19,
-2019 who have not signed a relicensing agreement and do not want their
-contributions made available under Apache-2.0 with the LLVM-exception can still
-reach out to the project to ensure their code has the appropriate SPDX license
-identifier.</p>]]></description>
-            <guid>https://lwn.net/Articles/1108818/</guid>
-            <pubDate>Fri, 20 Nov 2026 14:35:24 +0000</pubDate>
-            <dc:creator>jzb</dc:creator>
-        </item>
-        <item>
             <title>Kernel prepatch 7.4-rc4</title>
             <link>https://lwn.net/Articles/1108900/</link>
             <description><![CDATA[<p>The <a href="https://lwn.net/Articles/1108899/">7.4-rc4</a> kernel is out for testing. Linus
@@ -402,60 +348,6 @@ as usual, but there's usb, iio, nvme, sound.. you name it).</q>"</p>
 <p></p>]]></description>
             <guid>https://lwn.net/Articles/1108900/</guid>
             <pubDate>Mon, 23 Nov 2026 00:32:07 +0000</pubDate>
-            <dc:creator>jzb</dc:creator>
-        </item>
-        <item>
-            <title>Vim Classic 8.3.1 released</title>
-            <link>https://lwn.net/Articles/1108817/</link>
-            <description><![CDATA[<p><a href="https://vim-classic.org/news/vim-8.3.1-released.html">Version
-8.3.1</a> of <a href="https://vim-classic.org/">Vim Classic</a>&mdash;a
-long-term support fork of Vim maintained without LLM assistance&mdash;has been
-released.</p>
-
-<blockquote class="bq">
-This release includes applicable Vim patches up to Vim 8.2.3237, including
-numerous bug fixes, minor features, and compatibility improvements for Vim
-plugins. This release also removes Python 2 support from Vim Classic.
-</blockquote>
-
-<p>The <a href="https://git.sr.ht/~sircmpwn/vim-classic/refs/v8.3.1">full list
-of changes</a> in this release is available on sourcehut.</p>
-
-<p></p>]]></description>
-            <guid>https://lwn.net/Articles/1108817/</guid>
-            <pubDate>Fri, 20 Nov 2026 14:17:33 +0000</pubDate>
-            <dc:creator>jzb</dc:creator>
-        </item>
-        <item>
-            <title>Beyls: Wrapping up LLVM&apos;s relicensing effort</title>
-            <link>https://lwn.net/Articles/1108818/</link>
-            <description><![CDATA[<p>Kristof Beyls has <a
-href="https://discourse.llvm.org/t/wrapping-up-llvms-relicensing-effort/92906">published
-a summary</a> to the LLVM discussion forum to announce that the project is
-declaring success and bringing its <a
-href="https://discourse.llvm.org/t/holiday-update-on-llvms-relicensing-effort/50649">relicensing
-effort</a> to a close after eight years.</p>
-
-<blockquote class="bq">
-<p>We've been asking past contributors to relicense their work since 2018. New
-contributions have come in under Apache-2.0 WITH LLVM-exception since January
-19, 2019. Code contributed before that date was under LLVM's earlier licenses
-(UIUC/NCSA, plus MIT for some runtime libraries), so we needed permission from
-its authors to move it over. [...]</p>
-
-<p>Today, more than 99.5% of all lines of code ever contributed to LLVM are
-either covered by the new license, too small for copyright to apply, or no
-longer in the repository.</p>
-</blockquote>
-
-<p>Rather than trying to "<q>chase the last tiny fraction forever</q>" LLVM is
-winding up the effort. Any contributors with code contributed before January 19,
-2019 who have not signed a relicensing agreement and do not want their
-contributions made available under Apache-2.0 with the LLVM-exception can still
-reach out to the project to ensure their code has the appropriate SPDX license
-identifier.</p>]]></description>
-            <guid>https://lwn.net/Articles/1108818/</guid>
-            <pubDate>Fri, 20 Nov 2026 14:35:24 +0000</pubDate>
             <dc:creator>jzb</dc:creator>
         </item>
     </channel>
