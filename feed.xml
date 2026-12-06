@@ -8,11 +8,26 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Sun, 06 Dec 2026 11:24:38 +0000</pubDate>
-        <lastBuildDate>Sun, 6 Dec 2026 12:23:31 +0000</lastBuildDate>
+        <pubDate>Sun, 06 Dec 2026 15:23:46 +0000</pubDate>
+        <lastBuildDate>Sun, 6 Dec 2026 20:49:20 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
+        <item>
+            <title>Five more stable kernel updates</title>
+            <link>https://lwn.net/Articles/1111654/</link>
+            <description><![CDATA[The
+<a href="https://lwn.net/Articles/1111655/">7.3.8</a>,
+<a href="https://lwn.net/Articles/1111656/">6.18.67</a>,
+<a href="https://lwn.net/Articles/1111657/">6.12.121</a>,
+<a href="https://lwn.net/Articles/1111658/">6.6.164</a>, and
+<a href="https://lwn.net/Articles/1111659/">6.1.194</a>
+stable kernel updates have been released; each contains another large set
+of important fixes.]]></description>
+            <guid>https://lwn.net/Articles/1111654/</guid>
+            <pubDate>Sun, 06 Dec 2026 15:09:49 +0000</pubDate>
+            <dc:creator>corbet</dc:creator>
+        </item>
         <item>
             <title>Security updates for Friday</title>
             <link>https://lwn.net/Articles/1111598/</link>
