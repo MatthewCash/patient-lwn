@@ -8,11 +8,36 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Sun, 06 Dec 2026 15:23:46 +0000</pubDate>
-        <lastBuildDate>Sun, 6 Dec 2026 20:49:20 +0000</lastBuildDate>
+        <pubDate>Mon, 07 Dec 2026 01:49:58 +0000</pubDate>
+        <lastBuildDate>Mon, 7 Dec 2026 02:16:37 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
+        <item>
+            <title>Kernel prepatch 7.4-rc6</title>
+            <link>https://lwn.net/Articles/1111669/</link>
+            <description><![CDATA[The <a href="https://lwn.net/Articles/1111668/">7.4-rc6</a> kernel prepatch is out for
+testing.  Linus said that things are beginning to settle, and is
+encouraging maintainers to get their 7.5 pull requests ready early:
+<p>
+<blockquote class="bq">
+	Put another way: the next merge window will be a very leisurely one
+	and I expect to drag my feet because I have family around and other
+	things to do. But that does *not* mean that pull requests could
+	then be late.
+<p>
+	Quite the reverse: I would want everybody else to get their pull
+	requests lined up early, so that all the other maintainers can also
+	go into holiday food coma hibernation mode.
+<p>
+	Let's make the holiday season quiet and calm for everybody. Line
+	everything up *before* xmas. Send me your pull request for 7.5, and
+	then just close up shop.
+</blockquote>]]></description>
+            <guid>https://lwn.net/Articles/1111669/</guid>
+            <pubDate>Mon, 07 Dec 2026 00:22:57 +0000</pubDate>
+            <dc:creator>corbet</dc:creator>
+        </item>
         <item>
             <title>Five more stable kernel updates</title>
             <link>https://lwn.net/Articles/1111654/</link>
@@ -331,26 +356,6 @@ as usual, but there's usb, iio, nvme, sound.. you name it).</q>"</p>
             <guid>https://lwn.net/Articles/1108900/</guid>
             <pubDate>Mon, 23 Nov 2026 00:32:07 +0000</pubDate>
             <dc:creator>jzb</dc:creator>
-        </item>
-        <item>
-            <title>Kernel prepatch 7.4-rc5</title>
-            <link>https://lwn.net/Articles/1110302/</link>
-            <description><![CDATA[The <a href="https://lwn.net/Articles/1110301/">7.4-rc5</a> kernel prepatch is out for
-testing.
-<p>
-<blockquote class="bq">
-	A little bit of everything, in other words. Or, to put it more
-	accurately, not so much "little" bit. Nothing looks particularly
-	strange - there's a *lot* if small fixes for error paths
-	etc. Things those LLM's are so good at catching, and that seldom
-	triggers in reality... But when it triggers, it's oh-so-good to get
-	it right...
-<p>
-	Please keep testing.
-</blockquote>]]></description>
-            <guid>https://lwn.net/Articles/1110302/</guid>
-            <pubDate>Sun, 29 Nov 2026 23:44:31 +0000</pubDate>
-            <dc:creator>corbet</dc:creator>
         </item>
         <item>
             <title>Kernel prepatch 7.4-rc4</title>
