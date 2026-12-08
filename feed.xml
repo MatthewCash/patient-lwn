@@ -8,11 +8,19 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Mon, 07 Dec 2026 11:19:41 +0000</pubDate>
-        <lastBuildDate>Mon, 7 Dec 2026 11:45:01 +0000</lastBuildDate>
+        <pubDate>Tue, 08 Dec 2026 00:25:20 +0000</pubDate>
+        <lastBuildDate>Tue, 8 Dec 2026 00:49:41 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
+        <item>
+            <title>Security updates for Monday</title>
+            <link>https://lwn.net/Articles/1112004/</link>
+            <description><![CDATA[Security updates have been issued by <b>AlmaLinux</b> (389-ds-base, dnsmasq, fence-agents, firefox, freeradius, glib2, ipa, kernel, mariadb:10.11, mstflint, perl-HTTP-Date, postgresql-odbc, postgresql18, postgresql:16, python3, and thunderbird), <b>Debian</b> (chromium, corosync-qdevice, ffmpeg, freerdp2, kernel, libde265, libheif, opensc, openvpn, prosody, rtpengine, and shibboleth-sp), <b>Fedora</b> (c-icap, curl, delve, dnsmasq, erlang, gimp, gopass, gopass-hibp, gopass-jsonapi, kernel, libdxfrw, librecad, mariadb12.3, mercurial, mingw-gcc, mingw-python-pip, mingw-zstd, mod_perl, mongo-c-driver, nginx, nginx-mod-brotli, nginx-mod-fancyindex, nginx-mod-headers-more, nginx-mod-js-challenge, nginx-mod-modsecurity, nginx-mod-naxsi, nginx-mod-vts, ngircd, openvpn, php-pecl-mongodb2, pipx, python-discovery, python-pytest-env, python-python-sbom, rust-actix-http, rust-aws-lc-rs, rust-aws-lc-sys, rust-hyper-rustls, rust-rcgen, rust-reqwest, rust-rustls, rust-rustls-native-certs, rust-rustls-webpki, rust-tokio-rustls, rust-x509-parser, and tnef), <b>Mageia</b> (afflib, dnsmasq, dolphin, drakx-installer-images, kernel, kmod-nvidia-current-wopengpu, kmod-xtables-addons, gnutls, libreoffice, nginx, okular, open-iscsi, packages, python-cryptography, python-django, python-nltk, python-sqlparse, and speex), <b>Oracle</b> (389-ds-base, 389-ds:1.4, awscli2, buildah, clevis, dnsmasq, fence-agents, freeradius, gcc, gimp, gimp:2.8, haproxy, ImageMagick, ipa, kernel, nodejs:22, nodejs:24, nodejs:26, perl-HTTP-Date, perl-Net-DNS, php, postgresql-odbc, postgresql18, postgresql:12, postgresql:15, python-markdown, python3, python3.12, rsyslog, tigervnc, and tomcat), <b>Slackware</b> (kernel), <b>SUSE</b> (alloy, alsa, amazon-ecs-init, amazon-ssm-agent, ansible-lint, apache-commons-codec, apache2-mod_perl, binutils, busybox, chromium, chromium, gn, crubit, cockpit, containerd, cpp16, curl, efivar, emacs, fuse-overlayfs, gcc16, gdb, ghostscript, git, git-annex, google-extension-manager, google-guest-agent, google-guest-agent, google-osconfig-agent, govulncheck-vulndb, gpsd, grafana, grub2, hauler, headroom, jsch, kernel, laszip-devel, libass, libfontenc, libmediainfo, libmodplug, libmupdf28_6, libnfs, libpng16, librsvg, libslirp, libsndfile-devel, libsolv, libzypp, zypper, libstrophe, libxml2, libxtst, mtools, neomutt, nfs-utils, nodejs24, nvidia-open-driver-g06-signed, openai-codex, openvpn, parted, patch, pcre2, perl-dbi, perl-io-socket-ssl, perl-Mail-Sendmail, perl-Math-Clipper, perl-net-dns, perl-net-server, perl-text-csv_xs, poppler, postfix, postgresql, postgresql18, postgresql14, postgresql15, postgresql16, postgresql17, psqlODBC, python-certifi, python-dnspython, python-gitpython, python-mocket, python-oauthlib, python-pillow, python-pyasn1, python-setuptools, python-twisted, python-uv, python3, python313, python313-configobj, python313-graphql-core, python313-mcp, python313-mistune, python313-pyasn1, python316, rust-keylime, salt, skopeo, spice, sqlite3, sssd, syft, tomcat, tomcat10, tomcat11, unbound, velociraptor, vsftpd, wicked, xwayland, and zvbi), and <b>Ubuntu</b> (cyrus-imapd, gupnp, htmlunit, libavif, libconfig-inifiles-perl, libuev, libwebp, nettle, nsis, python-eventlet, radsecproxy, redis, ruby-loofah, scilab, and swauth).]]></description>
+            <guid>https://lwn.net/Articles/1112004/</guid>
+            <pubDate>Mon, 07 Dec 2026 14:27:24 +0000</pubDate>
+            <dc:creator>daroc</dc:creator>
+        </item>
         <item>
             <title>Kernel prepatch 7.4-rc6</title>
             <link>https://lwn.net/Articles/1111669/</link>
@@ -241,107 +249,6 @@ advised</a> to do so:
             <description><![CDATA[Security updates have been issued by <b>AlmaLinux</b> (edk2, git, gpgme, libreswan, mariadb11.8, mysql8.4, mysql:8.4, nodejs22, nodejs24, nodejs26, opentelemetry-collector, python-urwid, sqlite, and tomcat), <b>Debian</b> (hsqldb1.8.0, imagemagick, libapache2-mod-perl2, libreoffice, opensaml, pdns, poetry, shibboleth-sp, and wordpress), <b>Fedora</b> (coturn, mariadb12.3, perl-JSON-XS, perl-libnet, perl-Mail-SPF, perl-Net-DNS, python-pillow, python3.15, tuned, and xen), <b>Mageia</b> (brotli, git, mariadb, net-snmp, packages, python-pillow, rclone, roundcubemail, rply, and virtualbox-kvm, kmod-virtualbox, virtualbox), <b>Oracle</b> (emacs, git, gpgme, grafana, kernel, krb5, nodejs24, python-urwid, python3.12, sqlite, tomcat, and xorg-x11-server), <b>Red Hat</b> (freerdp, nodejs24, nodejs26, nodejs:24, and nodejs:26), <b>SUSE</b> (bson-devel, bubblewrap, flatpak, eog, java-11-openj9, java-17-openj9, java-21-openj9, java-25-openj9, krb5, krb5-mini, libevent, libinih-devel-63, libQt6HttpServer6, libtirpc, libyang, podman, proftpd, python3-libmount, util-linux, util-linux-systemd, python313-autobahn, python313-tornado6, spice, unbound, util-linux, and xwayland), and <b>Ubuntu</b> (activemq, aom, apache-log4j2, awstats, ca-certificates, caddy, courier-authlib, cyrus-sasl2, e2guardian, eglibc, glibc, exim4, firebird3.0, fluidsynth, gdal, gdcm, golang-glog, grpc, gsasl, hyperkitty, icu, inkscape, isync, jackson-core, leptonlib, libcommons-fileupload-java, libdbi-perl, libevent, libgetdata, libowasp-esapi-java, libspring-java, libssh2, libyaml-syck-perl, lightdm, mat2, mbedtls, mutt, mydumper, nagios4, nasm, nbconvert, network-manager-iodine, node-loader-utils, node-shell-quote, ntfs-3g, octavia, openrazer, pam, php-horde-turba, phppgadmin, powerline-gitstatus, puredata, python-flask-httpauth, python-pip, python3.12, qt6-base, qt6-5compat, qtbase-opensource-src, qtsvg-opensource-src, request-tracker4, ros-actionlib, rsync, rsyslog, ruby-git, ruby-json, ruby-oauth2, ruby-saml, slang2, tcpflow, tesseract, vlc, xmlbeans, zaqar, zip, and znc).]]></description>
             <guid>https://lwn.net/Articles/1110805/</guid>
             <pubDate>Tue, 01 Dec 2026 13:29:04 +0000</pubDate>
-            <dc:creator>jzb</dc:creator>
-        </item>
-        <item>
-            <title>openSUSE 2026 board election results</title>
-            <link>https://lwn.net/Articles/1110329/</link>
-            <description><![CDATA[<p>The openSUSE Project has <a
-href="https://news.opensuse.org/2026/11/27/opensuse-board-election-2026-results/">announced
-the results</a> of its recent board election. There were five candidates for
-three open seats; the winners are Ihno Krumreich, Jeff Mahoney, and Martin
-Pluskal. 548 members of the openSUSE Project were eligible to vote, and a total
-of 268 voted for a turnout of 48.9%.</p>
-
-<blockquote class="bq">
-<p>If you like digging through the past, the full election history, including
-today's results, lives on the <a
-href="https://en.opensuse.org/openSUSE:Board_history">openSUSE Board history</a>
-wiki page.</p>
-
-<p>Those of you who read the <a
-href="https://lists.opensuse.org/archives/list/project@lists.opensuse.org/thread/YWGTJO6E3AU2P4AJSA76NKTKGI7T6S7J/">Board
-meeting minutes</a> already know that there is no rest for us election
-officials. We will be running yet another vote, this time on the governance
-proposal, from December 7 to December 21, right after Hack Week 26.</p>
-</p>
-</blockquote>
-
-<p>The project is looking for more members to act as <a
-href="https://en.opensuse.org/openSUSE:Election_officials">election
-officials</a>; see the post for more details.</p>
-
-<p></p>]]></description>
-            <guid>https://lwn.net/Articles/1110329/</guid>
-            <pubDate>Mon, 30 Nov 2026 13:30:24 +0000</pubDate>
-            <dc:creator>jzb</dc:creator>
-        </item>
-        <item>
-            <title>Security updates for Monday</title>
-            <link>https://lwn.net/Articles/1110572/</link>
-            <description><![CDATA[Security updates have been issued by <b>Debian</b> (chromium, cifs-utils, cups, dnsdist, ironic, libdbi-perl, libde265, libzstd, patch, postfixadmin, rails, request-tracker5, roundcube, ruby-rmagick, symfony, and zlib), <b>Fedora</b> (assimp, bcftools, caddy, clamav, cri-o1.37, criu, erlang-cowboy, flatpak, ghostscript, htslib, java-21-openjdk, java-21-openjdk-portable, java-latest-openjdk, jfrog-cli, kernel, krb5, lego, linux-firmware, mingw-gcc, node-exporter, openbao, opkssh, ov, python-aiohttp, python-uv-build, python3.14, rust-archive-trait, rust-astral_async_http_range_reader, rust-astral_async_zip, rust-blake2, rust-blake2_0.10, rust-heapless, rust-postcard, rust-postcard-derive, rust-tar-codec, rust-tar-framing, samtools, thunderbird, tpm2-tss, uv, webkitgtk, wireshark, wpa_supplicant, and xfsprogs), <b>Mageia</b> (clamav, libarchive, libsolv, and wlroots), <b>Oracle</b> (.NET 11.0, bind, buildah, c-ares, cifs-utils, cjose, cockpit, cockpit-files, cockpit-image-builder, cockpit-machines, container-tools:ol8, crun, curl, delve, dhcp, edk2, expat, firefox, firewalld, fltk, gcc-toolset-15-gcc, gdm, ghostscript, git-lfs, gnome-remote-desktop, go-toolset:ol8, golang, grafana, grafana-pcp, gstreamer1-plugins-bad-free, guava, jq, kernel, kernel-uek, liblerc, librabbitmq, librsvg2, libsoup, libxml2, lrzsz, mariadb10.11, mariadb:11.8, mysql8.4, mysql:8.4, nginx:1.24, nginx:1.26, nodejs26, openscap, pcp, pcre2, perl-URI, php, php:8.2, podman, python36:3.6, qt6-qt3d, rpm, rsync, ruby4.0, ruby:2.5, ruby:3.3, ruby:4.0, skopeo, vim, and webkit2gtk3), <b>Red Hat</b> (buildah, buildah, conmon, container-selinux, containernetworking-plugins, containers-common, criu, crun, fuse-overlayfs, oci-seccomp-bpf-hook, podman, runc, skopeo, and slirp4netns, buildah, conmon, container-selinux, containernetworking-plugins, containers-common, crun, fuse-overlayfs, gvisor-tap-vsock, oci-seccomp-bpf-hook, podman, runc, skopeo, and slirp4netns, buildah, conmon, container-selinux, containers-common, criu, fuse-overlayfs, gvisor-tap-vsock, oci-seccomp-bpf-hook, podman, skopeo, and slirp4netns, buildah, conmon, containernetworking-plugins, containers-common, fuse-overlayfs, gvisor-tap-vsock, oci-seccomp-bpf-hook, podman, runc, skopeo, and slirp4netns, container-tools:rhel8, git-lfs, glibc, go-toolset:rhel8, kernel, podman, qt5-qtbase, skopeo, and tomcat), and <b>SUSE</b> (agama-web-ui, amazon-cloudwatch-agent, amazon-ssm-agent, ant, bind, chromedriver, cockpit-370, diffutils, dnsmasq, ffmpeg-8, ffmpeg-9-libavcodec-devel, firefox, ghostscript, git-bug, google-osconfig-agent, haproxy, ImageMagick, java-11-openjdk, libansilove-devel, libsixel-bash-completion, libtesseract5, libxml2, python-libxml2, mariadb, mdbook, netty-tcnative, pcre2, perl-DBI, perl-ExtUtils-Typemaps-Default, perl-Plack-Middleware-ReverseProxy, pi-coding-agent, prometheus-ha_cluster_exporter, python-PyJWT, python-sqlparse, python3, python313, python313-imagecodecs, python313-markdown2, python313-mistune, python313-opentelemetry-api, python39, rpm, rustup, schismtracker-20261102, tftp, thunderbird, util-linux, and xen).]]></description>
-            <guid>https://lwn.net/Articles/1110572/</guid>
-            <pubDate>Mon, 30 Nov 2026 13:45:03 +0000</pubDate>
-            <dc:creator>jzb</dc:creator>
-        </item>
-        <item>
-            <title>Three stable kernels for Monday</title>
-            <link>https://lwn.net/Articles/1109665/</link>
-            <description><![CDATA[<p>Greg Kroah-Hartman has released the <a href="https://lwn.net/Articles/1110573/">7.3.7</a>,
-<a href="https://lwn.net/Articles/1110574/">6.18.66</a>, and <a
-href="https://lwn.net/Articles/1110575/">6.12.120</a> stable kernels. Each has more than 800
-patches throughout the tree; users are advised to upgrade.</p>
-
-<p></p>]]></description>
-            <guid>https://lwn.net/Articles/1109665/</guid>
-            <pubDate>Mon, 30 Nov 2026 13:59:27 +0000</pubDate>
-            <dc:creator>jzb</dc:creator>
-        </item>
-        <item>
-            <title>code.opensuse.org shutting down</title>
-            <link>https://lwn.net/Articles/1110585/</link>
-            <description><![CDATA[The <a href="https://lwn.net/ml/all/bc-6b0c7500-15-192bd740@71155287">announcement</a> of
-the shutdown of the <a
-href="https://code.opensuse.org/">code.opensuse.org</a> forge system has
-gone out, with an effective date of December&#160;7.  "<q>It has long been
-in violation of our policy, and is likely already of limited usefulness to
-the community due to stability and security issues.</q>"]]></description>
-            <guid>https://lwn.net/Articles/1110585/</guid>
-            <pubDate>Mon, 30 Nov 2026 14:53:14 +0000</pubDate>
-            <dc:creator>corbet</dc:creator>
-        </item>
-        <item>
-            <title>A new approach to Raspberry Pi OS releases</title>
-            <link>https://lwn.net/Articles/1110588/</link>
-            <description><![CDATA[<p>Raspberry Pi has <a
-href="https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/">announced</a>
-that it will be speeding up its release of installation images and making 
-browser installation a post-installation option due the influx of LLM-discovered
-security vulnerabilities:</p>
-
-<blockquote class="bq">
-<p>We used to update our release images whenever we had made significant changes
-— usually every few months. But from now on, the images available on our <a
-href="https://www.raspberrypi.com/software/operating-systems/">downloads
-page</a> will be updated every day. If you download an image, you can be
-confident that it contains all the latest patches and fixes released within the
-last couple of days, and is bang up to date as a result. You should obviously
-continue to update it on a regular basis, but at least you will be starting with
-something that is as secure as we can make it!</p>
-
-<p>To further reinforce this, and bearing in mind that a significant proportion
-of exploits are being found in browsers, we are no longer including either
-Chromium or Firefox in the download images. In the past, when you ran the
-first-boot wizard, you were prompted to choose which of them to make the
-default; that page now offers to install one or the other for you instead. For
-people who don't ever need to use a browser, this means that there won't be one
-on the system at all, and that hence any browser-based vulnerabilities can never
-affect them.</p>
-</blockquote>
-
-<p></p>]]></description>
-            <guid>https://lwn.net/Articles/1110588/</guid>
-            <pubDate>Mon, 30 Nov 2026 15:50:36 +0000</pubDate>
             <dc:creator>jzb</dc:creator>
         </item>
     </channel>
