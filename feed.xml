@@ -8,11 +8,51 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Tue, 08 Dec 2026 11:33:55 +0000</pubDate>
-        <lastBuildDate>Tue, 8 Dec 2026 11:40:31 +0000</lastBuildDate>
+        <pubDate>Tue, 08 Dec 2026 21:56:31 +0000</pubDate>
+        <lastBuildDate>Tue, 8 Dec 2026 22:39:20 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
+        <item>
+            <title>Security updates for Tuesday</title>
+            <link>https://lwn.net/Articles/1112286/</link>
+            <description><![CDATA[Security updates have been issued by <b>AlmaLinux</b> (firefox, glib2, haproxy, ipa, iscsi-initiator-utils, mariadb:10.11, mariadb:11.8, nodejs:22, qt5-qtbase, spice, thunderbird, tigervnc, and zstd), <b>Debian</b> (aegisub, corosync-qdevice, libcgi-pm-perl, strongswan, and wpa), <b>Fedora</b> (389-ds-base, boomaga, budgie-control-center, c2esp, chromium, cinnamon-settings-daemon, cups, cups-browsed, cups-filters, cups-pdf, cups-pk-helper, darktable, dymo-cups-drivers, dymo-cups-drivers-lw5xx, foo2zjs, freeipa, freerdp, freerdp2, ghostscript, gnome-control-center, gnome-settings-daemon, gtk2, gtk3, gtk4, gutenprint, hplip, kdelibs, kdelibs3, kernel, libcupsfilters, libppd, libreoffice, libtalloc, libtevent, lprint, netatalk, pappl, pappl-retrofit, paps, perl-CGI-PSGI, perl-Data-Dump, perl-Net-CUPS, pgadmin4, plasma-print-manager, printer-driver-brlaser, ptouch-driver, python-cups, python-jupytext, qpdfview, qt5-qtbase, qt6-qtbase, remmina, rust-openpgp-cert-d, samba, scribus, splix, system-config-printer, tigervnc, wine, x2goclient, and xpdf), <b>Mageia</b> (ark, samba, screen, and xdg-desktop-portal), <b>Slackware</b> (wpa_supplicant), and <b>Ubuntu</b> (7zip, apache-log4j1.2, batik, binutils, bluez, bouncycastle, cinder, cpp-httplib, cracklib2, dbus, designate, dnspython, dompurify.js, eog, epiphany-browser, erlang, evolution-data-server, exim4, expat, faad2, fastnetmon, firejail, flex, fort-validator, freeradius, fuse, gdisk, gdm3, git-lfs, gnuplot5, golang-go.crypto, gosa, gsoap, harfbuzz, horizon, http-parser, imagemagick, jetty8, kdenlive, krb5, krita, leptonlib, libapache2-mod-perl2, libarchive, libbson-xs-perl, libcpanel-json-xs-perl, libdbi-perl, libextractor, libgsf, libmtp, libphp-adodb, libplist, libpodofo, libraw, libsdl2, libsdl2-image, libu2f-host, libvncserver, lrzsz, mysql-8.0, mysql-8.4, mysql-9.7, nagios3, ncurses, net-tools, neutron, nfs-utils, node-dompurify, nss, okular, openjpeg2, opensc, pam-mysql, pandoc, parted, pcre2, php-horde, php-horde-core, php-horde-text-filter, php-mongodb, php-phpseclib3, php-twig, phpbb3, phpseclib, poetry, poppler, postfixadmin, postgresql-14, postgresql-16, postgresql-18, python-ansi2html, python-authlib, python-pymysql, python3.10, qtbase-opensource-src, qt6-base, qt6-5compat, rdflib, resiprocate, ruby-graphql, ruby-mini-magick, scrollz, shadow, shibboleth-sp2, slurm-llnl, smarty3, sogo, spice-vdagent, sslh, swift, sympa, systemd, transfig, transmission, trapperkeeper-authorization-clojure, tryton-server, upx-ucl, usbmuxd, varnish, viewvc, waitress, wolfssl, wpa, zfs-linux, and zlib).]]></description>
+            <guid>https://lwn.net/Articles/1112286/</guid>
+            <pubDate>Tue, 08 Dec 2026 14:28:19 +0000</pubDate>
+            <dc:creator>daroc</dc:creator>
+        </item>
+        <item>
+            <title>Bluefin &quot;Dakotaraptor&quot; beta release</title>
+            <link>https://lwn.net/Articles/1112290/</link>
+            <description><![CDATA[LWN <a href="https://lwn.net/Articles/954059/">looked at the Bluefin distribution</a>
+three years ago; since then, the project has decided to drop the Fedora
+base and build its distribution from scratch.  The result has now been <a
+href="https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/">released
+in beta form</a>:
+<p>
+<blockquote class="bq">
+	We believe we can deliver a high-quality desktop using standard
+	Apache and CNCF projects without the need for intermediary legacy
+	distribution tooling. Bluefin should be able to stand on its own
+	feet and push the edge of modern desktop Linux. In order to do this
+	we must use the best tools.
+</blockquote>]]></description>
+            <guid>https://lwn.net/Articles/1112290/</guid>
+            <pubDate>Tue, 08 Dec 2026 14:59:35 +0000</pubDate>
+            <dc:creator>corbet</dc:creator>
+        </item>
+        <item>
+            <title>Firefox 162.0 released</title>
+            <link>https://lwn.net/Articles/1112323/</link>
+            <description><![CDATA[<p>
+<a href="https://www.firefox.com/en-US/firefox/162.0/releasenotes/">Version 162.0</a> of the Firefox web browser has been released, along with
+<a href="https://www.firefox.com/firefox/153.9.0/releasenotes/">corresponding</a> ESR
+<a href="https://www.firefox.com/firefox/115.47.0/releasenotes/">versions</a>. Interesting changes include the ability to support streaming uploads, declarative push notifications, and the <tt>--start-maximized</tt> command-line flag, which does what it sounds like it does. Copying the current tab's URL via keyboard shortcut will now automatically strip tracking parameters, as well.
+</p>]]></description>
+            <guid>https://lwn.net/Articles/1112323/</guid>
+            <pubDate>Tue, 08 Dec 2026 19:13:12 +0000</pubDate>
+            <dc:creator>daroc</dc:creator>
+        </item>
         <item>
             <title>Security updates for Monday</title>
             <link>https://lwn.net/Articles/1112004/</link>
