@@ -8,11 +8,156 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Wed, 09 Dec 2026 22:25:52 +0000</pubDate>
-        <lastBuildDate>Wed, 9 Dec 2026 22:27:10 +0000</lastBuildDate>
+        <pubDate>Thu, 10 Dec 2026 09:08:08 +0000</pubDate>
+        <lastBuildDate>Thu, 10 Dec 2026 10:39:19 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
+        <item>
+            <title>[$] Hardening system-call dispatch</title>
+            <link>https://lwn.net/Articles/1110591/</link>
+            <description><![CDATA[Much of the work the kernel does is in response to system calls, each of
+which is identified by a unique number.  When the kernel receives a
+system-call request, it must map that number to a specific function to call
+within the kernel.  This dispatch operation, clearly, must be carefully
+done; if dispatch goes off the rails, the integrity and security of the
+system will be lost in the ensuing wreckage.  So it is not surprising that
+attackers often focus on system-call dispatch as a way to compromise a
+system.  Much work has been done to harden this part of the kernel over the
+years; <a href="https://lwn.net/ml/all/20261102112549.714541309@infradead.org">this
+early-November patch series</a> from Peter Zijlstra is a set of small
+changes that aims to increase the security of this crucial kernel
+operation.]]></description>
+            <guid>https://lwn.net/Articles/1110591/</guid>
+            <pubDate>Wed, 02 Dec 2026 15:45:19 +0000</pubDate>
+            <dc:creator>corbet</dc:creator>
+        </item>
+        <item>
+            <title>[$] LWN.net Weekly Edition for December 3, 2026</title>
+            <link>https://lwn.net/Articles/1108400/</link>
+            <description><![CDATA[Inside this week's LWN.net Weekly Edition:
+        <p>
+        <ul>
+<li> <a href="https://lwn.net/Articles/1108400/">Front</a>: Assymetric cryptography; System-call dispatch; Tainting manual driver binding; DNF4 going away; Larger BPF programs; Agama and Tumbleweed.
+            <li> <a href="https://lwn.net/Articles/1108402/">Briefs</a>: PHP fixes; Last 5.x kernls; CachyOS release; openSUSE election; Pop!_OS 26.04; Firefox 161.0; LLVM relicencing; Quotes; ...
+            <li> <a href="https://lwn.net/Articles/1108403/">Announcements</a>: Newsletters, conferences, security updates, patches, and more.
+            </ul>]]></description>
+            <guid>https://lwn.net/Articles/1108400/</guid>
+            <pubDate>Thu, 03 Dec 2026 00:07:35 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
+        <item>
+            <title>[$] Asymmetric cryptography is feeling the squeeze</title>
+            <link>https://lwn.net/Articles/1110270/</link>
+            <description><![CDATA[<p>
+Asymmetric cryptography depends on having problems that are easy to solve if some
+private information is known, and hard to solve otherwise. What exactly "easy" and
+"hard" mean in this context may need some rethinking, however, following recent
+mathematical discoveries.
+Integer factorization (which
+<a href="https://en.wikipedia.org/wiki/RSA_cryptosystem">
+RSA</a> encryption relies on)
+<a href="https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-28-000015&version=1">
+has been discovered to be easier</a> than previously thought.
+Researchers from
+<a href="https://www.zju.edu.cn/english/">
+Zhejiang University</a> may have also figured
+out how to
+<a href="https://eprint.iacr.org/2026/3020.pdf">solve the discrete-logarithm
+problem</a> (which
+<a href="https://en.wikipedia.org/wiki/Elliptic-curve_cryptography">
+elliptic-curve cryptography</a> relies on)
+in sub-exponential time on a classical computer.
+Finally, a
+<a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf">
+separate advance</a> may
+<a href="https://cirg.org/statements/1/">
+expose theoretical flaws</a> in the most common <a href="https://lwn.net/Articles/973231/">post-quantum
+lattice-based encryption</a>.
+None of these discoveries pose
+practical risks to existing cryptosystems, but they do show that simply
+increasing key sizes will not be enough to keep cryptography safe in the long term.
+</p>]]></description>
+            <guid>https://lwn.net/Articles/1110270/</guid>
+            <pubDate>Tue, 01 Dec 2026 14:03:14 +0000</pubDate>
+            <dc:creator>daroc</dc:creator>
+        </item>
+        <item>
+            <title>[$] DNF4 and modularity slated to go away in Fedora 46</title>
+            <link>https://lwn.net/Articles/1108358/</link>
+            <description><![CDATA[<p>The Fedora Project <a href="https://lwn.net/Articles/969640/">switched to
+DNF5</a>, a <span class="nobreak">C++</span> rewrite of the <a
+href="https://docs.fedoraproject.org/en-US/quick-docs/dnf/">DNF package
+manager</a>, with the <a
+href="https://fedoramagazine.org/announcing-fedora-linux-41/">Fedora&#160;41</a>
+release in October&#160;2024. However, remnants of the legacy DNF4 stack remain
+in the distribution as well as throughout the tooling used to build and release
+Fedora Linux. This will require more planning and porting work before the DNF4
+components are removed for good. After a few weeks of deliberation and
+discussion, the <a href="https://docs.fedoraproject.org/en-US/fesco/">Fedora
+Engineering Steering Committee (FESCo)</a> has <a
+href="https://forge.fedoraproject.org/fesco/tickets/issues/3702#issuecomment-1378786">given
+the green light</a> to move forward with a <a
+href="https://fedoraproject.org/wiki/Changes/RemoveModularityAndDNF4Support">change
+proposal</a> to finally remove the legacy DNF4 software stack as well as the
+support for the <a
+href="https://fedoraproject.org/wiki/FAQ/Glossary#Fedora_Modularity">modularity initiative</a>
+that allowed multiple components with different lifecycles.</p>]]></description>
+            <guid>https://lwn.net/Articles/1108358/</guid>
+            <pubDate>Mon, 30 Nov 2026 16:25:11 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
+        <item>
+            <title>[$] Tainting (or not) on manual driver binding</title>
+            <link>https://lwn.net/Articles/1103714/</link>
+            <description><![CDATA[<a href="https://lwn.net/Articles/1101211/">Early in the 7.4 merge window</a>, Greg
+Kroah-Hartman applied a <a
+href="https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=fcbfaffee51a452cc8efcbaa3b88ec4595678424">patch</a>
+that caused the kernel to be marked as tainted whenever user space manually
+binds or unbinds a device driver to a device.  This change was meant to be
+a defense against a flood of spurious bug reports generated by fuzzers, but
+it also turned out to get in the way of some real use cases.  After some
+discussion, the patch has been reverted, but this situation hints at an
+area where better kernel interfaces are needed.]]></description>
+            <guid>https://lwn.net/Articles/1103714/</guid>
+            <pubDate>Wed, 25 Nov 2026 14:36:07 +0000</pubDate>
+            <dc:creator>corbet</dc:creator>
+        </item>
+        <item>
+            <title>[$] Bringing the Agama installer to openSUSE Tumbleweed</title>
+            <link>https://lwn.net/Articles/1107830/</link>
+            <description><![CDATA[<p>The <a href="https://opensuse.org/">openSUSE Project</a> has been working on
+the <a href="https://agama-project.github.io/">Agama installer</a> for four
+years; it was the default installer for <a
+href="https://lwn.net/Articles/1019688/">openSUSE&#160;Leap&#160;16.0</a> when
+it was released in 2025, and has been adopted by other openSUSE flavors as
+well. Now the project is gearing up to go all-in on Agama for <a
+href="https://get.opensuse.org/tumbleweed/">Tumbleweed</a>, the rolling-release
+edition that is meant to be where updates and new features land first. Even so,
+the community has concerns about losing some of <a
+href="https://yast.opensuse.org/">YaST's</a> legacy functionality and
+the impact on installing Tumbleweed on systems that have less RAM.</p>]]></description>
+            <guid>https://lwn.net/Articles/1107830/</guid>
+            <pubDate>Fri, 20 Nov 2026 14:49:13 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
+        <item>
+            <title>[$] Added indirection allows for larger BPF programs</title>
+            <link>https://lwn.net/Articles/1106537/</link>
+            <description><![CDATA[<p>
+The BPF verifier has historically worked by tracing every possible path of
+execution through a program, checking, at each instruction, that various safety
+properties hold. This works, but it can result in an exponential increase in the
+number of states that need checking in programs with complicated control-flow.
+Alexei Starovoitov, one of the kernel's core BPF maintainers, has shared
+<a href="https://lwn.net/ml/all/20261105204513.2230344-1-alexei.starovoitov@gmail.com/">
+a patch set</a> that substantially reworks how the verifier tracks states, in
+order to reduce the size of that exponential explosion.
+</p>]]></description>
+            <guid>https://lwn.net/Articles/1106537/</guid>
+            <pubDate>Thu, 19 Nov 2026 17:32:42 +0000</pubDate>
+            <dc:creator>daroc</dc:creator>
+        </item>
         <item>
             <title>Security updates for Wednesday</title>
             <link>https://lwn.net/Articles/1112672/</link>
