@@ -8,11 +8,81 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Fri, 11 Dec 2026 01:43:43 +0000</pubDate>
-        <lastBuildDate>Fri, 11 Dec 2026 03:54:16 +0000</lastBuildDate>
+        <pubDate>Fri, 11 Dec 2026 20:24:41 +0000</pubDate>
+        <lastBuildDate>Fri, 11 Dec 2026 20:28:56 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
+        <item>
+            <title>Security updates for Friday</title>
+            <link>https://lwn.net/Articles/1113163/</link>
+            <description><![CDATA[Security updates have been issued by <b>AlmaLinux</b> (.NET 11.0, cups, glibc, httpd and mod_http2, openssl, and redis), <b>Debian</b> (chromium, emacs, exim4, nsd, opensaml, samba, and tryton-server), <b>Fedora</b> (ansible, ansible-core, copyparty, curl, ffmpeg, gdm, golang, hostapd, nuclei, python-ezdxf, rust-sequoia-cert-store, rust-sequoia-chameleon-gnupg, rust-sequoia-git, rust-sequoia-net, rust-sequoia-octopus-librnp, rust-sequoia-sq, rust-sequoia-wot, rust-sqz, spoofdpi, and thunderbird), <b>Mageia</b> (libalsa2, libmodplug, libsndfile, packages, perl-Catalyst-Plugin-Authentication, perl-CGI, perl-Convert-ASN1, perl-Crypt-DSA, perl-Crypt-JWT, perl-Crypt-OpenSSL-X509, perl-Crypt-PBKDF2, perl-CryptX, perl-Furl, perl-HTML-FormHandler, perl-HTTP-Body, perl-HTTP-Parser-XS, perl-HTTP-Tiny, perl-libnet, perl-MIME-tools, perl-Net-IDN-Encode, perl-Plack, perl-Spreadsheet-XLSX, perl-SQL-Abstract, perl-Starlet, perl-Starman, python-lastversion, Sereal-Decoder, and xfsprogs), <b>SUSE</b> (ansible-core, apache-commons-codec, AppStream, appstream, bcel, bind, binutils, chromedriver, chromium, chromium, gn, crubit, cifs-utils, containerd, cpp13, cpp15, cyrus-imapd, cyrus-sasl, dpdk, efivar, emacs, etcd, evolution, fetchmail, firefox, flatpak, freeipmi, gcc13, gcc16, ghostscript, gimp, git, gnome-shell, gnutls, google-osconfig-agent, govulncheck-vulndb, grafana, GraphicsMagick, guava, hauler, ImageMagick, jline3, jsch, kernel, krb5, libass, libfontenc, libpng16, libreoffice, librsvg, libslirp, libsolv, libzypp, zypper, libsoup, libx11, libxml2, libxpm, libyang, mbedtls, mtools, nfs-utils, nodejs24, open-iscsi, openCryptoki, openjph, openvpn, packagekit, patch, perl-IO-Socket-SSL, perl-io-socket-ssl, perl-Net-DNS, perl-net-dns, perl-net-server, pgvector, policycoreutils, postgresql, postgresql18, postgresql14, postgresql15, postgresql16, postgresql17, psqlodbc, python-dnspython, python-GitPython, python-gitpython, python-hpack, python-jwcrypto, python-mocket, python-oauthlib, python-pillow, python-pyasn1, python-pymongo, python-setuptools, python-soupsieve, python-sqlparse, python-twisted, python-urllib3_1, python-uv, python310, python313-Django4, python313-pybars3, rabbitmq-server, rclone, re2c, rpcbind, rsyslog, salt, sccache, sdbootutil, skopeo, speex, sqlite3, sqlmap, squid, sssd, strongswan, stunnel, swtpm, velociraptor, vsftpd, wicked, wpa_supplicant, xwayland, zbar, zchunk, and zvbi), and <b>Ubuntu</b> (apache2, clamav, corosync, cron, cups, djvulibre, dojo, imagemagick, jq, kernel, libapache2-mod-auth-mellon, libnet-dns-perl, libnfs, libsamplerate, libtasn1-6, libupnp, libwmf, libxi, libxstream-java, libzstd, linux, linux-aws, linux-aws-5.15, linux-aws-fips, linux-azure, linux-azure-5.15, linux-azure-fips, linux-fips, linux-gcp, linux-gcp-5.15, linux-gcp-fips, linux-gke, linux-gkeop, linux-hwe-5.15, linux-ibm, linux-ibm-5.15, linux-kvm, linux-lowlatency, linux-lowlatency-hwe-5.15, linux-nvidia-tegra, linux-oracle, linux-oracle-5.15, linux, linux-aws, linux-aws-5.4, linux-aws-fips, linux-azure, linux-azure-5.4, linux-azure-fips, linux-bluefield, linux-fips, linux-gcp, linux-gcp-5.4, linux-gcp-fips, linux-hwe-5.4, linux-ibm, linux-ibm-5.4, linux-iot, linux-kvm, linux-oracle, linux-oracle-5.4, linux-raspi, linux-raspi-5.4, linux-xilinx-zynqmp, linux, linux-aws, linux-aws-6.8, linux-aws-fips, linux-azure, linux-azure-6.8, linux-azure-fde, linux-azure-fde-6.8, linux-azure-fips, linux-fips, linux-gcp, linux-gcp-6.8, linux-gcp-fips, linux-gke, linux-gkeop, linux-ibm, linux-ibm-6.8, linux-oracle, linux-oracle-6.8, linux, linux-aws, linux-aws-7.0, linux-azure, linux-azure-fde, linux-azure-fde-7.0, linux-gcp, linux-gcp-7.0, linux-gke, linux-ibm, linux-oem-7.0, linux-oracle-7.0, linux, linux-aws, linux-aws-fips, linux-aws-hwe, linux-azure, linux-azure-4.15, linux-azure-fips, linux-fips, linux-gcp, linux-gcp-4.15, linux-gcp-fips, linux-hwe, linux-kvm, linux-oracle, linux, linux-aws, linux-azure, linux-oracle, linux, linux-aws, linux-fips, linux-kvm, linux-lts-xenial, linux-azure-fde, linux-lowlatency, linux-nvidia, linux-nvidia, linux-nvidia-7.0, linux-nvidia-bos, linux-nvidia, linux-nvidia-lowlatency, linux-nvidia-6.8, linux-nvidia-tegra, linux-nvidia-tegra-5.15, linux-nvidia-tegra-igx, mbedtls, nextcloud-desktop, openvpn, paramiko, patch, php-horde-gollem, putty, rsyslog, strongswan, telegram-desktop, udisks2, and xrdp).]]></description>
+            <guid>https://lwn.net/Articles/1113163/</guid>
+            <pubDate>Fri, 11 Dec 2026 14:06:15 +0000</pubDate>
+            <dc:creator>daroc</dc:creator>
+        </item>
+        <item>
+            <title>OpenWrt changes its security policy</title>
+            <link>https://lwn.net/Articles/1112900/</link>
+            <description><![CDATA[<p>
+The 
+<a href="https://openwrt.org/">
+OpenWrt project</a> has 
+<a href="https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html">
+announced</a> that it will no longer provide support for previous major releases; each release will only be supported until the next major release is made. The announcement suggests that if any companies are depending on support for older versions of OpenWrt, they may wish to set up something like
+<a href="https://www.freexian.com/lts/debian/">Debian's long-term support service</a> with actual funding.
+</p>
+
+<blockquote class="bq">
+<p>
+Maintaining older releases requires significant effort. OpenWrt release 
+management is handled by a small group of volunteers in their spare time.
+</p>
+<p>
+By reducing the number of supported releases, we can focus our limited 
+resources on properly maintaining current versions.
+</p>
+<p>
+We want to be transparent about these limitations rather than create a 
+false sense of security by promising support we cannot reliably provide.
+</p>
+</blockquote>]]></description>
+            <guid>https://lwn.net/Articles/1112900/</guid>
+            <pubDate>Fri, 11 Dec 2026 14:06:23 +0000</pubDate>
+            <dc:creator>daroc</dc:creator>
+        </item>
+        <item>
+            <title>A critical Home Assistant bug</title>
+            <link>https://lwn.net/Articles/1113166/</link>
+            <description><![CDATA[<a
+href="https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/">Home
+Assistant 2026.12.2</a> has been released with a fix for <a
+href="https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/">a
+bug in the orjson module</a> that could allow a remote attacker to bypass
+authentication and access a system.  Remote access through Nabu Casa has
+been disabled for all unpatched systems, but can be re-enabled temporarily
+if needed.
+<p>
+Note that an update does <i>not</i> appear to be available for sites that
+were installed with the <a href="https://lwn.net/Articles/1022252/">deprecated</a> "core"
+or "supervised" methods.]]></description>
+            <guid>https://lwn.net/Articles/1113166/</guid>
+            <pubDate>Fri, 11 Dec 2026 14:45:49 +0000</pubDate>
+            <dc:creator>corbet</dc:creator>
+        </item>
+        <item>
+            <title>Fedora Elections open until January 7</title>
+            <link>https://lwn.net/Articles/1113190/</link>
+            <description><![CDATA[<p>
+The Fedora engineering steering committee (FESCo) elections for Fedora 45 are
+<a href="https://communityblog.fedoraproject.org/f45-fesco-election-interviews-and-voting-is-live/">officially open</a>. That announcement links to interviews with all nine candidates; they are competing for four open seats. People who have contributed to the Fedora project have until January 7 to 
+<a href="https://elections.fedoraproject.org/about/f45%20fesco%20election">
+cast their votes</a>.
+</p>]]></description>
+            <guid>https://lwn.net/Articles/1113190/</guid>
+            <pubDate>Fri, 11 Dec 2026 17:21:45 +0000</pubDate>
+            <dc:creator>daroc</dc:creator>
+        </item>
         <item>
             <title>Security updates for Thursday</title>
             <link>https://lwn.net/Articles/1112853/</link>
@@ -260,34 +330,6 @@ stable kernel updates have been released; each contains another large set
 of important fixes.]]></description>
             <guid>https://lwn.net/Articles/1111654/</guid>
             <pubDate>Sun, 06 Dec 2026 15:09:49 +0000</pubDate>
-            <dc:creator>corbet</dc:creator>
-        </item>
-        <item>
-            <title>Security updates for Friday</title>
-            <link>https://lwn.net/Articles/1111598/</link>
-            <description><![CDATA[Security updates have been issued by <b>AlmaLinux</b> (389-ds-base, 389-ds:1.4, clevis, freeradius, haproxy, mstflint, perl-HTTP-Date, perl-Net-DNS, postgresql-odbc, postgresql:15, python3.12, thunderbird, and tigervnc), <b>Debian</b> (chromium, freeradius, libvisio, mercurial, openssl, and tiff), <b>Fedora</b> (chromium, compat-gpgme124, erlang, fontconfig, gpgme, libdxfrw, librecad, mercurial, mkvtoolnix, moby-engine, mysql9.7, open-vm-tools, openvpn, perl-Email-Address-XS, php-zumba-json-serializer, python-uv-build, rust-archive-trait, rust-astral_async_http_range_reader, rust-astral_async_zip, rust-blake2, rust-blake2_0.10, rust-tar-codec, rust-tar-framing, and uv), <b>Mageia</b> (nodejs, perl-Dancer2, and spice), <b>Oracle</b> (.NET 10.0, gcc, glibc, and nodejs22), <b>Slackware</b> (ffmpeg and xz), <b>SUSE</b> (libbd_btrfs-devel, libnetpbm-devel, nova, open-vm-tools, perl-CGI, perl-Email-Sender, perl-HTTP-Body, perl-Net-IDN-Encode, perl-SQL-Abstract, pluto, polaris, python-Django, and xrdp), and <b>Ubuntu</b> (aodh, cimg, gdm3, gegl, gstreamer1.0, hplip, ipsec-tools, kamailio, kedpm, libbson-xs-perl, libexif, libfile-find-rule-perl, libgd-perl, libgphoto2, libhtml-parser-perl, libjdom1-java, libjson-xs-perl, libmaxminddb, libpgjava, libxml-parser-perl, lynis, mapserver, modules, mongo-c-driver, mujs, nasm, nbd, openh264, opensaml, optipng, orthanc, perl, php-horde-crypt, php-horde-data, php-horde-form, php-horde-image, php-horde-imp, pymatgen, python-reportlab, rsyslog, ruby-oj, samba, scrollz, shibboleth-sp, smb4k, sqlite3, starlette, tcpdf, tiff, twitter-bootstrap3, w3m, and yubikey-val).]]></description>
-            <guid>https://lwn.net/Articles/1111598/</guid>
-            <pubDate>Fri, 04 Dec 2026 14:15:12 +0000</pubDate>
-            <dc:creator>daroc</dc:creator>
-        </item>
-        <item>
-            <title>Security updates for Thursday</title>
-            <link>https://lwn.net/Articles/1111407/</link>
-            <description><![CDATA[Security updates have been issued by <b>AlmaLinux</b> (awscli2, edk2, emacs, freerdp, frr, frr10, gimp, git-lfs, kernel, kernel-rt, libfontenc, mstflint, nodejs:26, oci-seccomp-bpf-hook, postgresql, postgresql-odbc, postgresql:12, postgresql:15, postgresql:16, python-markdown, python-pyasn1, rsyslog, thunderbird, and xorg-x11-server-Xwayland), <b>Debian</b> (cups, linux-6.12, nginx, prosody, and wireless-regdb), <b>Fedora</b> (asymptote, cjose, composer, freerdp, java-25-openjdk, mysql8.4, python-virtualenv, roundcubemail, rust-rpm-sequoia, and tpm2-tss), <b>Mageia</b> (mongo-c-driver, ruby, and vim), <b>Oracle</b> (edk2, emacs, fence-agents, firefox, freerdp, frr, frr10, gimp, git, git-lfs, grafana, grafana-pcp, json-glib, kernel, libfontenc, libgsf, libmodulemd, libreswan, mariadb11.8, mariadb:10.11, maven:3.9, nodejs24, nodejs26, nodejs:22, nodejs:24, nodejs:26, oci-seccomp-bpf-hook, oVirt 4.5 ovirt-engine-keycloak, postgresql16, postgresql:15, postgresql:16, postgresql:18, python-markdown, python-pyasn1, python-urwid, python3.9, qt6-qt5compat, rsyslog, ruby, thunderbird, tomcat, and xorg-x11-server-Xwayland), <b>Slackware</b> (wpa_supplicant), <b>SUSE</b> (argocd-cli, dolphin, gleam, golang-github-prometheus-alertmanager, google-extension-manager, guava, hivex, java-1_8_0-openj9, kdeconnect-kde, and libaec-devel), and <b>Ubuntu</b> (adminer, alsa-lib, ark, atop, botan3, c-icap, checkstyle, cjose, cockpit, commons-io, couchdb, csync2, cyrus-sasl2, datatables.js, discount, djangorestframework, dlt-daemon, dom4j, emacs, evince, evolution, filezilla, firewalld, freeipa, freerdp3, fusiondirectory, gegl, giflib, gpgme1.0, gst-libav1.0, ikiwiki, imagemagick, ircii, jpeg-xl, kdepim-runtime, ksh, ldb, libdata-entropy-perl, libeot, libjdom2-java, libmatio, libmicrohttpd, librest, libsdl2-image, libstb, libusrsctp, libyang, lldpd, lucene-solr, mbedtls, mercurial, mgetty, milkytracker, mistral-dashboard, mkvtoolnix, mpv, mruby, nasm, netatalk, nghttp2, node-log4js, node-postcss, node-tmp, node-xml2js, ntp, opendkim, openexr, openssl, osslsigncode, pdfcrack, pgbouncer, pidgin, puma, pymongo, python-h2, python-jwcrypto, python-treq, r-cran-gh, r-cran-readxl, radare2, rapidjson, ruby-httparty, ruby-i18n, ruby-rails-html-sanitizer, ruby-yajl, sddm, sendmail, sentry-python, simplesamlphp, slirp, slurm-wlm, spice-gtk, sqlite3, teeworlds, tinc, trapperkeeper-authorization-clojure, tryton-sao, undertow, unrar-nonfree, util-linux, vtk9, xawtv, xfig, xfpt, xterm, xymon, and zoneminder).]]></description>
-            <guid>https://lwn.net/Articles/1111407/</guid>
-            <pubDate>Thu, 03 Dec 2026 13:52:30 +0000</pubDate>
-            <dc:creator>daroc</dc:creator>
-        </item>
-        <item>
-            <title>NixOS 26.11 released</title>
-            <link>https://lwn.net/Articles/1111447/</link>
-            <description><![CDATA[<a href="https://nixos.org/blog/announcements/2026/nixos-2611/">Version
-26.11</a> of the NixOS distribution has been released.  This release
-includes 8,486 new packages, on top of the 23,965 existing packages that
-have been updated.  Significant updates include GNOME&#160;51 and
-GCC&#160;16.]]></description>
-            <guid>https://lwn.net/Articles/1111447/</guid>
-            <pubDate>Thu, 03 Dec 2026 23:50:04 +0000</pubDate>
             <dc:creator>corbet</dc:creator>
         </item>
     </channel>
