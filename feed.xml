@@ -8,11 +8,36 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Sun, 13 Dec 2026 16:04:36 +0000</pubDate>
-        <lastBuildDate>Sun, 13 Dec 2026 16:26:47 +0000</lastBuildDate>
+        <pubDate>Mon, 14 Dec 2026 06:37:22 +0000</pubDate>
+        <lastBuildDate>Mon, 14 Dec 2026 06:38:35 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
+        <item>
+            <title>Kernel prepatch 7.4-rc7</title>
+            <link>https://lwn.net/Articles/1113256/</link>
+            <description><![CDATA[The <a href="https://lwn.net/Articles/1113255/">7.4-rc7</a> kernel prepatch has been
+released for testing.  Linus Torvalds is once again encouraging maintainers
+to get their pull requests together before the holidays.
+<p>
+<blockquote class="bq">
+	If it didn't happen before the holidays, it sure as hell shouldn't
+	happen *during* the holidays.
+<p>
+	In fact, just ignore that LLM noise for the season - just delete
+	it.  No need to feel guilty about ignoring it.  The machines will
+	happily repeat it endlessly later anyway, you're not missing
+	anything important.
+</blockquote>
+<p>
+As of -rc7, this development cycle has seen contributions from 3,463
+developers, an astonishing 1,037 of whom are first-time kernel
+contributors.  Subscribers can see <a href="https://lwn.net/ksdb/releases/v7.4/">the KSDB
+7.4 page</a> for details.]]></description>
+            <guid>https://lwn.net/Articles/1113256/</guid>
+            <pubDate>Sun, 13 Dec 2026 23:42:38 +0000</pubDate>
+            <dc:creator>corbet</dc:creator>
+        </item>
         <item>
             <title>Security updates for Friday</title>
             <link>https://lwn.net/Articles/1113163/</link>
@@ -291,46 +316,6 @@ in beta form</a>:
             <guid>https://lwn.net/Articles/1112004/</guid>
             <pubDate>Mon, 07 Dec 2026 14:27:24 +0000</pubDate>
             <dc:creator>daroc</dc:creator>
-        </item>
-        <item>
-            <title>Kernel prepatch 7.4-rc6</title>
-            <link>https://lwn.net/Articles/1111669/</link>
-            <description><![CDATA[The <a href="https://lwn.net/Articles/1111668/">7.4-rc6</a> kernel prepatch is out for
-testing.  Linus said that things are beginning to settle, and is
-encouraging maintainers to get their 7.5 pull requests ready early:
-<p>
-<blockquote class="bq">
-	Put another way: the next merge window will be a very leisurely one
-	and I expect to drag my feet because I have family around and other
-	things to do. But that does *not* mean that pull requests could
-	then be late.
-<p>
-	Quite the reverse: I would want everybody else to get their pull
-	requests lined up early, so that all the other maintainers can also
-	go into holiday food coma hibernation mode.
-<p>
-	Let's make the holiday season quiet and calm for everybody. Line
-	everything up *before* xmas. Send me your pull request for 7.5, and
-	then just close up shop.
-</blockquote>]]></description>
-            <guid>https://lwn.net/Articles/1111669/</guid>
-            <pubDate>Mon, 07 Dec 2026 00:22:57 +0000</pubDate>
-            <dc:creator>corbet</dc:creator>
-        </item>
-        <item>
-            <title>Five more stable kernel updates</title>
-            <link>https://lwn.net/Articles/1111654/</link>
-            <description><![CDATA[The
-<a href="https://lwn.net/Articles/1111655/">7.3.8</a>,
-<a href="https://lwn.net/Articles/1111656/">6.18.67</a>,
-<a href="https://lwn.net/Articles/1111657/">6.12.121</a>,
-<a href="https://lwn.net/Articles/1111658/">6.6.164</a>, and
-<a href="https://lwn.net/Articles/1111659/">6.1.194</a>
-stable kernel updates have been released; each contains another large set
-of important fixes.]]></description>
-            <guid>https://lwn.net/Articles/1111654/</guid>
-            <pubDate>Sun, 06 Dec 2026 15:09:49 +0000</pubDate>
-            <dc:creator>corbet</dc:creator>
         </item>
     </channel>
 </rss>
