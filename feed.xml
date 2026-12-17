@@ -8,11 +8,19 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Thu, 17 Dec 2026 06:48:47 +0000</pubDate>
-        <lastBuildDate>Thu, 17 Dec 2026 07:36:19 +0000</lastBuildDate>
+        <pubDate>Thu, 17 Dec 2026 14:07:47 +0000</pubDate>
+        <lastBuildDate>Thu, 17 Dec 2026 14:39:03 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
+        <item>
+            <title>Security updates for Thursday</title>
+            <link>https://lwn.net/Articles/1114731/</link>
+            <description><![CDATA[Security updates have been issued by <b>AlmaLinux</b> (389-ds-base, cifs-utils, dbus, evince, expat, fontforge, freerdp, gnupg2, grafana, gstreamer1-plugins-bad-free, gstreamer1-plugins-good, httpd:2.4, image-builder, iperf3, kernel, kernel-rt, libreswan, mod_md, mod_security, oci-delta, patch, podman, python-dns, redis:6, rpm, thunderbird, unbound, webkit2gtk3, and xorg-x11-server-Xwayland), <b>Debian</b> (ark, kernel, puppetserver, samba, shadow, and strongswan), <b>Fedora</b> (antiword, compat-gpgme124, dnf5, dnsdist, dokuwiki, httpd, libcdio, libtpms, mariadb-connector-c, NetworkManager-ssh, perl-Error, perl-libnet, polkit, python-soupsieve, python3-docs, python3.14, python3.15, and sgx-pccs), <b>Mageia</b> (admesh, apache, curl, efivar, erlang, freerdp, gdal, libreoffice, mingw-dbus, openexr, packages, python-orjson, sbc, schismtracker, sqlite3, weechat, and xz), <b>Oracle</b> (.NET 11.0, 389-ds-base, cockpit-appstream, emacs, expat, fontforge, freerdp, git-lfs, glib2, glibc, golang, gstreamer1-plugins-bad-free, gstreamer1-plugins-good, httpd:2.4, iperf3, kernel, maven:3.8, mod_md, mod_security, patch, php:8.4, python-dns, redis:6, redis:7, rsyslog, thunderbird, and webkit2gtk3), <b>Red Hat</b> (vim), <b>SUSE</b> (amazon-ecs-init, apache2-mod_auth_mellon, c-ares, containerized-data-importer1.65, containerized-data-importer1.66, cyrus-sasl, dhcp, dnsmasq, expat, firefox, fluidsynth, gcc15, gegl, glib-networking, gpgme, gradle, gradle-bootstrap, grafana, headscale, helm, jfrog-cli, krb5, kubernetes, libgpg-error, libheif, libical, libmupdf28_6, libnetpbm-devel, librecad, librelp, libselinux, libsemanage, libsoup, libstoragemgmt, libtirpc, libvirt, libvisio, mariadb104, net-snmp, nm-configurator, nodejs22, openssh, packagekit, patool, perl-Data-Dump-Streamer, perl-Net-DNS, policycoreutils, poppler, postgresql14, postgresql15, protoc-gen-go-grpc, python-anyio, python-configobj, python-httpx, sdbootutil, sssd, tiff, util-linux, and zstd), and <b>Ubuntu</b> (avahi, commons-text, deepdiff, elfutils, fast-cpp-csv-parser, fex, gdk-pixbuf, gstreamer1.0, jpeg-xl, kernel, libgd2, libgeotiff, libhtml-gumbo-perl, libpgobject-util-dbadmin-perl, libtoxcore, linux, linux-aws, linux-aws-5.4, linux-aws-fips, linux-azure, linux-azure-5.4, linux-bluefield, linux-fips, linux-gcp, linux-gcp-5.4, linux-gcp-fips, linux-hwe-5.4, linux-ibm, linux-ibm-5.4, linux-iot, linux-kvm, linux-oracle, linux-oracle-5.4, linux-xilinx-zynqmp, linux, linux-aws, linux-aws-hwe, linux-azure, linux-azure-4.15, linux-azure-fips, linux-fips, linux-gcp, linux-gcp-4.15, linux-gcp-fips, linux-hwe, linux-kvm, linux-oracle, linux, linux-aws, linux-fips, linux-kvm, linux-lts-xenial, lua-bitop, mawk, neatvnc, node-deep-extend, node-ejs, node-extend, node-getobject, node-growl, node-macaddress, node-mixin-deep, password-store, pkgconf, pydicom, pydrive2, python-idna, python-kafka, python-kdcproxy, python-keystonemiddleware, python-matrix-nio, python-pip, python-semver, python-sh, python-wcmatch, python3.12, recon-ng, redis, rmysql, rope, rrdtool, rsync, ruby-asciidoctor-include-ext, ruby-commonmarker, setuptools, shadow, sssd, tintin++, tomb, tomcat9, tomcat10, tomcat11, uglifyjs, and vim).]]></description>
+            <guid>https://lwn.net/Articles/1114731/</guid>
+            <pubDate>Thu, 17 Dec 2026 14:07:47 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
         <item>
             <title>[$] LWN.net Weekly Edition for December 10, 2026</title>
             <link>https://lwn.net/Articles/1111140/</link>
@@ -375,151 +383,6 @@ cast their votes</a>.
             <description><![CDATA[Security updates have been issued by <b>AlmaLinux</b> (flatpak, gcc-toolset-16-gcc, glib2, iscsi-initiator-utils, kernel, luksmeta, maven:3.8, netpbm, osbuild-composer, python-zstandard, python3.9, qt5-qtbase, resource-agents, rpm, valkey, wpa_supplicant, and zstd), <b>Debian</b> (apache2, containerd, exim4, firefox-esr, imagemagick, and thunderbird), <b>Fedora</b> (bpfman, curl, erlang-cowlib, exim, janus, perl-Email-Address-XS, pipx, and rust-sequoia-openpgp), <b>Mageia</b> (apache-mod_perl, fuse-overlayfs, librelp, libtirpc, libvisio, packages, and tpm2-tss), <b>Slackware</b> (httpd), <b>SUSE</b> (alsa, amazon-ssm-agent, cosign, fltk, gcc16, glibc, gnutls, libass, libnfs, libslirp, libxml2, libXtst, netpbm, nfs-utils, openssh, openssh-askpass-gnome, pcre2, perl-MIME-tools, postgresql15, postgresql16, python-aiohttp, python-brotlipy, python-scp, systemd, and zchunk), and <b>Ubuntu</b> (barbican, cups, dcmtk, expat, freecad, glance, graphicsmagick, haproxy, icinga2, jbig2dec, knot-resolver, lasso, libdata-entropy-perl, libheif, libmodbus, libx11, libxi, libzypp, lrzip, mesa, mono, mpg123, nagvis, node-babel7, node-tar, nova, openvswitch, php-horde-kronolith, policykit-1, pure-ftpd, python-asyncssh, python-httplib2, sqlalchemy, sudo, taglib, and tar).]]></description>
             <guid>https://lwn.net/Articles/1112853/</guid>
             <pubDate>Thu, 10 Dec 2026 14:17:13 +0000</pubDate>
-            <dc:creator>daroc</dc:creator>
-        </item>
-        <item>
-            <title>[$] Hardening system-call dispatch</title>
-            <link>https://lwn.net/Articles/1110591/</link>
-            <description><![CDATA[Much of the work the kernel does is in response to system calls, each of
-which is identified by a unique number.  When the kernel receives a
-system-call request, it must map that number to a specific function to call
-within the kernel.  This dispatch operation, clearly, must be carefully
-done; if dispatch goes off the rails, the integrity and security of the
-system will be lost in the ensuing wreckage.  So it is not surprising that
-attackers often focus on system-call dispatch as a way to compromise a
-system.  Much work has been done to harden this part of the kernel over the
-years; <a href="https://lwn.net/ml/all/20261102112549.714541309@infradead.org">this
-early-November patch series</a> from Peter Zijlstra is a set of small
-changes that aims to increase the security of this crucial kernel
-operation.]]></description>
-            <guid>https://lwn.net/Articles/1110591/</guid>
-            <pubDate>Wed, 02 Dec 2026 15:45:19 +0000</pubDate>
-            <dc:creator>corbet</dc:creator>
-        </item>
-        <item>
-            <title>[$] LWN.net Weekly Edition for December 3, 2026</title>
-            <link>https://lwn.net/Articles/1108400/</link>
-            <description><![CDATA[Inside this week's LWN.net Weekly Edition:
-        <p>
-        <ul>
-<li> <a href="https://lwn.net/Articles/1108400/">Front</a>: Assymetric cryptography; System-call dispatch; Tainting manual driver binding; DNF4 going away; Larger BPF programs; Agama and Tumbleweed.
-            <li> <a href="https://lwn.net/Articles/1108402/">Briefs</a>: PHP fixes; Last 5.x kernls; CachyOS release; openSUSE election; Pop!_OS 26.04; Firefox 161.0; LLVM relicencing; Quotes; ...
-            <li> <a href="https://lwn.net/Articles/1108403/">Announcements</a>: Newsletters, conferences, security updates, patches, and more.
-            </ul>]]></description>
-            <guid>https://lwn.net/Articles/1108400/</guid>
-            <pubDate>Thu, 03 Dec 2026 00:07:35 +0000</pubDate>
-            <dc:creator>jzb</dc:creator>
-        </item>
-        <item>
-            <title>[$] Asymmetric cryptography is feeling the squeeze</title>
-            <link>https://lwn.net/Articles/1110270/</link>
-            <description><![CDATA[<p>
-Asymmetric cryptography depends on having problems that are easy to solve if some
-private information is known, and hard to solve otherwise. What exactly "easy" and
-"hard" mean in this context may need some rethinking, however, following recent
-mathematical discoveries.
-Integer factorization (which
-<a href="https://en.wikipedia.org/wiki/RSA_cryptosystem">
-RSA</a> encryption relies on)
-<a href="https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-28-000015&version=1">
-has been discovered to be easier</a> than previously thought.
-Researchers from
-<a href="https://www.zju.edu.cn/english/">
-Zhejiang University</a> may have also figured
-out how to
-<a href="https://eprint.iacr.org/2026/3020.pdf">solve the discrete-logarithm
-problem</a> (which
-<a href="https://en.wikipedia.org/wiki/Elliptic-curve_cryptography">
-elliptic-curve cryptography</a> relies on)
-in sub-exponential time on a classical computer.
-Finally, a
-<a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf">
-separate advance</a> may
-<a href="https://cirg.org/statements/1/">
-expose theoretical flaws</a> in the most common <a href="https://lwn.net/Articles/973231/">post-quantum
-lattice-based encryption</a>.
-None of these discoveries pose
-practical risks to existing cryptosystems, but they do show that simply
-increasing key sizes will not be enough to keep cryptography safe in the long term.
-</p>]]></description>
-            <guid>https://lwn.net/Articles/1110270/</guid>
-            <pubDate>Tue, 01 Dec 2026 14:03:14 +0000</pubDate>
-            <dc:creator>daroc</dc:creator>
-        </item>
-        <item>
-            <title>[$] DNF4 and modularity slated to go away in Fedora 46</title>
-            <link>https://lwn.net/Articles/1108358/</link>
-            <description><![CDATA[<p>The Fedora Project <a href="https://lwn.net/Articles/969640/">switched to
-DNF5</a>, a <span class="nobreak">C++</span> rewrite of the <a
-href="https://docs.fedoraproject.org/en-US/quick-docs/dnf/">DNF package
-manager</a>, with the <a
-href="https://fedoramagazine.org/announcing-fedora-linux-41/">Fedora&#160;41</a>
-release in October&#160;2024. However, remnants of the legacy DNF4 stack remain
-in the distribution as well as throughout the tooling used to build and release
-Fedora Linux. This will require more planning and porting work before the DNF4
-components are removed for good. After a few weeks of deliberation and
-discussion, the <a href="https://docs.fedoraproject.org/en-US/fesco/">Fedora
-Engineering Steering Committee (FESCo)</a> has <a
-href="https://forge.fedoraproject.org/fesco/tickets/issues/3702#issuecomment-1378786">given
-the green light</a> to move forward with a <a
-href="https://fedoraproject.org/wiki/Changes/RemoveModularityAndDNF4Support">change
-proposal</a> to finally remove the legacy DNF4 software stack as well as the
-support for the <a
-href="https://fedoraproject.org/wiki/FAQ/Glossary#Fedora_Modularity">modularity initiative</a>
-that allowed multiple components with different lifecycles.</p>]]></description>
-            <guid>https://lwn.net/Articles/1108358/</guid>
-            <pubDate>Mon, 30 Nov 2026 16:25:11 +0000</pubDate>
-            <dc:creator>jzb</dc:creator>
-        </item>
-        <item>
-            <title>[$] Tainting (or not) on manual driver binding</title>
-            <link>https://lwn.net/Articles/1103714/</link>
-            <description><![CDATA[<a href="https://lwn.net/Articles/1101211/">Early in the 7.4 merge window</a>, Greg
-Kroah-Hartman applied a <a
-href="https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=fcbfaffee51a452cc8efcbaa3b88ec4595678424">patch</a>
-that caused the kernel to be marked as tainted whenever user space manually
-binds or unbinds a device driver to a device.  This change was meant to be
-a defense against a flood of spurious bug reports generated by fuzzers, but
-it also turned out to get in the way of some real use cases.  After some
-discussion, the patch has been reverted, but this situation hints at an
-area where better kernel interfaces are needed.]]></description>
-            <guid>https://lwn.net/Articles/1103714/</guid>
-            <pubDate>Wed, 25 Nov 2026 14:36:07 +0000</pubDate>
-            <dc:creator>corbet</dc:creator>
-        </item>
-        <item>
-            <title>[$] Bringing the Agama installer to openSUSE Tumbleweed</title>
-            <link>https://lwn.net/Articles/1107830/</link>
-            <description><![CDATA[<p>The <a href="https://opensuse.org/">openSUSE Project</a> has been working on
-the <a href="https://agama-project.github.io/">Agama installer</a> for four
-years; it was the default installer for <a
-href="https://lwn.net/Articles/1019688/">openSUSE&#160;Leap&#160;16.0</a> when
-it was released in 2025, and has been adopted by other openSUSE flavors as
-well. Now the project is gearing up to go all-in on Agama for <a
-href="https://get.opensuse.org/tumbleweed/">Tumbleweed</a>, the rolling-release
-edition that is meant to be where updates and new features land first. Even so,
-the community has concerns about losing some of <a
-href="https://yast.opensuse.org/">YaST's</a> legacy functionality and
-the impact on installing Tumbleweed on systems that have less RAM.</p>]]></description>
-            <guid>https://lwn.net/Articles/1107830/</guid>
-            <pubDate>Fri, 20 Nov 2026 14:49:13 +0000</pubDate>
-            <dc:creator>jzb</dc:creator>
-        </item>
-        <item>
-            <title>[$] Added indirection allows for larger BPF programs</title>
-            <link>https://lwn.net/Articles/1106537/</link>
-            <description><![CDATA[<p>
-The BPF verifier has historically worked by tracing every possible path of
-execution through a program, checking, at each instruction, that various safety
-properties hold. This works, but it can result in an exponential increase in the
-number of states that need checking in programs with complicated control-flow.
-Alexei Starovoitov, one of the kernel's core BPF maintainers, has shared
-<a href="https://lwn.net/ml/all/20261105204513.2230344-1-alexei.starovoitov@gmail.com/">
-a patch set</a> that substantially reworks how the verifier tracks states, in
-order to reduce the size of that exponential explosion.
-</p>]]></description>
-            <guid>https://lwn.net/Articles/1106537/</guid>
-            <pubDate>Thu, 19 Nov 2026 17:32:42 +0000</pubDate>
             <dc:creator>daroc</dc:creator>
         </item>
     </channel>
