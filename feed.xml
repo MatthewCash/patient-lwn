@@ -8,11 +8,130 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Wed, 16 Dec 2026 19:39:04 +0000</pubDate>
-        <lastBuildDate>Wed, 16 Dec 2026 19:51:39 +0000</lastBuildDate>
+        <pubDate>Thu, 17 Dec 2026 00:15:33 +0000</pubDate>
+        <lastBuildDate>Thu, 17 Dec 2026 01:18:10 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
+        <item>
+            <title>[$] LWN.net Weekly Edition for December 10, 2026</title>
+            <link>https://lwn.net/Articles/1111140/</link>
+            <description><![CDATA[Inside this week's LWN.net Weekly Edition:
+        <p>
+        <ul>
+<li> <a href="https://lwn.net/Articles/1111140/">Front</a>: Varlink + systemd; APT repositories; Scatterlist removal; Debating the hierarchical bandwidth server; Publii.
+            <li> <a href="https://lwn.net/Articles/1111142/">Briefs</a>: Bluefin beta; NixOS 26.11; Firefox 162.0; Quotes; ...
+            <li> <a href="https://lwn.net/Articles/1111143/">Announcements</a>: Newsletters, conferences, security updates, patches, and more.
+            </ul>]]></description>
+            <guid>https://lwn.net/Articles/1111140/</guid>
+            <pubDate>Thu, 10 Dec 2026 00:10:15 +0000</pubDate>
+            <dc:creator>jake</dc:creator>
+        </item>
+        <item>
+            <title>[$] More debate around the hierarchical bandwidth server</title>
+            <link>https://lwn.net/Articles/1110599/</link>
+            <description><![CDATA[<p>
+The Linux kernel has supported realtime process scheduling since 1995,
+but it has not been easy to configure realtime processes correctly. The existing
+settings, while functional, make it possible to destabilize a system and add
+undue complexity to the scheduler code. The
+<a href="https://lwn.net/Articles/1024757/">
+hierarchical constant bandwidth server</a> is designed to address that problem.
+The patch series was posted by Yuri Andriaccio, although it contains work from
+Luca Abeni as well, and is now in its
+<a href="https://lwn.net/ml/all/20261109163616.195264-1-yurand2000@gmail.com/">
+seventh revision</a>. It has prompted a lengthy discussion about what the
+user-visible interface for the bandwidth server should look like. There is a
+tradeoff to make between precise control and intuitive clarity; the
+scheduling developers seem to have decided on the former.
+</p>]]></description>
+            <guid>https://lwn.net/Articles/1110599/</guid>
+            <pubDate>Wed, 09 Dec 2026 14:53:50 +0000</pubDate>
+            <dc:creator>daroc</dc:creator>
+        </item>
+        <item>
+            <title>[$] Debian APT may obsolete some repository configurations in 2027</title>
+            <link>https://lwn.net/Articles/1108845/</link>
+            <description><![CDATA[<p>A <a
+href="https://security-tracker.debian.org/tracker/CVE-2026-109518">critical
+security flaw</a> (CVE-2026-109518) was recently discovered in Debian's <a
+href="https://salsa.debian.org/apt-team/apt#apt">Advanced Package Tool</a>
+(APT) that could have allowed the installation of an attacker-controlled
+package, resulting in remote-code execution. While that was <a
+href="https://lwn.net/Articles/1105225/">quickly patched</a>, the
+vulnerability has prompted APT maintainer, Julian Andres Klode, to
+start removing some of APT's support for "<q>legacy repository
+formats</q>". He has <a
+href="https://lwn.net/ml/all/av7_w0YhAlMjzbjL%40jak-t14-g3/">sent a
+notice</a> to Debian's announcement list for developers stating that,
+beginning in&#160;2027, support for some legacy formats may be removed from stable
+versions of Debian. As a result, Debian users&mdash;and owners of Debian package
+repositories&mdash;may need to make some changes to ensure that updates go
+smoothly.</p>]]></description>
+            <guid>https://lwn.net/Articles/1108845/</guid>
+            <pubDate>Tue, 08 Dec 2026 15:00:11 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
+        <item>
+            <title>[$] A native API for Linux configuration: varlink + systemd</title>
+            <link>https://lwn.net/Articles/1107815/</link>
+            <description><![CDATA[At <a
+href="https://events.linuxfoundation.org/open-source-summit-europe/">Open
+Source Summit Europe</a> 2026, held in Prague, Czechia in October, Lennart
+Poettering gave a presentation on the <a
+href="https://varlink.org/">varlink</a> interprocess-communication
+mechanism and how systemd is using it to provide remote-access APIs for
+controlling Linux systems.  Varlink is fairly minimal, unlike <a
+href="https://en.wikipedia.org/wiki/D-Bus">D-Bus</a>, which
+is effectively being replaced in systemd; existing D-Bus functionality is
+being maintained, but new features are likely to be varlink-only.  Overall,
+he believes that more projects should be considering a move to varlink.]]></description>
+            <guid>https://lwn.net/Articles/1107815/</guid>
+            <pubDate>Mon, 07 Dec 2026 17:36:05 +0000</pubDate>
+            <dc:creator>jake</dc:creator>
+        </item>
+        <item>
+            <title>[$] A step toward scatterlist removal</title>
+            <link>https://lwn.net/Articles/1111121/</link>
+            <description><![CDATA[In order to obtain reasonable performance, devices on a system must be able
+to perform <span class="nobreak">I/O</span> directly to and from system
+memory, without involving the CPU.  Controlling these DMA transfers
+requires a fair amount of infrastructure within the kernel.  One of the
+oldest pieces of this infrastructure is the "scatterlist", which describes
+an <span class="nobreak">I/O</span> transfer in the address spaces seen by
+both the CPU and the device in question.  Scatterlists have been showing
+their age for some time, and various parts of the kernel have been moving
+away from them.  <a
+href="https://lwn.net/ml/all/20261201-dmabuf_shared_buf_v1_xe_rc5-v1-0-b672717c7fc9@nvidia.com">This
+patch series</a> from Alistair Popple is an attempt to move the <a
+href="https://docs.kernel.org/driver-api/dma-buf.html">dma-buf
+subsystem</a> away from scatterlists, but it is meant to have wider
+applicability.]]></description>
+            <guid>https://lwn.net/Articles/1111121/</guid>
+            <pubDate>Fri, 04 Dec 2026 14:51:46 +0000</pubDate>
+            <dc:creator>corbet</dc:creator>
+        </item>
+        <item>
+            <title>[$] Publii: a headless CMS for static web sites</title>
+            <link>https://lwn.net/Articles/1109473/</link>
+            <description><![CDATA[<p><a href="https://en.wikipedia.org/wiki/Static_site_generator">Static-site
+generators</a> have long been popular with some bloggers and web-site
+administrators&mdash;but some non-technical users have tended to prefer <a
+href="https://wordpress.org/">WordPress</a> and other content-management systems
+that offer WYSIWYG editors and push-button publishing. However, the constant
+stream of LLM-discovered security flaws makes static sites more attractive than
+ever. <a href="https://getpublii.com/">Publii</a>, a cross-platform desktop
+application that serves as a <a
+href="https://en.wikipedia.org/wiki/Headless_content_management_system">headless
+content-management system</a> (CMS), offers a compromise: a simple way to manage
+and publish sites without needing to secure a publicly accessible CMS. The <a
+href="https://getpublii.com/blog/release-048.html">most recent feature
+release</a> introduced live site previews, an improved WordPress importer, and
+the ability to work on multiple sites at once.</p>]]></description>
+            <guid>https://lwn.net/Articles/1109473/</guid>
+            <pubDate>Thu, 03 Dec 2026 14:06:59 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
         <item>
             <title>Security updates for Wednesday</title>
             <link>https://lwn.net/Articles/1114412/</link>
@@ -401,14 +520,6 @@ order to reduce the size of that exponential explosion.
 </p>]]></description>
             <guid>https://lwn.net/Articles/1106537/</guid>
             <pubDate>Thu, 19 Nov 2026 17:32:42 +0000</pubDate>
-            <dc:creator>daroc</dc:creator>
-        </item>
-        <item>
-            <title>Security updates for Wednesday</title>
-            <link>https://lwn.net/Articles/1112672/</link>
-            <description><![CDATA[Security updates have been issued by <b>Debian</b> (dbus, glibc, kernel, pgbouncer, strongswan, and util-linux), <b>Fedora</b> (389-ds-base, boomaga, budgie-control-center, c2esp, chromium, cinnamon-settings-daemon, cups, cups-browsed, cups-filters, cups-pdf, cups-pk-helper, darktable, dymo-cups-drivers, dymo-cups-drivers-lw5xx, foo2zjs, freeipa, freerdp, freerdp2, ghostscript, gnome-control-center, gnome-settings-daemon, gtk2, gtk3, gtk4, gutenprint, hplip, jfrog-cli, kdelibs, kdelibs3, libcupsfilters, libppd, libreoffice, libtevent, lprint, netatalk, nodejs22, nodejs26, open-vm-tools, pappl, pappl-retrofit, paps, perl-JSON-PP, perl-Net-CUPS, plasma-print-manager, printer-driver-brlaser, prosody, ptouch-driver, python-aiohttp, python-cups, python-pycryptodomex, python-pysequoia, qpdfview, qt5-qtbase, qt6-qtbase, remmina, rust-sequoia-keystore-server, rust-sequoia-policy-config, rust-sequoia-sop, rust-sequoia-sqv, samba, scribus, splix, sstp-client, sudo-rs, system-config-printer, unrealircd, wine, x2goclient, and xpdf), <b>Oracle</b> (bind, gcc, glib2, haproxy, iscsi-initiator-utils, json-glib, kernel, mstflint, openssl, osbuild-composer, qt5-qtbase, spice, tigervnc, valkey, and zstd), <b>Slackware</b> (cups, mozilla-firefox, and mozilla-thunderbird), <b>SUSE</b> (alloy, alsa, amazon-ecs-init, axis, binutils, cockpit, cosign, cpp14, crun, curl, cyrus-sasl, diffutils, distribution-registry, dpdk, efivar, emacs, expat, fetchmail, fltk, freeipmi, fuse-overlayfs, gcc13, gcc14, gcc7, ggml-devel, gnutls, google-osconfig-agent, gpsd, guava, kernel, kernel-devel, krb5, krb5-mini, lemon, libgit2, libmodplug, libpff-devel-20261030, libphdi-devel-20260902, libQt6WebSockets6, libslirp, libsolv, libzypp, zypper, libsoup2, libXtst, openssh, openvpn, parted, patch, perl-DBI, perl-HTTP-Headers-ActionPack, perl-Text-CSV_XS, perl-text-csv_xs, perl-YAML, pgvector, phodav, poppler, postgresql16, postgresql17, postgresql18, python-anyio, python-dnspython, python-M2Crypto, python-m2crypto, python-oauthlib, python-Pillow, python-pyasn1, python-scp, python-tornado6, python-urllib3_1, python3, python313, python3-dulwich, rpcbind, rustup, sqlite3, squid, sssd, strongswan, systemd, tomcat, tomcat10, tomcat11, unbound, velociraptor, vexctl, virtiofsd, vsftpd, and wpa_supplicant), and <b>Ubuntu</b> (389-ds-base, ansible, botan1.10, calibre, clamav, condor, crmsh, dbus, docker.io, drupal7, edk2, exempi, gdcm, glib2.0, glibc, gpsd, gst-plugins-bad1.0, gst-plugins-base1.0, gst-plugins-ugly1.0, guile-2.0, gvfs, heimdal, hsqldb1.8.0, icu, jasper, keystone, kitty, libapache2-mod-auth-openidc, libav, libreswan, libsndfile, libsodium, libvirt, libvisio, libvorbis, libvpx, libxpm, libxvmc, manila, mrxvt, nautilus, open-build-service, open-iscsi, openssh, orthanc, php-horde-trean, php8.5, popt, potrace, proftpd-dfsg, prosody, pymongo, python-html-sanitizer, rdesktop, redmine, rust-sudo-rs, rxvt, salt, sssd, suricata, swftools, syslog-ng, tcpdump, tightvnc, tinyxml2, twisted, undertow, and zziplib).]]></description>
-            <guid>https://lwn.net/Articles/1112672/</guid>
-            <pubDate>Wed, 09 Dec 2026 14:31:53 +0000</pubDate>
             <dc:creator>daroc</dc:creator>
         </item>
     </channel>
