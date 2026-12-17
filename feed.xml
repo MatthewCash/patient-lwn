@@ -8,11 +8,52 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Thu, 17 Dec 2026 14:07:47 +0000</pubDate>
-        <lastBuildDate>Thu, 17 Dec 2026 14:39:03 +0000</lastBuildDate>
+        <pubDate>Thu, 17 Dec 2026 18:57:18 +0000</pubDate>
+        <lastBuildDate>Thu, 17 Dec 2026 19:22:11 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
+        <item>
+            <title>X.Org Xservers 26.1.0 released</title>
+            <link>https://lwn.net/Articles/1114733/</link>
+            <description><![CDATA[<p><a
+href="https://lists.x.org/archives/xorg-announce/2026-December/003774.html">Version
+26.1.0</a> of Xwayland, as well as <a
+href="https://lists.x.org/archives/xorg-announce/2026-December/003775.html">version
+26.1.0</a> of all of the non-Xwayland servers (Xorg, Xephyr, Xnest, Xvfb, Xwin,
+and Xquartz) have been released.</p>
+
+<p>Some of the major features in the Xorg
+release&mdash;mentioned in the <a
+href="https://lists.x.org/archives/xorg/2026-August/062281.html">first release
+candidate announcement</a> in August&mdash;include addition of the DRM platform for BSD,
+multiple CRTC support, and many bug fixes. Notable <a
+href="https://lists.x.org/archives/xorg/2026-August/062280.html">new features in
+Xwayland</a> include defaulting to the output resolution in rootful fullscreen
+mode, support for the Wayland system-bell protocol, and more.</p>
+
+<p></p>]]></description>
+            <guid>https://lwn.net/Articles/1114733/</guid>
+            <pubDate>Thu, 17 Dec 2026 14:57:55 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
+        <item>
+            <title>Systemd v263 released</title>
+            <link>https://lwn.net/Articles/1114741/</link>
+            <description><![CDATA[<a href="https://github.com/systemd/systemd/releases/tag/v263">Systemd v263</a>
+has been released. Noteworthy new features include the addition of a pseudo-TTY
+broker, ability to restrict display of boot menu items using UKI profiles with
+<tt>systemd-boot</tt>, new metrics providers for <tt>systemd-report</tt>, and
+much more. The release also includes a large number of feature removals
+and incompatible changes, as well as the announcement that inotify-backed device
+watch support will be removed in a future release. See the release notes for the 
+full list of changes.</p>
+
+<p></p>]]></description>
+            <guid>https://lwn.net/Articles/1114741/</guid>
+            <pubDate>Thu, 17 Dec 2026 15:53:34 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
         <item>
             <title>Security updates for Thursday</title>
             <link>https://lwn.net/Articles/1114731/</link>
