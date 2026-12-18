@@ -9,7 +9,7 @@
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
         <pubDate>Thu, 17 Dec 2026 22:49:11 +0000</pubDate>
-        <lastBuildDate>Fri, 18 Dec 2026 02:00:21 +0000</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 08:00:44 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
@@ -416,14 +416,6 @@ cast their votes</a>.
 </p>]]></description>
             <guid>https://lwn.net/Articles/1113190/</guid>
             <pubDate>Fri, 11 Dec 2026 17:21:45 +0000</pubDate>
-            <dc:creator>daroc</dc:creator>
-        </item>
-        <item>
-            <title>Security updates for Thursday</title>
-            <link>https://lwn.net/Articles/1112853/</link>
-            <description><![CDATA[Security updates have been issued by <b>AlmaLinux</b> (flatpak, gcc-toolset-16-gcc, glib2, iscsi-initiator-utils, kernel, luksmeta, maven:3.8, netpbm, osbuild-composer, python-zstandard, python3.9, qt5-qtbase, resource-agents, rpm, valkey, wpa_supplicant, and zstd), <b>Debian</b> (apache2, containerd, exim4, firefox-esr, imagemagick, and thunderbird), <b>Fedora</b> (bpfman, curl, erlang-cowlib, exim, janus, perl-Email-Address-XS, pipx, and rust-sequoia-openpgp), <b>Mageia</b> (apache-mod_perl, fuse-overlayfs, librelp, libtirpc, libvisio, packages, and tpm2-tss), <b>Slackware</b> (httpd), <b>SUSE</b> (alsa, amazon-ssm-agent, cosign, fltk, gcc16, glibc, gnutls, libass, libnfs, libslirp, libxml2, libXtst, netpbm, nfs-utils, openssh, openssh-askpass-gnome, pcre2, perl-MIME-tools, postgresql15, postgresql16, python-aiohttp, python-brotlipy, python-scp, systemd, and zchunk), and <b>Ubuntu</b> (barbican, cups, dcmtk, expat, freecad, glance, graphicsmagick, haproxy, icinga2, jbig2dec, knot-resolver, lasso, libdata-entropy-perl, libheif, libmodbus, libx11, libxi, libzypp, lrzip, mesa, mono, mpg123, nagvis, node-babel7, node-tar, nova, openvswitch, php-horde-kronolith, policykit-1, pure-ftpd, python-asyncssh, python-httplib2, sqlalchemy, sudo, taglib, and tar).]]></description>
-            <guid>https://lwn.net/Articles/1112853/</guid>
-            <pubDate>Thu, 10 Dec 2026 14:17:13 +0000</pubDate>
             <dc:creator>daroc</dc:creator>
         </item>
     </channel>
