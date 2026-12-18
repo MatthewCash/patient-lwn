@@ -8,11 +8,55 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Fri, 18 Dec 2026 19:16:09 +0000</pubDate>
-        <lastBuildDate>Fri, 18 Dec 2026 19:30:13 +0000</lastBuildDate>
+        <pubDate>Fri, 18 Dec 2026 19:36:25 +0000</pubDate>
+        <lastBuildDate>Fri, 18 Dec 2026 23:01:38 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
+        <item>
+            <title>Nocera: BlueZ news 2026</title>
+            <link>https://lwn.net/Articles/1115151/</link>
+            <description><![CDATA[<p>Bastien Nocera has written a <a
+href="https://www.hadess.net/2026/11/bluez-news-2026.html">blog post</a> about
+some of the things he's been working on for the <a
+href="https://bluez.github.io/">BlueZ</a> Linux Bluetooth stack, as well as
+what's next. He notes the trouble the project has had with the old .org domain
+for the BlueZ project, working to move to the <a
+href="https://mesonbuild.com/">Meson build system</a>, documentation
+improvements, and looking to integrate Rust code. He also hopes to expand the
+"<q>inner maintainer circle</q>" of the project:</p>
+
+<blockquote class="bq">
+<p>If your company is a member of the Bluetooth SIG and you have a vested
+interest in bluez, make yourself known on the <a
+href="https://join.slack.com/t/bluezorg/shared_invite/zt-opurnyz7-QbHRp5mxxezDcQSQrHFybw">BlueZ
+Slack</a>. We're also looking to start a separate meeting and discussion channel
+on that same Slack space for core contributors from the community regardless of
+company affiliation or employment status.</p>
+
+<p>The second one would be to try and modernise our development practices. We've
+had a lot of problems either getting contributions in the first place (setting
+up git-send-email is a bit of a chore, especially if you thought the project's
+presence on GitHub meant you could contribute there) or following-up past the
+first patch submission. It's not uncommon for maintainers to clean up
+contributions before integrating them, but the e-mail review queue makes it more
+difficult to resurface interesting contributions that just need a tiny push
+versus patchsets that require extensive work.</p>
+
+<p>It's not impossible that we switch bluez (just the user-space side) to a
+forge, likely GitHub because of our use of its security advisory handling. We
+might be able to switch to <a
+href="https://gitlab.freedesktop.org/">Freedesktop.org's gitlab instance</a>,
+bringing us closer to related projects like PipeWire, but we would need a
+long-term sponsor for the CI pipeline machines, so don't hesitate to reach out
+if it's something your company would be interested in providing.</p>
+</blockquote>
+
+<p></p>]]></description>
+            <guid>https://lwn.net/Articles/1115151/</guid>
+            <pubDate>Fri, 18 Dec 2026 19:36:24 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
         <item>
             <title>Security updates for Friday</title>
             <link>https://lwn.net/Articles/1115133/</link>
@@ -372,76 +416,6 @@ contributors.  Subscribers can see <a href="https://lwn.net/ksdb/releases/v7.4/"
             <guid>https://lwn.net/Articles/1113256/</guid>
             <pubDate>Sun, 13 Dec 2026 23:42:38 +0000</pubDate>
             <dc:creator>corbet</dc:creator>
-        </item>
-        <item>
-            <title>Security updates for Friday</title>
-            <link>https://lwn.net/Articles/1113163/</link>
-            <description><![CDATA[Security updates have been issued by <b>AlmaLinux</b> (.NET 11.0, cups, glibc, httpd and mod_http2, openssl, and redis), <b>Debian</b> (chromium, emacs, exim4, nsd, opensaml, samba, and tryton-server), <b>Fedora</b> (ansible, ansible-core, copyparty, curl, ffmpeg, gdm, golang, hostapd, nuclei, python-ezdxf, rust-sequoia-cert-store, rust-sequoia-chameleon-gnupg, rust-sequoia-git, rust-sequoia-net, rust-sequoia-octopus-librnp, rust-sequoia-sq, rust-sequoia-wot, rust-sqz, spoofdpi, and thunderbird), <b>Mageia</b> (libalsa2, libmodplug, libsndfile, packages, perl-Catalyst-Plugin-Authentication, perl-CGI, perl-Convert-ASN1, perl-Crypt-DSA, perl-Crypt-JWT, perl-Crypt-OpenSSL-X509, perl-Crypt-PBKDF2, perl-CryptX, perl-Furl, perl-HTML-FormHandler, perl-HTTP-Body, perl-HTTP-Parser-XS, perl-HTTP-Tiny, perl-libnet, perl-MIME-tools, perl-Net-IDN-Encode, perl-Plack, perl-Spreadsheet-XLSX, perl-SQL-Abstract, perl-Starlet, perl-Starman, python-lastversion, Sereal-Decoder, and xfsprogs), <b>SUSE</b> (ansible-core, apache-commons-codec, AppStream, appstream, bcel, bind, binutils, chromedriver, chromium, chromium, gn, crubit, cifs-utils, containerd, cpp13, cpp15, cyrus-imapd, cyrus-sasl, dpdk, efivar, emacs, etcd, evolution, fetchmail, firefox, flatpak, freeipmi, gcc13, gcc16, ghostscript, gimp, git, gnome-shell, gnutls, google-osconfig-agent, govulncheck-vulndb, grafana, GraphicsMagick, guava, hauler, ImageMagick, jline3, jsch, kernel, krb5, libass, libfontenc, libpng16, libreoffice, librsvg, libslirp, libsolv, libzypp, zypper, libsoup, libx11, libxml2, libxpm, libyang, mbedtls, mtools, nfs-utils, nodejs24, open-iscsi, openCryptoki, openjph, openvpn, packagekit, patch, perl-IO-Socket-SSL, perl-io-socket-ssl, perl-Net-DNS, perl-net-dns, perl-net-server, pgvector, policycoreutils, postgresql, postgresql18, postgresql14, postgresql15, postgresql16, postgresql17, psqlodbc, python-dnspython, python-GitPython, python-gitpython, python-hpack, python-jwcrypto, python-mocket, python-oauthlib, python-pillow, python-pyasn1, python-pymongo, python-setuptools, python-soupsieve, python-sqlparse, python-twisted, python-urllib3_1, python-uv, python310, python313-Django4, python313-pybars3, rabbitmq-server, rclone, re2c, rpcbind, rsyslog, salt, sccache, sdbootutil, skopeo, speex, sqlite3, sqlmap, squid, sssd, strongswan, stunnel, swtpm, velociraptor, vsftpd, wicked, wpa_supplicant, xwayland, zbar, zchunk, and zvbi), and <b>Ubuntu</b> (apache2, clamav, corosync, cron, cups, djvulibre, dojo, imagemagick, jq, kernel, libapache2-mod-auth-mellon, libnet-dns-perl, libnfs, libsamplerate, libtasn1-6, libupnp, libwmf, libxi, libxstream-java, libzstd, linux, linux-aws, linux-aws-5.15, linux-aws-fips, linux-azure, linux-azure-5.15, linux-azure-fips, linux-fips, linux-gcp, linux-gcp-5.15, linux-gcp-fips, linux-gke, linux-gkeop, linux-hwe-5.15, linux-ibm, linux-ibm-5.15, linux-kvm, linux-lowlatency, linux-lowlatency-hwe-5.15, linux-nvidia-tegra, linux-oracle, linux-oracle-5.15, linux, linux-aws, linux-aws-5.4, linux-aws-fips, linux-azure, linux-azure-5.4, linux-azure-fips, linux-bluefield, linux-fips, linux-gcp, linux-gcp-5.4, linux-gcp-fips, linux-hwe-5.4, linux-ibm, linux-ibm-5.4, linux-iot, linux-kvm, linux-oracle, linux-oracle-5.4, linux-raspi, linux-raspi-5.4, linux-xilinx-zynqmp, linux, linux-aws, linux-aws-6.8, linux-aws-fips, linux-azure, linux-azure-6.8, linux-azure-fde, linux-azure-fde-6.8, linux-azure-fips, linux-fips, linux-gcp, linux-gcp-6.8, linux-gcp-fips, linux-gke, linux-gkeop, linux-ibm, linux-ibm-6.8, linux-oracle, linux-oracle-6.8, linux, linux-aws, linux-aws-7.0, linux-azure, linux-azure-fde, linux-azure-fde-7.0, linux-gcp, linux-gcp-7.0, linux-gke, linux-ibm, linux-oem-7.0, linux-oracle-7.0, linux, linux-aws, linux-aws-fips, linux-aws-hwe, linux-azure, linux-azure-4.15, linux-azure-fips, linux-fips, linux-gcp, linux-gcp-4.15, linux-gcp-fips, linux-hwe, linux-kvm, linux-oracle, linux, linux-aws, linux-azure, linux-oracle, linux, linux-aws, linux-fips, linux-kvm, linux-lts-xenial, linux-azure-fde, linux-lowlatency, linux-nvidia, linux-nvidia, linux-nvidia-7.0, linux-nvidia-bos, linux-nvidia, linux-nvidia-lowlatency, linux-nvidia-6.8, linux-nvidia-tegra, linux-nvidia-tegra-5.15, linux-nvidia-tegra-igx, mbedtls, nextcloud-desktop, openvpn, paramiko, patch, php-horde-gollem, putty, rsyslog, strongswan, telegram-desktop, udisks2, and xrdp).]]></description>
-            <guid>https://lwn.net/Articles/1113163/</guid>
-            <pubDate>Fri, 11 Dec 2026 14:06:15 +0000</pubDate>
-            <dc:creator>daroc</dc:creator>
-        </item>
-        <item>
-            <title>OpenWrt changes its security policy</title>
-            <link>https://lwn.net/Articles/1112900/</link>
-            <description><![CDATA[<p>
-The 
-<a href="https://openwrt.org/">
-OpenWrt project</a> has 
-<a href="https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html">
-announced</a> that it will no longer provide support for previous major releases; each release will only be supported until the next major release is made. The announcement suggests that if any companies are depending on support for older versions of OpenWrt, they may wish to set up something like
-<a href="https://www.freexian.com/lts/debian/">Debian's long-term support service</a> with actual funding.
-</p>
-
-<blockquote class="bq">
-<p>
-Maintaining older releases requires significant effort. OpenWrt release 
-management is handled by a small group of volunteers in their spare time.
-</p>
-<p>
-By reducing the number of supported releases, we can focus our limited 
-resources on properly maintaining current versions.
-</p>
-<p>
-We want to be transparent about these limitations rather than create a 
-false sense of security by promising support we cannot reliably provide.
-</p>
-</blockquote>]]></description>
-            <guid>https://lwn.net/Articles/1112900/</guid>
-            <pubDate>Fri, 11 Dec 2026 14:06:23 +0000</pubDate>
-            <dc:creator>daroc</dc:creator>
-        </item>
-        <item>
-            <title>A critical Home Assistant bug</title>
-            <link>https://lwn.net/Articles/1113166/</link>
-            <description><![CDATA[<a
-href="https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/">Home
-Assistant 2026.12.2</a> has been released with a fix for <a
-href="https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/">a
-bug in the orjson module</a> that could allow a remote attacker to bypass
-authentication and access a system.  Remote access through Nabu Casa has
-been disabled for all unpatched systems, but can be re-enabled temporarily
-if needed.
-<p>
-Note that an update does <i>not</i> appear to be available for sites that
-were installed with the <a href="https://lwn.net/Articles/1022252/">deprecated</a> "core"
-or "supervised" methods.]]></description>
-            <guid>https://lwn.net/Articles/1113166/</guid>
-            <pubDate>Fri, 11 Dec 2026 14:45:49 +0000</pubDate>
-            <dc:creator>corbet</dc:creator>
-        </item>
-        <item>
-            <title>Fedora Elections open until January 7</title>
-            <link>https://lwn.net/Articles/1113190/</link>
-            <description><![CDATA[<p>
-The Fedora engineering steering committee (FESCo) elections for Fedora 45 are
-<a href="https://communityblog.fedoraproject.org/f45-fesco-election-interviews-and-voting-is-live/">officially open</a>. That announcement links to interviews with all nine candidates; they are competing for four open seats. People who have contributed to the Fedora project have until January 7 to 
-<a href="https://elections.fedoraproject.org/about/f45%20fesco%20election">
-cast their votes</a>.
-</p>]]></description>
-            <guid>https://lwn.net/Articles/1113190/</guid>
-            <pubDate>Fri, 11 Dec 2026 17:21:45 +0000</pubDate>
-            <dc:creator>daroc</dc:creator>
         </item>
     </channel>
 </rss>
