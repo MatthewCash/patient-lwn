@@ -8,11 +8,36 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Thu, 17 Dec 2026 22:49:11 +0000</pubDate>
-        <lastBuildDate>Fri, 18 Dec 2026 08:00:44 +0000</lastBuildDate>
+        <pubDate>Fri, 18 Dec 2026 14:53:38 +0000</pubDate>
+        <lastBuildDate>Fri, 18 Dec 2026 14:54:11 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
+        <item>
+            <title>Security updates for Friday</title>
+            <link>https://lwn.net/Articles/1115133/</link>
+            <description><![CDATA[Security updates have been issued by <b>AlmaLinux</b> (cockpit-appstream, freerdp, grafana, kernel, mariadb-devel:10.3, nodejs22, nodejs24, nodejs:22, perl-libwww-perl:6.34, postgresql-odbc, redis:6, and redis:7), <b>Debian</b> (dropbear, libtomcrypt, php8.2, and php8.4), <b>Fedora</b> (certbot, expat, perl-Error, php, php-getid3, proftpd, python-jwcrypto, python-multipart, python-urllib3, python-zstandard, python3.15, rust-serde_json, shadow-utils, sudo, and valkey), <b>Slackware</b> (php), <b>SUSE</b> (acl, attr, aliyun-cli, alloy, amazon-ecs-init, apache-commons-codec, apache2, AppStream, bcel, bind, binutils, busybox, c-ares, ccache, cifs-utils, clamav, container-suseconnect, containerd, cosign, curl, cyrus-sasl, dhcp, diffutils, dnsdist, dnsmasq, dpdk, efivar, emacs, expat, fetchmail, ffmpeg-7, firefox, flatpak, fltk, freeipmi, frr, fuse-overlayfs, gcc13, gcc15, gcc16, gdm, ghostscript, git, glib-networking, gnome-shell, gnutls, go1.26, go1.27, google-extension-manager, google-guest-agent, google-osconfig-agent, govulncheck-vulndb, gpgme, gpsd, grub2, guava, helm, hivex, ImageMagick, iperf, jline3, jsch, kernel, krb5, libass, libblockdev, libfontenc, libgit2, libgpg-error, libheif, libical, libimobiledevice, libjxl, libmodplug, libnfs, libpng16, librelp, libselinux, libsemanage, libslirp, libsolv, libzypp, zypper, libsoup, libtirpc, libX11, libXfont2, libxml2, libXpm, libyang, mtools, net-snmp, nfs-utils, nodejs24, ntfs-3g_ntfsprogs, nvidia-open-driver-G06-signed, openCryptoki, openexr, openjph, openssh, openssl-3, openvpn, p11-kit, PackageKit, parted, patch, perl-Convert-ASN1, perl-DBI, perl-IO-Socket-SSL, perl-Text-CSV_XS, pgvector, policycoreutils, poppler, postgresql, postgresql18, postgresql-jdbc, postgresql14, postgresql15, postgresql16, postgresql17, protoc-gen-go-grpc, python-aiohttp, python-anyio, python-certifi, python-configobj, python-dnspython, python-GitPython, python-hpack, python-httplib2, python-httpx, python-jwcrypto, python-M2Crypto, python-mocket, python-oauthlib, python-Pillow, python-pyasn1, python-ruff, python-scp, python-soupsieve, python-sqlparse, python-tornado6, python-Twisted, python-urllib3_1, python-uv, rabbitmq-server, raptor, re2c, rpcbind, rpm, rust-keylime, rustup, sccache, sdbootutil, shadow, skopeo, speex, sqlite3, squid, sssd, strongswan, stunnel, sudo, swtpm, tomcat, tomcat10, tomcat11, tree-sitter, unbound, valkey, velociraptor, vexctl, virtiofsd, vsftpd, webkit2gtk3, wireshark, wpa_supplicant, xmlgraphics-fop, xmlgraphics-batik, xmlgraphics-commons, apache-pdfbox, apache-pdfbox-jbig2, xrdp, xwayland, zbar, zchunk, zstd, and zvbi), and <b>Ubuntu</b> (curl, dotnet10, dotnet11, game-music-emu, gnuchess, ldb, node-cookie-signature, nvi, openexr, perl, python-muranoclient, python-pylxd, python-rtslib-fb, qt6-base, qtbase-opensource-src, samba, and talloc).]]></description>
+            <guid>https://lwn.net/Articles/1115133/</guid>
+            <pubDate>Fri, 18 Dec 2026 14:20:01 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
+        <item>
+            <title>Linux Mint 27 released</title>
+            <link>https://lwn.net/Articles/1115134/</link>
+            <description><![CDATA[<p><a href="https://blog.linuxmint.com/?p=5131">Linux Mint 27</a> ("Adrien") has
+been released. This is a long-term-support release that will be updated through
+2031. Notable changes include a new calendar application called "<a
+href="https://github.com/xapp-project/clockenstein#clockenstein">Clockenstein</a>",
+a number of new tools for system administration, resurrection of hibernation
+mode, the Cinnamon&#160;6.8 desktop, and more. See the "<a
+href="https://www.linuxmint.com/rel_adrien_whatsnew.php">New features</a>"
+article for more on this release.</p>
+
+<p></p>]]></description>
+            <guid>https://lwn.net/Articles/1115134/</guid>
+            <pubDate>Fri, 18 Dec 2026 14:35:11 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
         <item>
             <title>X.Org Xservers 26.1.0 released</title>
             <link>https://lwn.net/Articles/1114733/</link>
