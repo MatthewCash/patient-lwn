@@ -8,11 +8,26 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Sat, 19 Dec 2026 16:56:29 +0000</pubDate>
-        <lastBuildDate>Sat, 19 Dec 2026 17:56:39 +0000</lastBuildDate>
+        <pubDate>Sat, 19 Dec 2026 20:27:00 +0000</pubDate>
+        <lastBuildDate>Sat, 19 Dec 2026 20:55:11 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
+        <item>
+            <title>Stable kernels for Saturday</title>
+            <link>https://lwn.net/Articles/1115166/</link>
+            <description><![CDATA[The
+<a href="https://lwn.net/Articles/1115167/">7.3.10</a>,
+<a href="https://lwn.net/Articles/1115168/">6.18.69</a>,
+<a href="https://lwn.net/Articles/1115169/">6.12.123</a>,
+<a href="https://lwn.net/Articles/1115170/">6.6.166</a>, and
+<a href="https://lwn.net/Articles/1115171/">6.1.196</a>
+stable kernel updates have been released; each contains another set of
+important fixes.]]></description>
+            <guid>https://lwn.net/Articles/1115166/</guid>
+            <pubDate>Sat, 19 Dec 2026 20:00:46 +0000</pubDate>
+            <dc:creator>corbet</dc:creator>
+        </item>
         <item>
             <title>Nocera: BlueZ news 2026</title>
             <link>https://lwn.net/Articles/1115151/</link>
