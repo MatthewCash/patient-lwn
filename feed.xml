@@ -8,11 +8,43 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Sun, 20 Dec 2026 17:40:21 +0000</pubDate>
-        <lastBuildDate>Sun, 20 Dec 2026 19:03:37 +0000</lastBuildDate>
+        <pubDate>Sun, 20 Dec 2026 22:11:59 +0000</pubDate>
+        <lastBuildDate>Sun, 20 Dec 2026 22:24:23 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
+        <item>
+            <title>The 7.4 kernel has been released</title>
+            <link>https://lwn.net/Articles/1115143/</link>
+            <description><![CDATA[Linus has <a href="https://lwn.net/Articles/1115195/">released the 7.4 kernel</a>.
+"<q>Ok, a pretty big final week to cap off a big release</q>".  This
+release was a record breaker on many fronts; it brought in nearly 24,000
+non-merge changesets from nearly 3,500 contributors, over 1,000 of whom
+were first-time contributors.
+<p>
+Significant changes in this release include:
+a couple of new <a
+href="https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=c73c0e243836d5dfd1c617f73b6003b1ad40b2d1"><tt>close_range()</tt>
+options</a>,
+support for <a href="https://lwn.net/Articles/994322/">lazy preemption</a> and <a
+href="https://lwn.net/Articles/953438/">proxy execution</a> in sched-ext
+schedulers,
+the <a href="https://lwn.net/Articles/1090381/">steal-time-based governor</a> for
+virtual-machine scheduling,
+<a href="https://lwn.net/Articles/1076121/">improved loop verification</a> for BPF
+programs,
+the <a
+href="https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=819d5963879630cde5811b14f29514e7ea457229">TCP
+ROCCET</a> congestion-control algorithm,
+and a vast number of fixes.  See the LWN merge-window summaries 
+(<a href="https://lwn.net/Articles/1101211/">part&#160;1</a>, <a
+href="https://lwn.net/Articles/1102739/">part&#160;2</a>) and <a
+href="https://kernelnewbies.org/Linux_7.4">the KernelNewbies 7.4 page</a>
+for details.]]></description>
+            <guid>https://lwn.net/Articles/1115143/</guid>
+            <pubDate>Sun, 20 Dec 2026 21:16:49 +0000</pubDate>
+            <dc:creator>corbet</dc:creator>
+        </item>
         <item>
             <title>Stable kernel for Sunday with one fix</title>
             <link>https://lwn.net/Articles/1115194/</link>
