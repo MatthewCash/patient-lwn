@@ -8,11 +8,24 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Sun, 20 Dec 2026 12:56:06 +0000</pubDate>
-        <lastBuildDate>Sun, 20 Dec 2026 14:53:32 +0000</lastBuildDate>
+        <pubDate>Sun, 20 Dec 2026 17:40:21 +0000</pubDate>
+        <lastBuildDate>Sun, 20 Dec 2026 19:03:37 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
+        <item>
+            <title>Stable kernel for Sunday with one fix</title>
+            <link>https://lwn.net/Articles/1115194/</link>
+            <description><![CDATA[<p>Greg Kroah-Hartman has announced the release of the <a
+href="https://lwn.net/Articles/1115192/">6.18.70</a> stable kernel update. This update <a
+href="https://lwn.net/ml/all/2026122017-jackal-earwig-87f1@gregkh/">reverts two
+commits</a> that were found to <a
+href="https://lwn.net/ml/all/ayfMlkuF8_AEwBTu@fysh.org/">cause problems with
+ping</a>. Affected users should upgrade.</p>]]></description>
+            <guid>https://lwn.net/Articles/1115194/</guid>
+            <pubDate>Sun, 20 Dec 2026 17:40:20 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
         <item>
             <title>Stable kernels for Saturday</title>
             <link>https://lwn.net/Articles/1115166/</link>
