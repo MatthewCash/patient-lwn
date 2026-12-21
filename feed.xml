@@ -8,11 +8,47 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Mon, 21 Dec 2026 15:19:30 +0000</pubDate>
-        <lastBuildDate>Mon, 21 Dec 2026 17:36:27 +0000</lastBuildDate>
+        <pubDate>Mon, 21 Dec 2026 23:30:07 +0000</pubDate>
+        <lastBuildDate>Mon, 21 Dec 2026 23:50:24 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
+        <item>
+            <title>Git 2.98.0 released</title>
+            <link>https://lwn.net/Articles/1115628/</link>
+            <description><![CDATA[<p>Git maintainer Junio Hamano has <a
+href="https://lwn.net/ml/all/xmqqa4lya7or.fsf%40gitster.g/">announced</a>
+Git&#160;2.98.0, which includes contributions from 161 people&mdash;83 of whom are
+first-time contributors. A few of the notable changes include the addition of a
+<tt>squash</tt> subcommand for <tt>git&#160;history</tt>, a new <a
+href="https://git-scm.com/docs/gittutorial">Git tutorial</a> written by <a
+href="https://jvns.ca/">Julia Evans</a>, more consistent command-line
+interfaces, and more. See the announcement for full details.</p>
+
+<p>Astute readers may have noticed the version bump from Git&#160;2.56.x to
+2.98.0; the project is <a href="https://lwn.net/Articles/1113183/">preparing for
+the long-awaited&#160;3.0 release</a> in 2027.</p>]]></description>
+            <guid>https://lwn.net/Articles/1115628/</guid>
+            <pubDate>Mon, 21 Dec 2026 18:07:43 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
+        <item>
+            <title>OpenWrt 25.12.7 fixes critical vulnerability</title>
+            <link>https://lwn.net/Articles/1115634/</link>
+            <description><![CDATA[<p><a
+href="https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000092.html">Version
+25.12.7</a> of the OpenWrt router distribution has been released. This release
+addresses a number of security problems, including a flaw in the <a href="https://openwrt.org/docs/guide-user/services/webserver/http.uhttpd">uHTTPd</a> web server
+that would allow anyone who can reach the web interface to run commands as root
+without authentication. OpenWrt's default firewall settings block access to
+uHTTPd from the WAN, but any attacker with access to the LAN or another network
+allowed to reach the web interface could run commands as root. There are also
+fixes for vulnerabilities in several other components; see the release notes for
+a full list. Updating is strongly recommended.</p>]]></description>
+            <guid>https://lwn.net/Articles/1115634/</guid>
+            <pubDate>Mon, 21 Dec 2026 19:48:17 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
         <item>
             <title>Security updates for Monday</title>
             <link>https://lwn.net/Articles/1115619/</link>
