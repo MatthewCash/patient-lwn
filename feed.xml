@@ -8,11 +8,37 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Mon, 21 Dec 2026 07:19:12 +0000</pubDate>
-        <lastBuildDate>Mon, 21 Dec 2026 07:46:50 +0000</lastBuildDate>
+        <pubDate>Mon, 21 Dec 2026 15:19:30 +0000</pubDate>
+        <lastBuildDate>Mon, 21 Dec 2026 17:36:27 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
+        <item>
+            <title>Security updates for Monday</title>
+            <link>https://lwn.net/Articles/1115619/</link>
+            <description><![CDATA[Security updates have been issued by <b>AlmaLinux</b> (php, php:7.4, and php:8.3), <b>Debian</b> (bubblewrap, chromium, davical, expat, fastnetmon, flatpak, ruby-graphql, symfony, and wordpress), <b>Fedora</b> (antiword, chromium, composer, dropbear, goaccess, golang, gosec, grub2, httpd, id3lib, kernel, knot, libcdio, mingw-djvulibre, moby-engine, NetworkManager, nextcloud, nginx, nginx-mod-brotli, nginx-mod-fancyindex, nginx-mod-headers-more, nginx-mod-js-challenge, nginx-mod-modsecurity, nginx-mod-naxsi, nginx-mod-vts, nodejs-cssnano, nodejs-cssnano-preset-advanced, perl-CPAN-Meta-YAML, perl-File-Path, perl-YAML-Tiny, pie, postgresql-odbc, python-urllib3, python-zstandard, python3.14, rclone, shadow-utils, staticcheck, and valgrind), <b>Mageia</b> (cups, libass, nginx, packages, perl-Email-Address-XS, php8.5, php8.4, postgis, re2c, samba, shadow-utils, smb4k, suricata, tomcat, and unbound), <b>Oracle</b> (evince, freerdp, glibc, go-toolset:ol8, grafana, kernel, kernel-uek, libreswan, libxml2, mod_security, postgresql-odbc, thunderbird, and tigervnc), <b>Red Hat</b> (kernel, kernel-rt, and samba), <b>Slackware</b> (kernel, krb5, and proftpd), <b>SUSE</b> (apache2, apache2-mod_auth_mellon, appstream, aws-nitro-enclaves-binaryblobs-upstream, c-ares, ccache, chromium, chromium-builddeps-crubit-20261030,, clamav, cockpit, coredns, criu, cups-filters, dhcp, dnsdist, dnsmasq, dpkg, emacs, erlang26, expat, ffmpeg-7, firefox, fltk, fluidsynth, frr, gcc15, gdm, gh, git-annex, glib-networking, glibc, gnome-podcasts, go-containerregistry, go1.26, go1.27, google-extension-manager, google-guest-agent, google-guest-agent, govulncheck-vulndb, gpgme, grub2, hashcat, helm, hivex, ImageMagick, imagemagick, iperf, json-glib, jupyter-nbconvert, kernel, keylime, krb5, libblockdev, libgpg-error, libheif, libical, libimobiledevice, libjxl, libmediainfo, librelp, libreoffice, libselinux, libsemanage, libsoup, libsoup2, libssh, libtirpc, libvirt, libvisio, libxfont2, libxls, libyang, mbedtls, minisat, ModemManager, net-snmp, netpbm, nginx, nm-configurator, ntfs-3g_ntfsprogs, nvidia-open-driver-g06-signed, openCryptoki, opencryptoki, openexr, openssh, openssl-3, openvpn, p11-kit, PackageKit, perl-convert-asn1, perl-cpanel-json-xs, perl-mime-tools, perl-spreadsheet-xlsx, perl-xml-libxml, php7, php8, policycoreutils, poppler, poppler, poppler-qt, poppler-qt5, postgresql-jdbc, postgresql16, postgresql17, protoc-gen-go-grpc, psqlodbc, putty, python-aiohttp, python-asyncssh, python-Authlib, python-authlib, python-configobj, python-django, python-feedparser, python-fsspec, python-graphql-core, python-httpx, python-Markdown, python-mistune, python-orjson, python-Pillow, python-pillow, python-pymongo, python-pypdf, python-reportlab, python-ruff, python-scp, python-tornado6, python-vobject, python-weasyprint, python310, python313-asyncssh, python313-nibabel, python313-PyMuPDF, python313-social-auth-core, raptor, re2c, rpm, rsyslog, rubygem-rails-html-sanitizer, samba, selinux-sandbox, shadow, shadowsocks-rust, shadowsocks-libev, spice, sqlmap, sssd, stgit, strongswan, sudo, thrift, tomcat, tomcat10, tomcat11, tree-sitter, trento and related packages, trivy, util-linux, vlc, xen, xmlgraphics-fop, xmlgraphics-batik,, xrdp, and zstd), and <b>Ubuntu</b> (krb5).]]></description>
+            <guid>https://lwn.net/Articles/1115619/</guid>
+            <pubDate>Mon, 21 Dec 2026 14:15:50 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
+        <item>
+            <title>Darktable 5.8.0 released</title>
+            <link>https://lwn.net/Articles/1115620/</link>
+            <description><![CDATA[<a
+href="https://github.com/darktable-org/darktable/releases/tag/release-5.8.0">Version
+5.8.0</a> of the <a href="https://www.darktable.org/">Darktable</a> digital
+light table and darkroom has been released. Notable changes in this release
+include a analog-film simulation tone mapper to give photos the look of real
+film, a long list of user-experience improvements, as well as support for
+Wayland's <a
+href="https://wayland.app/protocols/color-management-v1">color-management
+protocol</a>. See the release notes for a full list of changes.</p>
+
+<p></p>]]></description>
+            <guid>https://lwn.net/Articles/1115620/</guid>
+            <pubDate>Mon, 21 Dec 2026 14:25:28 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
         <item>
             <title>The 7.4 kernel has been released</title>
             <link>https://lwn.net/Articles/1115143/</link>
