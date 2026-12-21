@@ -8,8 +8,8 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Sun, 20 Dec 2026 22:11:59 +0000</pubDate>
-        <lastBuildDate>Mon, 21 Dec 2026 01:29:31 +0000</lastBuildDate>
+        <pubDate>Mon, 21 Dec 2026 07:19:12 +0000</pubDate>
+        <lastBuildDate>Mon, 21 Dec 2026 07:46:50 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
@@ -451,31 +451,6 @@ of important fixes; users are encouraged to upgrade.</p>]]></description>
             <guid>https://lwn.net/Articles/1113853/</guid>
             <pubDate>Mon, 14 Dec 2026 16:24:30 +0000</pubDate>
             <dc:creator>jzb</dc:creator>
-        </item>
-        <item>
-            <title>Kernel prepatch 7.4-rc7</title>
-            <link>https://lwn.net/Articles/1113256/</link>
-            <description><![CDATA[The <a href="https://lwn.net/Articles/1113255/">7.4-rc7</a> kernel prepatch has been
-released for testing.  Linus Torvalds is once again encouraging maintainers
-to get their pull requests together before the holidays.
-<p>
-<blockquote class="bq">
-	If it didn't happen before the holidays, it sure as hell shouldn't
-	happen *during* the holidays.
-<p>
-	In fact, just ignore that LLM noise for the season - just delete
-	it.  No need to feel guilty about ignoring it.  The machines will
-	happily repeat it endlessly later anyway, you're not missing
-	anything important.
-</blockquote>
-<p>
-As of -rc7, this development cycle has seen contributions from 3,463
-developers, an astonishing 1,037 of whom are first-time kernel
-contributors.  Subscribers can see <a href="https://lwn.net/ksdb/releases/v7.4/">the KSDB
-7.4 page</a> for details.]]></description>
-            <guid>https://lwn.net/Articles/1113256/</guid>
-            <pubDate>Sun, 13 Dec 2026 23:42:38 +0000</pubDate>
-            <dc:creator>corbet</dc:creator>
         </item>
     </channel>
 </rss>
