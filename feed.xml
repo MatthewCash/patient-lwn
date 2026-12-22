@@ -8,11 +8,102 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Tue, 22 Dec 2026 12:13:49 +0000</pubDate>
-        <lastBuildDate>Tue, 22 Dec 2026 13:00:13 +0000</lastBuildDate>
+        <pubDate>Tue, 22 Dec 2026 18:14:56 +0000</pubDate>
+        <lastBuildDate>Tue, 22 Dec 2026 19:53:39 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
+        <item>
+            <title>Security updates for Tuesday</title>
+            <link>https://lwn.net/Articles/1115782/</link>
+            <description><![CDATA[Security updates have been issued by <b>AlmaLinux</b> (buildah, cockpit, container-tools:rhel8, criu, crun, evince, glibc, gstreamer1, httpd, httpd:2.4, kernel, libxml2, net-snmp, NetworkManager, nodejs26, nodejs:24, php, php8.4, php:8.2, php:8.4, podman, python3.12-urllib3, redis, samba, shadow-utils, speech-tools, sqlite, thunderbird, and tuned), <b>Debian</b> (libwebsockets, mediawiki, sudo, and webkit2gtk), <b>Fedora</b> (kernel, perl-Cpanel-JSON-XS, and schismtracker), <b>Mageia</b> (pango and weechat), <b>Oracle</b> (buildah, cockpit, crun, evince, glibc, gnutls, gstreamer1, hplip, httpd, kernel, net-snmp, nodejs22, nodejs:26, osbuild-composer, php, php:8.4, podman, python3.12-urllib3, redis:7, samba, shadow-utils, sqlite, and thunderbird), <b>Slackware</b> (seamonkey), <b>SUSE</b> (c-ares, cockpit, cups, curl, dhcp, dnsmasq, expat, glib-networking, glibc, google-guest-agent, google-extension-manager, protoc-gen- go-grpc, protoc-gen-go, gpgme, helm, krb5, libblockdev, libgpg-error, libselinux, libsemanage, libsoup, libtirpc, libvirt, net-snmp, openCryptoki, php8, policycoreutils, python-anyio, python-configobj, python-httpx, python-tornado6, sssd, Trento and related packages, util-linux, and zstd), and <b>Ubuntu</b> (jq, liberror-perl, linux-raspi, linux-raspi-5.4, and php8.1, php8.3, php8.5).]]></description>
+            <guid>https://lwn.net/Articles/1115782/</guid>
+            <pubDate>Tue, 22 Dec 2026 14:06:39 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
+        <item>
+            <title>Stenberg: curl 2026 unwrapped with graphs</title>
+            <link>https://lwn.net/Articles/1115783/</link>
+            <description><![CDATA[<p>Daniel Stenberg, creator of curl, has published a <a
+href="https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/">blog
+post</a> with reflections on the project's 30th year. He looks at the number of
+operating systems curl runs on, the number of releases by year, commit activity,
+and everyone's favorite metric of 2026: vulnerabilities.</p>
+
+<blockquote class="bq">
+<p>What we and everyone else is curious about, is for how long this new trend of
+intense and high volume vulnerability findings can keep up.</p>
+
+<p>My theory is that we should be able to detect once we get past the peak of
+this wave by seeing the average age of reported vulnerabilities to go down. Once
+most of all the old problems have been found, the idea is that there should only
+be newer issues to find and report. Therefore, I always keep an eye on our data
+for this.</p>
+</blockquote>
+
+<p>Stenberg's chart suggests that curl <em>may</em> be on the downward slope,
+but time will tell.</p>]]></description>
+            <guid>https://lwn.net/Articles/1115783/</guid>
+            <pubDate>Tue, 22 Dec 2026 14:20:24 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
+        <item>
+            <title>openSUSE governance referendum 2026 results</title>
+            <link>https://lwn.net/Articles/1115784/</link>
+            <description><![CDATA[<p>The openSUSE Project <a href="https://lwn.net/Articles/1112708/">recently held a referendum</a> on a <a
+href="https://github.com/openSUSE/opensuse-project-documents/blob/62a24658fcbc0e5ae6eaea84a3e2af622834932d/proposals/2026/governance.md">governance
+proposal</a> to adopt an elected Technical Steering Committee (TSC) and
+Marketing Committee (CMC) alongside the existing openSUSE Board. Voting ended on
+December&#160;21, and the results have been <a
+href="https://lwn.net/ml/all/CAKVpbdCZ5oF%3DTih69wA%2BxNhfoFFA78t0WDYbhMuh1%2BLvt8s7KA%40mail.gmail.com/">announced</a>
+by Lubos Kocman on behalf of the <a href="https://en.opensuse.org/openSUSE:Election_officials">openSUSE election committee</a>:</p>
+
+<blockquote class="bq">
+<p>The results are as follows:</p>
+
+<p>- Yes – Adopt the proposal: 161 votes (81.3%)<br />
+- No – Do not adopt the proposal: 37 votes (18.7%)
+</p>
+
+<p>A total of 200 members participated, including 2 blank ballots.</p>
+
+<p>**The governance proposal has been approved.**</p>
+</blockquote>
+
+<p>Turnout was somewhat low compared to the recent <a
+href="https://lwn.net/Articles/1110329/">board election</a> that wrapped up in
+November, which drew 268 out of 548 project members eligible to vote. See the <a href="https://news.opensuse.org/2026/12/22/governance-referendum-2026-results/">results blog post</a> for next steps.</p>
+
+<p></p>]]></description>
+            <guid>https://lwn.net/Articles/1115784/</guid>
+            <pubDate>Tue, 22 Dec 2026 14:45:40 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
+        <item>
+            <title>Zotero 11 released</title>
+            <link>https://lwn.net/Articles/1115788/</link>
+            <description><![CDATA[<p><a href="https://www.zotero.org/blog/zotero-11/">Version 11</a> of the <a
+href="https://www.zotero.org/">Zotero</a> open-source reference management tool
+has been released. Notable changes in this release include the ability to open
+multiple main windows and library tabs, ability to use advanced search syntax in
+the quick search bar, extended date support, and performance improvements.</p>
+
+<blockquote class="bq">
+In our tests, a library of 20,000 items appears about 30% sooner after launch,
+and libraries with 50,000 items load twice as fast. Zotero also uses up to 30%
+less memory at startup.
+</blockquote>
+
+<p>LWN <a href="https://lwn.net/Articles/1007270/">last covered</a> Zotero in
+February&#160;2025. See the <a
+href="https://www.zotero.org/support/changelog">changelog</a> for a more
+comprehensive list of what's new in this release.</p>
+
+<p></p>]]></description>
+            <guid>https://lwn.net/Articles/1115788/</guid>
+            <pubDate>Tue, 22 Dec 2026 16:14:34 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
         <item>
             <title>Git 2.98.0 released</title>
             <link>https://lwn.net/Articles/1115628/</link>
