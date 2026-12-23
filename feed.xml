@@ -8,11 +8,63 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Wed, 23 Dec 2026 13:22:08 +0000</pubDate>
-        <lastBuildDate>Wed, 23 Dec 2026 13:34:19 +0000</lastBuildDate>
+        <pubDate>Wed, 23 Dec 2026 19:24:02 +0000</pubDate>
+        <lastBuildDate>Wed, 23 Dec 2026 19:44:11 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
+        <item>
+            <title>Two stable kernels to spread holiday cheer</title>
+            <link>https://lwn.net/Articles/1115828/</link>
+            <description><![CDATA[<p>Greg Kroah-Hartman has announced the release of the <a
+href="https://lwn.net/Articles/1115829/">7.3.11</a> and <a
+href="https://lwn.net/Articles/1115833/">6.18.71</a> stable kernels. Each contains a number of
+important fixes throughout the tree. Users are encouraged to upgrade.</p>
+
+<p></p>]]></description>
+            <guid>https://lwn.net/Articles/1115828/</guid>
+            <pubDate>Wed, 23 Dec 2026 14:01:53 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
+        <item>
+            <title>Security updates for Wednesday</title>
+            <link>https://lwn.net/Articles/1116170/</link>
+            <description><![CDATA[Security updates have been issued by <b>AlmaLinux</b> (buildah, criu, fontforge, glibc, grub2, httpd, kernel, kernel-rt, libtalloc, libxml2, nodejs:24, nodejs:26, nss, samba, shadow-utils, sqlite, and sssd), <b>Debian</b> (crash, djangorestframework, lemonldap-ng, linux-6.12, network-manager-sstp, and python-eventlet), <b>Fedora</b> (0install, alt-ergo, apron, brltty, coccinelle, dotnet10.0, dotnet11.0, firefox, flocq, frama-c, freetennis, gappalib-coq, guestfs-tools, haxe, hevea, hivex, kalzium, kf5-sonnet, lem, libguestfs, libnbd, libopenmpt, linux-sgx, nbdkit, not-ocamlfind, ocaml, ocaml-afl-persistent, ocaml-alcotest, ocaml-astring, ocaml-atd, ocaml-augeas, ocaml-b0, ocaml-base, ocaml-base64, ocaml-benchmark, ocaml-bin-prot, ocaml-biniou, ocaml-bisect-ppx, ocaml-bos, ocaml-bstr, ocaml-bytesrw, ocaml-cairo, ocaml-calendar, ocaml-camlbz2, ocaml-camlidl, ocaml-camlimages, ocaml-camlp-streams, ocaml-camlp5, ocaml-camlp5-buildscripts, ocaml-camlpdf, ocaml-camomile, ocaml-capitalization, ocaml-checkseum, ocaml-cinaps, ocaml-cmdliner, ocaml-compiler-libs-janestreet, ocaml-cpdf, ocaml-cppo, ocaml-crowbar, ocaml-cryptokit, ocaml-csexp, ocaml-csv, ocaml-ctypes, ocaml-cudf, ocaml-curl, ocaml-curses, ocaml-dbus, ocaml-decompress, ocaml-domain-name, ocaml-dose3, ocaml-dune, ocaml-easy-format, ocaml-expat, ocaml-extlib, ocaml-facile, ocaml-fieldslib, ocaml-fileutils, ocaml-findlib, ocaml-fmt, ocaml-fpath, ocaml-gen, ocaml-gettext, ocaml-graphics, ocaml-gsl, ocaml-integers, ocaml-intrinsics-kernel, ocaml-jane-street-headers, ocaml-jsonm, ocaml-jst-config, ocaml-lablgl, ocaml-lablgtk, ocaml-lablgtk3, ocaml-labltk, ocaml-lacaml, ocaml-lambda-term, ocaml-libvirt, ocaml-linenoise, ocaml-logs, ocaml-luv, ocaml-lwt, ocaml-mccs, ocaml-mdx, ocaml-menhir, ocaml-merlin, ocaml-mew, ocaml-mew-vi, ocaml-mlgmpidl, ocaml-mlmpfr, ocaml-monolith, ocaml-mtime, ocaml-mysql, ocaml-num, ocaml-obuild, ocaml-ocamlbuild, ocaml-ocamlgraph, ocaml-ocamlnet, ocaml-ocp-indent, ocaml-ocplib-endian, ocaml-ocplib-simplex, ocaml-omake, ocaml-omd, ocaml-opam-0install-cudf, ocaml-opam-file-format, ocaml-optint, ocaml-ounit, ocaml-out-channel-redirect, ocaml-parmap, ocaml-parsexp, ocaml-patch, ocaml-pcre2, ocaml-perl4caml, ocaml-postgresql, ocaml-pp, ocaml-pprint, ocaml-ppx-assert, ocaml-ppx-base, ocaml-ppx-bench, ocaml-ppx-bin-prot, ocaml-ppx-cold, ocaml-ppx-compare, ocaml-ppx-custom-printf, ocaml-ppx-derivers, ocaml-ppx-deriving, ocaml-ppx-deriving-yaml, ocaml-ppx-deriving-yojson, ocaml-ppx-enumerate, ocaml-ppx-expect, ocaml-ppx-fields-conv, ocaml-ppx-globalize, ocaml-ppx-hash, ocaml-ppx-here, ocaml-ppx-inline-test, ocaml-ppx-let, ocaml-ppx-optcomp, ocaml-ppx-sexp-conv, ocaml-ppx-stable-witness, ocaml-ppx-variants-conv, ocaml-ppx_devtools, ocaml-ppxlib, ocaml-ppxlib-jane, ocaml-psmt2-frontend, ocaml-ptmap, ocaml-pyml, ocaml-qcheck, ocaml-qtest, ocaml-re, ocaml-react, ocaml-res, ocaml-result, ocaml-rresult, ocaml-SDL, ocaml-sedlex, ocaml-sexplib, ocaml-sexplib0, ocaml-sha, ocaml-spdx-licenses, ocaml-sqlite, ocaml-ssl, ocaml-stdcompat, ocaml-stdio, ocaml-stdlib-random, ocaml-store, ocaml-swhid-core, ocaml-tar, ocaml-testo, ocaml-time-now, ocaml-topkg, ocaml-trie, ocaml-unionfind, ocaml-uucd, ocaml-uucp, ocaml-uunf, ocaml-uuseg, ocaml-uutf, ocaml-variantslib, ocaml-version, ocaml-xml-light, ocaml-xmlm, ocaml-xmlrpc-light, ocaml-yaml, ocaml-yamlx, ocaml-yojson, ocaml-zarith, ocaml-zed, ocaml-zip, ocaml-zmq, ocamlify, ocamlmod, opam, perl-Net-SSLeay, planets, plplot, prooftree, prusa-slicer, python-aiohttp, python-configobj, rocq, rocq-stdlib, ser2net, supermin, unison, utop, virt-top, virt-v2v, why3, xen, z3, and zenon), <b>Mageia</b> (gstreamer1.0-plugins-bad, gstreamer1.0-plugins-base, and gstreamer1.0-plugins-good), <b>SUSE</b> (cockpit, cockpit-machines, cosign, distribution, dpkg, ffmpeg, freerdp, frr, glibc, google-extension-manager, google-guest-agent, json-glib, libmodulemd, librelp, libsndfile, libsoup, libssh, netpbm, open-vm-tools, openssh, perl, perl-Error, perl-File-Path, perl-Net-DNS, perl-TimeDate, perl-XML-LibXML, perl-XML-Parser, perl-YAML-Tiny, php8, postgresql15, python-httpx, python-jwcrypto, python-Markdown, python-mistune, python-orjson, python-soupsieve, python-tornado6, python3, python311, python36, quagga, rsyslog, samba, shadow, strongswan, t1utils, tomcat, tomcat10, xdg-desktop-portal, and xen), and <b>Ubuntu</b> (libcaca, linux-nvidia-bos, and php5, php7.0, php7.2, php7.4).]]></description>
+            <guid>https://lwn.net/Articles/1116170/</guid>
+            <pubDate>Wed, 23 Dec 2026 14:11:12 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
+        <item>
+            <title>Larson: How does your timezone affect CVE dwell times?</title>
+            <link>https://lwn.net/Articles/1116171/</link>
+            <description><![CDATA[<p>Seth Larson, security developer-in-residence for the Python Software
+Foundation, has written an <a
+href="https://sethmlarson.dev/how-does-your-timezone-affect-cve-dwell-times">interesting
+blog post</a> looking at the "dwell times" for vulnerabilities&mdash;the time
+between the publication of a CVE and the start of the next work period in a time
+zone.</p>
+
+<blockquote class="bq">
+<p><strong>Don't publish vulnerabilities on Friday or Saturday</strong>, they represent
+the highest discrepancy between timezones. Especially not Friday: some regions
+will get time to work before the weekend, and other timezones will have already
+started their weekend.</p>
+
+<p><strong>Do publish vulnerabilities on Monday, Tuesday, Wednesday, and
+Thursday</strong>. "<a href="https://en.wikipedia.org/wiki/Patch_Tuesday">Patch
+Tuesday</a>" is optimal for a reason, these days have lower discrepancies
+between timezones.</p>
+</blockquote>
+
+<p>It may or may not be possible to follow Larson's advice for any given
+vulnerability, but it may be helpful to consider the timing for users around the
+world.</p>
+
+<p></p>]]></description>
+            <guid>https://lwn.net/Articles/1116171/</guid>
+            <pubDate>Wed, 23 Dec 2026 14:37:56 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
         <item>
             <title>Unpatched vulnerability affecting Forgejo instances</title>
             <link>https://lwn.net/Articles/1115798/</link>
