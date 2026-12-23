@@ -8,11 +8,28 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Tue, 22 Dec 2026 18:14:56 +0000</pubDate>
-        <lastBuildDate>Tue, 22 Dec 2026 19:53:39 +0000</lastBuildDate>
+        <pubDate>Tue, 22 Dec 2026 23:47:07 +0000</pubDate>
+        <lastBuildDate>Wed, 23 Dec 2026 00:11:14 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
+        <item>
+            <title>Unpatched vulnerability affecting Forgejo instances</title>
+            <link>https://lwn.net/Articles/1115798/</link>
+            <description><![CDATA[<p>The <a href="https://forgejo.org/">Forgejo</a> code-collaboration project has
+<a href="https://floss.social/@forgejo/117831604053194879">reported</a> that
+there is an unpatched vulnerability that can be exploited by logged-in users
+through its <a
+href="https://forgejo.org/docs/latest/user/actions/overview/">Forgejo
+Actions</a> continuous-integration system. There are not many details as of yet,
+but the project recommends disabling Forgejo Actions until a fix is
+available&mdash;it is unclear, however, when that will be.</p>
+
+<p></p>]]></description>
+            <guid>https://lwn.net/Articles/1115798/</guid>
+            <pubDate>Tue, 22 Dec 2026 21:55:36 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
         <item>
             <title>Security updates for Tuesday</title>
             <link>https://lwn.net/Articles/1115782/</link>
@@ -493,71 +510,6 @@ Richard Weinberger</a> about the Xenomai realtime system.
             <guid>https://lwn.net/Articles/1114418/</guid>
             <pubDate>Wed, 16 Dec 2026 15:07:32 +0000</pubDate>
             <dc:creator>corbet</dc:creator>
-        </item>
-        <item>
-            <title>Security updates for Tuesday</title>
-            <link>https://lwn.net/Articles/1114183/</link>
-            <description><![CDATA[Security updates have been issued by <b>AlmaLinux</b> (dbus, grafana, and python-dns), <b>Debian</b> (gst-plugins-bad1.0 and network-manager-sstp), <b>Fedora</b> (abrt, baresip, freeipa, libre, libtevent, mariadb-connector-odbc, mediawiki, mingw-expat, mingw-glib2, mingw-LibRaw, mingw-python3, postgresql16-postgis, postgresql17-postgis, postgresql18-postgis, python-lxml-html-clean, python-pycryptodomex, rclone, rust-app-store-connect, rust-apple-flat-package, rust-apple-xar, rust-cpio-archive, rust-cryptographic-message-syntax, rust-x509-certificate, samba, and xen), <b>Mageia</b> (fltk, fontconfig, freeradius, kernel-linus, mtools, nodejs, perl-Crypt-PasswdMD5, python-certifi, python-urllib3, qtox, rpcbind, tomcat, and wireshark), <b>Oracle</b> (aspell, dbus, grafana, gstreamer1-plugins-bad-free, gstreamer1-plugins-good, kernel, mariadb:10.11, podman, python-urllib3, ruby:2.5, and unbound), <b>Red Hat</b> (dbus, dovecot, expat, freeradius, freerdp, gawk, gcc, ghostscript, gnupg2, grafana, gstreamer1-plugins-bad-free, gstreamer1-plugins-good, json-glib, kernel, libfontenc, mariadb:10.11, openssh, osbuild-composer, podman, postgresql:15, postgresql:18, python-dns, python-urllib3, redis:6, rpm, sqlite, unbound, and xorg-x11-server), <b>Slackware</b> (krb5), <b>SUSE</b> (alloy, apache2-mod_perl, AppStream, azure-storage-azcopy, busybox, clamav, cloud-init, cockpit, containerd, corosync, crun, cryptsetup, cups, cyrus-sasl, dhcp, diffutils, dpdk, efivar, eog, expat, firefox, gcc13, gdm, gegl, glib-networking, gnutls, google-osconfig-agent, grub2, haproxy, hivex, ImageMagick, iperf, libblockdev, libeot, libgpg-error, libheif, libical, libraw, libselinux, libslirp, libsolv, libzypp, zypper, libvisio, libxml2, libyang, nfs-utils, nodejs20, open-iscsi, open-vm-tools, openssl-3, patch, perl-Net-Server, policycoreutils, poppler, popt, postgresql-jdbc, psqlODBC, python, python-configobj, python-Django, python-dulwich, python-grpcio, python-oauthlib, python-Pillow, python-pyasn1, python-urwid, python3, python3-base, python3-doc, python310, python311, python313, python36, rsyslog, samba, sssd, systemd, terraform-provider-susepubliccloud, tiff, tomcat, xdg-desktop-portal, zchunk, zstd, and zvbi), and <b>Ubuntu</b> (binutils, cloud-init, game-music-emu, gcc-11, gcc-12, libva, mbedtls, nginx, opencv, puppet, rust-coreutils, uriparser, and wavpack).]]></description>
-            <guid>https://lwn.net/Articles/1114183/</guid>
-            <pubDate>Tue, 15 Dec 2026 14:18:49 +0000</pubDate>
-            <dc:creator>jzb</dc:creator>
-        </item>
-        <item>
-            <title>Local privilege escalation via AccountsService and shadow-utils</title>
-            <link>https://lwn.net/Articles/1114185/</link>
-            <description><![CDATA[<p>Alejandro Colomar has <a
-href="https://lists.sr.ht/~hallyn/shadow/%3CayEjuFdYT7j0_IQ_@devuan%3E">announced</a>
-a local-privilege escalation (LPE) vulnerability in <a
-href="https://github.com/shadow-maint/shadow#shadow-utils">shadow-utils</a> when
-used with the <a
-href="https://wiki.freedesktop.org/Software/AccountsService/">AccountsService</a>
-D-Bus service.</p>
-
-<blockquote class="bq">
-<p>I've released publicly shadow-utils versions: 4.20.5, 4.19.5, 4.18.1,
-4.17.5, 4.16.1, 4.15.4, 4.14.9, and 4.13.1.  Upgrade immediately if
-you're using AccountsService (quite likely, these days), and consider
-upgrading soon if you're not.</p>
-
-<p>The bug that enables this LPE is decades old, so you can assume your
-version of shadow-utils is vulnerable.</p>
-</blockquote>]]></description>
-            <guid>https://lwn.net/Articles/1114185/</guid>
-            <pubDate>Tue, 15 Dec 2026 14:56:23 +0000</pubDate>
-            <dc:creator>jzb</dc:creator>
-        </item>
-        <item>
-            <title>Kdenlive 26.12 released</title>
-            <link>https://lwn.net/Articles/1114207/</link>
-            <description><![CDATA[<p><a href="https://kdenlive.org/news/releases/26.12.0/">Version 26.12</a> of
-the <a href="https://kdenlive.org/">Kdenlive</a> video editor has been released.</p>
-
-<blockquote class="bq">
-<p>Continuing the focus on stability, which has become a tradition in 2026, the
-team fixed 32 crashes and many bugs. This release comes with a lot of
-under-the-hood work, including code refactoring covering action management,
-project and file handling, audio processing, and monitor overlays as well as
-improvements to performance and resource usage optimizations. Special attention
-has been given to timeline reliability addressing many edge case scenarios in
-clip grouping, mixes, ripple editing, clip insertion, clip resizing, subtitles,
-and undo/redo. These all prevent incorrect clip positioning, broken group
-relationships, inconsistent mixes, and other issues when combining many timeline
-operations. Many new contributors joined in the recent months, thanks to
-everyone who made this release possible.</p>
-
-<p>26.12.0 also contains fixes for two security issues that were reported and fixed
-by Acts 1631. These vulnerabilites were both happening when opening malicious
-project files, leading to possible data loss or arbitrary code execution.</p>
-</blockquote>
-
-<p>See the <a
-href="https://kdenlive.org/news/releases/26.12.0/#full-changelog">changelog</a>
-for a full summary of all that's new in this release.</p>
-
-<p></p>]]></description>
-            <guid>https://lwn.net/Articles/1114207/</guid>
-            <pubDate>Tue, 15 Dec 2026 19:11:27 +0000</pubDate>
-            <dc:creator>jzb</dc:creator>
         </item>
     </channel>
 </rss>
