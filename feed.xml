@@ -8,8 +8,8 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Wed, 23 Dec 2026 19:24:02 +0000</pubDate>
-        <lastBuildDate>Wed, 23 Dec 2026 19:44:11 +0000</lastBuildDate>
+        <pubDate>Wed, 23 Dec 2026 23:42:51 +0000</pubDate>
+        <lastBuildDate>Wed, 23 Dec 2026 23:52:47 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
@@ -531,37 +531,6 @@ the ability to work on multiple sites at once.</p>]]></description>
             <guid>https://lwn.net/Articles/1109473/</guid>
             <pubDate>Thu, 03 Dec 2026 14:06:59 +0000</pubDate>
             <dc:creator>jzb</dc:creator>
-        </item>
-        <item>
-            <title>Security updates for Wednesday</title>
-            <link>https://lwn.net/Articles/1114412/</link>
-            <description><![CDATA[Security updates have been issued by <b>AlmaLinux</b> (emacs, expat, fontforge, gstreamer1-plugins-good, kernel, mod_md, rsyslog, and webkit2gtk3), <b>Debian</b> (bluez, linux-6.12, shadow, and wpa), <b>Fedora</b> (awatcher, cups, dnf5, gnome-remote-desktop, headscale, hugo, kernel, perl-JSON-PP, pypy, python-bottle, python-curtsies, python-httpx2, sgx-pccs, and sudo-rs), <b>Oracle</b> (bluez, dbus, expat, git-lfs, gnupg2, grafana, gstreamer1-plugins-good, kernel, podman, python-dns, rpm, thunderbird, and unbound), <b>Red Hat</b> (git-lfs, go-fdo-client, go-fdo-server, host-metering, ignition, nodejs:22, nodejs:24, nodejs:26, osbuild-composer, and sqlite), <b>Slackware</b> (shadow), <b>SUSE</b> (apache2, apache2-mod_auth_mellon, AppStream, binutils, c-ares, ccache, clamav, cockpit, containerd, cups, curl, efivar, expat, ffmpeg-7, fltk, frr, gcc16, gdm, git, glib-networking, glibc, go1.26, go1.27, google-guest-agent, google-extension-manager, protoc-gen- go-grpc, protoc-gen-go, gpgme, grub2, gssproxy, helm, hivex, ImageMagick, krb5, libblockdev, libgpg-error, libical, libjxl, libraw, librelp, libsemanage, libslirp, libsolv, libzypp, zypper, libsoup, libtirpc, libXfont2, libxml2, libyang, net-snmp, nfs-utils, nginx, nodejs22, ongres-scram, ongres-stringprep, postgresql-jdbc, openCryptoki, openssl-3, patch, perl-Convert-ASN1, policycoreutils, poppler, postgresql-jdbc, python-configobj, python-dnspython, python-oauthlib, python-pyasn1, python-pymongo, python-ruff, python-scp, python-setuptools, raptor, rpm, samba, sccache, shadow, skopeo, sqlite3, sssd, sudo, thunderbird, tomcat10, tomcat11, tree-sitter, vexctl, and zstd), and <b>Ubuntu</b> (axis, bzip2, dpkg, gdcm, hplip, libbpf, lua5.1, openrefine, pango1.0, patch, perl, python-certbot, sudo, unrar-nonfree, uriparser, varnish, wget, and xdg-dbus-proxy).]]></description>
-            <guid>https://lwn.net/Articles/1114412/</guid>
-            <pubDate>Wed, 16 Dec 2026 13:59:48 +0000</pubDate>
-            <dc:creator>jzb</dc:creator>
-        </item>
-        <item>
-            <title>A Gentle Introduction to Xenomai (Sigma Star)</title>
-            <link>https://lwn.net/Articles/1114418/</link>
-            <description><![CDATA[The Sigma Star blog is carrying <a
-href="https://sigma-star.at/blog/2026/12/xenomai-intro/">an article by
-Richard Weinberger</a> about the Xenomai realtime system.
-<p>
-<blockquote class="bq">
-	Xenomai doesn't try to make Linux a realtime kernel. It tames Linux
-	instead. From an application's point of view, it still feels like
-	programming for Linux.
-<p>
-	Xenomai places its own realtime kernel, called Cobalt, inside the
-	Linux kernel and lets it run side by side with Linux.
-<p>
-	Both kernels share the same hardware, so somebody has to decide who
-	gets to handle an interrupt first. That's the job of the interrupt
-	pipeline. It's what makes realtime happen on a Xenomai system.
-</blockquote>]]></description>
-            <guid>https://lwn.net/Articles/1114418/</guid>
-            <pubDate>Wed, 16 Dec 2026 15:07:32 +0000</pubDate>
-            <dc:creator>corbet</dc:creator>
         </item>
     </channel>
 </rss>
