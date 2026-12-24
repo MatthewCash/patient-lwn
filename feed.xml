@@ -8,11 +8,125 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Wed, 23 Dec 2026 23:42:51 +0000</pubDate>
-        <lastBuildDate>Wed, 23 Dec 2026 23:52:47 +0000</lastBuildDate>
+        <pubDate>Thu, 24 Dec 2026 02:04:13 +0000</pubDate>
+        <lastBuildDate>Thu, 24 Dec 2026 04:58:59 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
+        <item>
+            <title>[$] LWN.net Weekly Edition for December 17, 2026</title>
+            <link>https://lwn.net/Articles/1112856/</link>
+            <description><![CDATA[Inside this week's LWN.net Weekly Edition:
+        <p>
+        <ul>
+<li> <a href="https://lwn.net/Articles/1112856/">Front</a>: openSUSE governance; Removing high memory; Python late-bound arguments; BPF cancellation; Correct scheduling for heterogenous systems.
+            <li> <a href="https://lwn.net/Articles/1112858/">Briefs</a>: shadow-utils security; Home Assistant security; OpenWrt security policy; Xenomai explanation; Fedora elections; Kdenlive 26.12; Quote; ...
+            <li> <a href="https://lwn.net/Articles/1112859/">Announcements</a>: Newsletters, conferences, security updates, patches, and more.
+            </ul>]]></description>
+            <guid>https://lwn.net/Articles/1112856/</guid>
+            <pubDate>Thu, 17 Dec 2026 00:15:32 +0000</pubDate>
+            <dc:creator>daroc</dc:creator>
+        </item>
+        <item>
+            <title>[$] Late-bound argument defaults for Python</title>
+            <link>https://lwn.net/Articles/1112333/</link>
+            <description><![CDATA[Argument defaults for Python functions are calculated when the function is
+defined, which can lead to some unexpected behavior at times.  Five years
+ago, Chris Angelico <a href="https://lwn.net/Articles/875441/">proposed</a> a way to
+generate those default values at run time, when the function is called, in
+<a href="https://peps.python.org/pep-0671/">PEP&#160;671</a> ("Syntax for
+late-bound function argument defaults").  There was a lot of discussion at
+the time, along with <a href="https://lwn.net/Articles/904777/">efforts</a> to turn it
+into a more general <a href="https://lwn.net/Articles/904900/">deferred-computation</a>
+scheme, which seemed to derail the PEP.  Now, Angelico is back
+with an updated PEP that he <a
+href="https://discuss.python.org/t/pep-671-syntax-for-late-bound-function-argument-defaults/110297">posted
+for discussion</a> at the end of November.]]></description>
+            <guid>https://lwn.net/Articles/1112333/</guid>
+            <pubDate>Wed, 16 Dec 2026 15:53:02 +0000</pubDate>
+            <dc:creator>jake</dc:creator>
+        </item>
+        <item>
+            <title>[$] Cancellation support in BPF</title>
+            <link>https://lwn.net/Articles/1112695/</link>
+            <description><![CDATA[<p>
+BPF programs can exit abnormally for many reasons: a loop that
+runs too long, a
+recursive function that uses too much stack, or an explicit call to
+<a href="https://lwn.net/Articles/938435/">
+<tt>bpf_throw()</tt></a>. Until now, those eventualities have all been
+implemented in different ways. Now, Kumar Kartikeya Dwivedi has shared
+<a href="https://lwn.net/ml/all/cover.1796099737.git.memxor@gmail.com/">
+a patch set</a> that implements a uniform way for BPF programs to be canceled
+mid-execution. This mechanism includes a way for the kernel to automatically
+release resources held by BPF programs, opening the possibility of such programs
+being canceled in more circumstances than is currently possible, but also
+introduces a security restriction on how such programs can be loaded.
+</p>]]></description>
+            <guid>https://lwn.net/Articles/1112695/</guid>
+            <pubDate>Tue, 15 Dec 2026 14:50:44 +0000</pubDate>
+            <dc:creator>daroc</dc:creator>
+        </item>
+        <item>
+            <title>[$] openSUSE governance referendum 2026</title>
+            <link>https://lwn.net/Articles/1112708/</link>
+            <description><![CDATA[<p>The openSUSE Project has largely retained the same governance model since its
+<a href="https://en.opensuse.org/openSUSE:Guiding_principles">guiding
+principles</a> were <a
+href="https://news.opensuse.org/2007/11/08/opensuse-guiding-principles-take-effect/">adopted</a>
+in 2007, even as the sponsor company behind the project has changed hands
+several times. Now, however, the <a
+href="https://en.opensuse.org/openSUSE:Members">project's membership</a> is
+voting on <a
+href="https://github.com/openSUSE/opensuse-project-documents/blob/62a24658fcbc0e5ae6eaea84a3e2af622834932d/proposals/2026/governance.md">a
+governance proposal</a> that would add two new governing committees as well as
+provide more clarity about the powers of the <a
+href="https://en.opensuse.org/openSUSE:Board">openSUSE board</a>. Some members say the
+proposal would grant the board too much power and weaken the autonomy of
+volunteers, others argue that it is a necessary step to allow contributors
+outside of SUSE to make their voices heard and drive changes. Despite the impact
+that the new governance could have on the project, so far the participation by
+openSUSE members seems subdued.</p>]]></description>
+            <guid>https://lwn.net/Articles/1112708/</guid>
+            <pubDate>Mon, 14 Dec 2026 17:02:34 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
+        <item>
+            <title>[$] Better response time on heterogeneous systems</title>
+            <link>https://lwn.net/Articles/1112689/</link>
+            <description><![CDATA[The Linux CPU scheduler is the result of the work of developers over
+decades, always trying to ensure that the right processes receive the CPU
+time they need without delay.  The <a href="https://lwn.net/Articles/224865/">rotating
+staircase deadline scheduler</a> attempt by Con Kolivas, the <a
+href="https://lwn.net/Articles/230574/">completely fair scheduler</a>, the <a
+href="https://lwn.net/Articles/925371/">EEVDF scheduler</a>, and the <a
+href="https://lwn.net/Articles/922405/">extensible scheduler class</a> all have focus on
+picking the correct task to run.  But <i>how</i> a task runs is also
+important for responsiveness, especially on today's complex CPUs.  <a
+href="https://lwn.net/ml/all/20261126051429.14091-1-qyousef@layalina.io">This series from
+Qais Yousef</a> is aimed at ensuring that latency-sensitive tasks not only
+run quickly, but that they run on the correct CPU, operating at at the
+right frequency as well.]]></description>
+            <guid>https://lwn.net/Articles/1112689/</guid>
+            <pubDate>Fri, 11 Dec 2026 15:04:35 +0000</pubDate>
+            <dc:creator>corbet</dc:creator>
+        </item>
+        <item>
+            <title>[$] Progress in the slow removal of high memory</title>
+            <link>https://lwn.net/Articles/1111617/</link>
+            <description><![CDATA[The Linux kernel has evolved considerably over the years, a process that
+often requires moving beyond core architectural decisions that no longer
+make sense.  Doing so can take a long time; the <a
+href="https://lwn.net/Articles/424657/">removal of the big kernel lock</a> required a
+focused effort over many years.  The high-memory abstraction is another
+aspect of the kernel's design that reflects an earlier era; on current
+systems, it adds considerable complexity without bringing any benefits.
+Removing high memory will be a multi-year task, but it would appear that
+the pace of this work is about to pick up somewhat.]]></description>
+            <guid>https://lwn.net/Articles/1111617/</guid>
+            <pubDate>Thu, 10 Dec 2026 15:17:05 +0000</pubDate>
+            <dc:creator>corbet</dc:creator>
+        </item>
         <item>
             <title>Two stable kernels to spread holiday cheer</title>
             <link>https://lwn.net/Articles/1115828/</link>
@@ -411,125 +525,6 @@ full list of changes.</p>
             <description><![CDATA[Security updates have been issued by <b>AlmaLinux</b> (389-ds-base, cifs-utils, dbus, evince, expat, fontforge, freerdp, gnupg2, grafana, gstreamer1-plugins-bad-free, gstreamer1-plugins-good, httpd:2.4, image-builder, iperf3, kernel, kernel-rt, libreswan, mod_md, mod_security, oci-delta, patch, podman, python-dns, redis:6, rpm, thunderbird, unbound, webkit2gtk3, and xorg-x11-server-Xwayland), <b>Debian</b> (ark, kernel, puppetserver, samba, shadow, and strongswan), <b>Fedora</b> (antiword, compat-gpgme124, dnf5, dnsdist, dokuwiki, httpd, libcdio, libtpms, mariadb-connector-c, NetworkManager-ssh, perl-Error, perl-libnet, polkit, python-soupsieve, python3-docs, python3.14, python3.15, and sgx-pccs), <b>Mageia</b> (admesh, apache, curl, efivar, erlang, freerdp, gdal, libreoffice, mingw-dbus, openexr, packages, python-orjson, sbc, schismtracker, sqlite3, weechat, and xz), <b>Oracle</b> (.NET 11.0, 389-ds-base, cockpit-appstream, emacs, expat, fontforge, freerdp, git-lfs, glib2, glibc, golang, gstreamer1-plugins-bad-free, gstreamer1-plugins-good, httpd:2.4, iperf3, kernel, maven:3.8, mod_md, mod_security, patch, php:8.4, python-dns, redis:6, redis:7, rsyslog, thunderbird, and webkit2gtk3), <b>Red Hat</b> (vim), <b>SUSE</b> (amazon-ecs-init, apache2-mod_auth_mellon, c-ares, containerized-data-importer1.65, containerized-data-importer1.66, cyrus-sasl, dhcp, dnsmasq, expat, firefox, fluidsynth, gcc15, gegl, glib-networking, gpgme, gradle, gradle-bootstrap, grafana, headscale, helm, jfrog-cli, krb5, kubernetes, libgpg-error, libheif, libical, libmupdf28_6, libnetpbm-devel, librecad, librelp, libselinux, libsemanage, libsoup, libstoragemgmt, libtirpc, libvirt, libvisio, mariadb104, net-snmp, nm-configurator, nodejs22, openssh, packagekit, patool, perl-Data-Dump-Streamer, perl-Net-DNS, policycoreutils, poppler, postgresql14, postgresql15, protoc-gen-go-grpc, python-anyio, python-configobj, python-httpx, sdbootutil, sssd, tiff, util-linux, and zstd), and <b>Ubuntu</b> (avahi, commons-text, deepdiff, elfutils, fast-cpp-csv-parser, fex, gdk-pixbuf, gstreamer1.0, jpeg-xl, kernel, libgd2, libgeotiff, libhtml-gumbo-perl, libpgobject-util-dbadmin-perl, libtoxcore, linux, linux-aws, linux-aws-5.4, linux-aws-fips, linux-azure, linux-azure-5.4, linux-bluefield, linux-fips, linux-gcp, linux-gcp-5.4, linux-gcp-fips, linux-hwe-5.4, linux-ibm, linux-ibm-5.4, linux-iot, linux-kvm, linux-oracle, linux-oracle-5.4, linux-xilinx-zynqmp, linux, linux-aws, linux-aws-hwe, linux-azure, linux-azure-4.15, linux-azure-fips, linux-fips, linux-gcp, linux-gcp-4.15, linux-gcp-fips, linux-hwe, linux-kvm, linux-oracle, linux, linux-aws, linux-fips, linux-kvm, linux-lts-xenial, lua-bitop, mawk, neatvnc, node-deep-extend, node-ejs, node-extend, node-getobject, node-growl, node-macaddress, node-mixin-deep, password-store, pkgconf, pydicom, pydrive2, python-idna, python-kafka, python-kdcproxy, python-keystonemiddleware, python-matrix-nio, python-pip, python-semver, python-sh, python-wcmatch, python3.12, recon-ng, redis, rmysql, rope, rrdtool, rsync, ruby-asciidoctor-include-ext, ruby-commonmarker, setuptools, shadow, sssd, tintin++, tomb, tomcat9, tomcat10, tomcat11, uglifyjs, and vim).]]></description>
             <guid>https://lwn.net/Articles/1114731/</guid>
             <pubDate>Thu, 17 Dec 2026 14:07:47 +0000</pubDate>
-            <dc:creator>jzb</dc:creator>
-        </item>
-        <item>
-            <title>[$] LWN.net Weekly Edition for December 10, 2026</title>
-            <link>https://lwn.net/Articles/1111140/</link>
-            <description><![CDATA[Inside this week's LWN.net Weekly Edition:
-        <p>
-        <ul>
-<li> <a href="https://lwn.net/Articles/1111140/">Front</a>: Varlink + systemd; APT repositories; Scatterlist removal; Debating the hierarchical bandwidth server; Publii.
-            <li> <a href="https://lwn.net/Articles/1111142/">Briefs</a>: Bluefin beta; NixOS 26.11; Firefox 162.0; Quotes; ...
-            <li> <a href="https://lwn.net/Articles/1111143/">Announcements</a>: Newsletters, conferences, security updates, patches, and more.
-            </ul>]]></description>
-            <guid>https://lwn.net/Articles/1111140/</guid>
-            <pubDate>Thu, 10 Dec 2026 00:10:15 +0000</pubDate>
-            <dc:creator>jake</dc:creator>
-        </item>
-        <item>
-            <title>[$] More debate around the hierarchical bandwidth server</title>
-            <link>https://lwn.net/Articles/1110599/</link>
-            <description><![CDATA[<p>
-The Linux kernel has supported realtime process scheduling since 1995,
-but it has not been easy to configure realtime processes correctly. The existing
-settings, while functional, make it possible to destabilize a system and add
-undue complexity to the scheduler code. The
-<a href="https://lwn.net/Articles/1024757/">
-hierarchical constant bandwidth server</a> is designed to address that problem.
-The patch series was posted by Yuri Andriaccio, although it contains work from
-Luca Abeni as well, and is now in its
-<a href="https://lwn.net/ml/all/20261109163616.195264-1-yurand2000@gmail.com/">
-seventh revision</a>. It has prompted a lengthy discussion about what the
-user-visible interface for the bandwidth server should look like. There is a
-tradeoff to make between precise control and intuitive clarity; the
-scheduling developers seem to have decided on the former.
-</p>]]></description>
-            <guid>https://lwn.net/Articles/1110599/</guid>
-            <pubDate>Wed, 09 Dec 2026 14:53:50 +0000</pubDate>
-            <dc:creator>daroc</dc:creator>
-        </item>
-        <item>
-            <title>[$] Debian APT may obsolete some repository configurations in 2027</title>
-            <link>https://lwn.net/Articles/1108845/</link>
-            <description><![CDATA[<p>A <a
-href="https://security-tracker.debian.org/tracker/CVE-2026-109518">critical
-security flaw</a> (CVE-2026-109518) was recently discovered in Debian's <a
-href="https://salsa.debian.org/apt-team/apt#apt">Advanced Package Tool</a>
-(APT) that could have allowed the installation of an attacker-controlled
-package, resulting in remote-code execution. While that was <a
-href="https://lwn.net/Articles/1105225/">quickly patched</a>, the
-vulnerability has prompted APT maintainer, Julian Andres Klode, to
-start removing some of APT's support for "<q>legacy repository
-formats</q>". He has <a
-href="https://lwn.net/ml/all/av7_w0YhAlMjzbjL%40jak-t14-g3/">sent a
-notice</a> to Debian's announcement list for developers stating that,
-beginning in&#160;2027, support for some legacy formats may be removed from stable
-versions of Debian. As a result, Debian users&mdash;and owners of Debian package
-repositories&mdash;may need to make some changes to ensure that updates go
-smoothly.</p>]]></description>
-            <guid>https://lwn.net/Articles/1108845/</guid>
-            <pubDate>Tue, 08 Dec 2026 15:00:11 +0000</pubDate>
-            <dc:creator>jzb</dc:creator>
-        </item>
-        <item>
-            <title>[$] A native API for Linux configuration: varlink + systemd</title>
-            <link>https://lwn.net/Articles/1107815/</link>
-            <description><![CDATA[At <a
-href="https://events.linuxfoundation.org/open-source-summit-europe/">Open
-Source Summit Europe</a> 2026, held in Prague, Czechia in October, Lennart
-Poettering gave a presentation on the <a
-href="https://varlink.org/">varlink</a> interprocess-communication
-mechanism and how systemd is using it to provide remote-access APIs for
-controlling Linux systems.  Varlink is fairly minimal, unlike <a
-href="https://en.wikipedia.org/wiki/D-Bus">D-Bus</a>, which
-is effectively being replaced in systemd; existing D-Bus functionality is
-being maintained, but new features are likely to be varlink-only.  Overall,
-he believes that more projects should be considering a move to varlink.]]></description>
-            <guid>https://lwn.net/Articles/1107815/</guid>
-            <pubDate>Mon, 07 Dec 2026 17:36:05 +0000</pubDate>
-            <dc:creator>jake</dc:creator>
-        </item>
-        <item>
-            <title>[$] A step toward scatterlist removal</title>
-            <link>https://lwn.net/Articles/1111121/</link>
-            <description><![CDATA[In order to obtain reasonable performance, devices on a system must be able
-to perform <span class="nobreak">I/O</span> directly to and from system
-memory, without involving the CPU.  Controlling these DMA transfers
-requires a fair amount of infrastructure within the kernel.  One of the
-oldest pieces of this infrastructure is the "scatterlist", which describes
-an <span class="nobreak">I/O</span> transfer in the address spaces seen by
-both the CPU and the device in question.  Scatterlists have been showing
-their age for some time, and various parts of the kernel have been moving
-away from them.  <a
-href="https://lwn.net/ml/all/20261201-dmabuf_shared_buf_v1_xe_rc5-v1-0-b672717c7fc9@nvidia.com">This
-patch series</a> from Alistair Popple is an attempt to move the <a
-href="https://docs.kernel.org/driver-api/dma-buf.html">dma-buf
-subsystem</a> away from scatterlists, but it is meant to have wider
-applicability.]]></description>
-            <guid>https://lwn.net/Articles/1111121/</guid>
-            <pubDate>Fri, 04 Dec 2026 14:51:46 +0000</pubDate>
-            <dc:creator>corbet</dc:creator>
-        </item>
-        <item>
-            <title>[$] Publii: a headless CMS for static web sites</title>
-            <link>https://lwn.net/Articles/1109473/</link>
-            <description><![CDATA[<p><a href="https://en.wikipedia.org/wiki/Static_site_generator">Static-site
-generators</a> have long been popular with some bloggers and web-site
-administrators&mdash;but some non-technical users have tended to prefer <a
-href="https://wordpress.org/">WordPress</a> and other content-management systems
-that offer WYSIWYG editors and push-button publishing. However, the constant
-stream of LLM-discovered security flaws makes static sites more attractive than
-ever. <a href="https://getpublii.com/">Publii</a>, a cross-platform desktop
-application that serves as a <a
-href="https://en.wikipedia.org/wiki/Headless_content_management_system">headless
-content-management system</a> (CMS), offers a compromise: a simple way to manage
-and publish sites without needing to secure a publicly accessible CMS. The <a
-href="https://getpublii.com/blog/release-048.html">most recent feature
-release</a> introduced live site previews, an improved WordPress importer, and
-the ability to work on multiple sites at once.</p>]]></description>
-            <guid>https://lwn.net/Articles/1109473/</guid>
-            <pubDate>Thu, 03 Dec 2026 14:06:59 +0000</pubDate>
             <dc:creator>jzb</dc:creator>
         </item>
     </channel>
