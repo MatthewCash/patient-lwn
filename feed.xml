@@ -8,11 +8,61 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Fri, 25 Dec 2026 10:49:11 +0000</pubDate>
-        <lastBuildDate>Fri, 25 Dec 2026 10:58:31 +0000</lastBuildDate>
+        <pubDate>Fri, 25 Dec 2026 17:25:31 +0000</pubDate>
+        <lastBuildDate>Fri, 25 Dec 2026 17:31:53 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
+        <item>
+            <title>Security updates for Friday</title>
+            <link>https://lwn.net/Articles/1116495/</link>
+            <description><![CDATA[Security updates have been issued by <b>Debian</b> (c-ares), <b>Fedora</b> (cri-tools1.35, cri-tools1.36, deluge, doctl, fastnetmon, helm3, kernel, opentofu, rapidyaml, syncthing, and trafficserver), <b>Mageia</b> (hivex), <b>SUSE</b> (ca-certificates-mozilla, cockpit, cosign, distribution, djvulibre, erlang, ffmpeg-4, firefox, helm, json-glib, kernel, krb5, ldb, samba, sssd, talloc, tevent, libcdio, libraw, librelp, libsndfile, open-vm-tools, perl-Error, php8, rsyslog, samba, shadow, sqlite3, strongswan, tomcat, Trento and related packages, webkit2gtk3, wpa_supplicant, and xdg-desktop-portal), and <b>Ubuntu</b> (expat).]]></description>
+            <guid>https://lwn.net/Articles/1116495/</guid>
+            <pubDate>Fri, 25 Dec 2026 14:24:02 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
+        <item>
+            <title>Anacron backdoor discovered in Debian</title>
+            <link>https://lwn.net/Articles/1116500/</link>
+            <description><![CDATA[<p>Charlie Schaezlein <a
+href="https://lwn.net/ml/all/CAHe7fjLt4GbuJA3_iifaV3HcXJ7fZVisknayqD_0VQ5Doa+E_A@mail.gmail.com/">reported</a>
+a backdoor in <tt>anacron</tt> in Debian packages, affecting versions 2.3-46
+through 2.3-53, that was <a
+href="https://salsa.debian.org/debian/anacron/-/commit/2ae4c0027845700e4ac8a9031c1804a0b318c8eb?pow_referer=https%3A%2F%2Flwn.net%2F">added</a>
+in December 2025 as a <a
+href="https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1120956">bug
+fix</a>. His announcement contains details on the backdoor and a Python script
+to check if <tt>anacron</tt> is vulnerable.</p>
+
+<p>There is an <a
+href="https://launchpad.net/ubuntu/+source/anacron/2.3-50ubuntu1.1">updated
+package for Ubuntu</a>, but no <a
+href="https://www.debian.org/security/#DSAS">Debian Security Advisory</a> (DSA)
+or updated package for Debian as of yet.</p>
+
+<p></p>]]></description>
+            <guid>https://lwn.net/Articles/1116500/</guid>
+            <pubDate>Fri, 25 Dec 2026 17:18:31 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
+        <item>
+            <title>Ruby 4.1 released</title>
+            <link>https://lwn.net/Articles/1116502/</link>
+            <description><![CDATA[<p>As is customary, the <a href="https://www.ruby-lang.org/en/">Ruby project</a>
+has made its annual Christmas release. <a
+href="https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/">Version&#160;4.1.0</a>
+of Ruby is now available. Notable changes in this release include reduced memory
+usage, post-quantum cryptography (PQC) support, better parallel execution, and
+performance improvements for ZJIT, the just-in-time compiler that was introduced
+in Ruby&#160;4.0 as the next generation of YJIT. See the <a
+href="https://docs.ruby-lang.org/en/master/NEWS_md.html"><tt>NEWS</tt></a> file
+for full details.</p>
+
+<p></p>]]></description>
+            <guid>https://lwn.net/Articles/1116502/</guid>
+            <pubDate>Fri, 25 Dec 2026 17:25:31 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
         <item>
             <title>Security updates for Thursday</title>
             <link>https://lwn.net/Articles/1116405/</link>
@@ -487,31 +537,6 @@ if it's something your company would be interested in providing.</p>
 <p></p>]]></description>
             <guid>https://lwn.net/Articles/1115151/</guid>
             <pubDate>Fri, 18 Dec 2026 19:36:24 +0000</pubDate>
-            <dc:creator>jzb</dc:creator>
-        </item>
-        <item>
-            <title>Security updates for Friday</title>
-            <link>https://lwn.net/Articles/1115133/</link>
-            <description><![CDATA[Security updates have been issued by <b>AlmaLinux</b> (cockpit-appstream, freerdp, grafana, kernel, mariadb-devel:10.3, nodejs22, nodejs24, nodejs:22, perl-libwww-perl:6.34, postgresql-odbc, redis:6, and redis:7), <b>Debian</b> (dropbear, libtomcrypt, php8.2, and php8.4), <b>Fedora</b> (certbot, expat, perl-Error, php, php-getid3, proftpd, python-jwcrypto, python-multipart, python-urllib3, python-zstandard, python3.15, rust-serde_json, shadow-utils, sudo, and valkey), <b>Slackware</b> (php), <b>SUSE</b> (acl, attr, aliyun-cli, alloy, amazon-ecs-init, apache-commons-codec, apache2, AppStream, bcel, bind, binutils, busybox, c-ares, ccache, cifs-utils, clamav, container-suseconnect, containerd, cosign, curl, cyrus-sasl, dhcp, diffutils, dnsdist, dnsmasq, dpdk, efivar, emacs, expat, fetchmail, ffmpeg-7, firefox, flatpak, fltk, freeipmi, frr, fuse-overlayfs, gcc13, gcc15, gcc16, gdm, ghostscript, git, glib-networking, gnome-shell, gnutls, go1.26, go1.27, google-extension-manager, google-guest-agent, google-osconfig-agent, govulncheck-vulndb, gpgme, gpsd, grub2, guava, helm, hivex, ImageMagick, iperf, jline3, jsch, kernel, krb5, libass, libblockdev, libfontenc, libgit2, libgpg-error, libheif, libical, libimobiledevice, libjxl, libmodplug, libnfs, libpng16, librelp, libselinux, libsemanage, libslirp, libsolv, libzypp, zypper, libsoup, libtirpc, libX11, libXfont2, libxml2, libXpm, libyang, mtools, net-snmp, nfs-utils, nodejs24, ntfs-3g_ntfsprogs, nvidia-open-driver-G06-signed, openCryptoki, openexr, openjph, openssh, openssl-3, openvpn, p11-kit, PackageKit, parted, patch, perl-Convert-ASN1, perl-DBI, perl-IO-Socket-SSL, perl-Text-CSV_XS, pgvector, policycoreutils, poppler, postgresql, postgresql18, postgresql-jdbc, postgresql14, postgresql15, postgresql16, postgresql17, protoc-gen-go-grpc, python-aiohttp, python-anyio, python-certifi, python-configobj, python-dnspython, python-GitPython, python-hpack, python-httplib2, python-httpx, python-jwcrypto, python-M2Crypto, python-mocket, python-oauthlib, python-Pillow, python-pyasn1, python-ruff, python-scp, python-soupsieve, python-sqlparse, python-tornado6, python-Twisted, python-urllib3_1, python-uv, rabbitmq-server, raptor, re2c, rpcbind, rpm, rust-keylime, rustup, sccache, sdbootutil, shadow, skopeo, speex, sqlite3, squid, sssd, strongswan, stunnel, sudo, swtpm, tomcat, tomcat10, tomcat11, tree-sitter, unbound, valkey, velociraptor, vexctl, virtiofsd, vsftpd, webkit2gtk3, wireshark, wpa_supplicant, xmlgraphics-fop, xmlgraphics-batik, xmlgraphics-commons, apache-pdfbox, apache-pdfbox-jbig2, xrdp, xwayland, zbar, zchunk, zstd, and zvbi), and <b>Ubuntu</b> (curl, dotnet10, dotnet11, game-music-emu, gnuchess, ldb, node-cookie-signature, nvi, openexr, perl, python-muranoclient, python-pylxd, python-rtslib-fb, qt6-base, qtbase-opensource-src, samba, and talloc).]]></description>
-            <guid>https://lwn.net/Articles/1115133/</guid>
-            <pubDate>Fri, 18 Dec 2026 14:20:01 +0000</pubDate>
-            <dc:creator>jzb</dc:creator>
-        </item>
-        <item>
-            <title>Linux Mint 27 released</title>
-            <link>https://lwn.net/Articles/1115134/</link>
-            <description><![CDATA[<p><a href="https://blog.linuxmint.com/?p=5131">Linux Mint 27</a> ("Adrien") has
-been released. This is a long-term-support release that will be updated through
-2031. Notable changes include a new calendar application called "<a
-href="https://github.com/xapp-project/clockenstein#clockenstein">Clockenstein</a>",
-a number of new tools for system administration, resurrection of hibernation
-mode, the Cinnamon&#160;6.8 desktop, and more. See the "<a
-href="https://www.linuxmint.com/rel_adrien_whatsnew.php">New features</a>"
-article for more on this release.</p>
-
-<p></p>]]></description>
-            <guid>https://lwn.net/Articles/1115134/</guid>
-            <pubDate>Fri, 18 Dec 2026 14:35:11 +0000</pubDate>
             <dc:creator>jzb</dc:creator>
         </item>
     </channel>
