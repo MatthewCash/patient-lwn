@@ -8,8 +8,8 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Fri, 25 Dec 2026 21:04:37 +0000</pubDate>
-        <lastBuildDate>Fri, 25 Dec 2026 22:13:02 +0000</lastBuildDate>
+        <pubDate>Sat, 26 Dec 2026 00:08:38 +0000</pubDate>
+        <lastBuildDate>Sat, 26 Dec 2026 02:22:17 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
@@ -494,50 +494,6 @@ important fixes.]]></description>
             <guid>https://lwn.net/Articles/1115166/</guid>
             <pubDate>Sat, 19 Dec 2026 20:00:46 +0000</pubDate>
             <dc:creator>corbet</dc:creator>
-        </item>
-        <item>
-            <title>Nocera: BlueZ news 2026</title>
-            <link>https://lwn.net/Articles/1115151/</link>
-            <description><![CDATA[<p>Bastien Nocera has written a <a
-href="https://www.hadess.net/2026/11/bluez-news-2026.html">blog post</a> about
-some of the things he's been working on for the <a
-href="https://bluez.github.io/">BlueZ</a> Linux Bluetooth stack, as well as
-what's next. He notes the trouble the project has had with the old .org domain
-for the BlueZ project, working to move to the <a
-href="https://mesonbuild.com/">Meson build system</a>, documentation
-improvements, and looking to integrate Rust code. He also hopes to expand the
-"<q>inner maintainer circle</q>" of the project:</p>
-
-<blockquote class="bq">
-<p>If your company is a member of the Bluetooth SIG and you have a vested
-interest in bluez, make yourself known on the <a
-href="https://join.slack.com/t/bluezorg/shared_invite/zt-opurnyz7-QbHRp5mxxezDcQSQrHFybw">BlueZ
-Slack</a>. We're also looking to start a separate meeting and discussion channel
-on that same Slack space for core contributors from the community regardless of
-company affiliation or employment status.</p>
-
-<p>The second one would be to try and modernise our development practices. We've
-had a lot of problems either getting contributions in the first place (setting
-up git-send-email is a bit of a chore, especially if you thought the project's
-presence on GitHub meant you could contribute there) or following-up past the
-first patch submission. It's not uncommon for maintainers to clean up
-contributions before integrating them, but the e-mail review queue makes it more
-difficult to resurface interesting contributions that just need a tiny push
-versus patchsets that require extensive work.</p>
-
-<p>It's not impossible that we switch bluez (just the user-space side) to a
-forge, likely GitHub because of our use of its security advisory handling. We
-might be able to switch to <a
-href="https://gitlab.freedesktop.org/">Freedesktop.org's gitlab instance</a>,
-bringing us closer to related projects like PipeWire, but we would need a
-long-term sponsor for the CI pipeline machines, so don't hesitate to reach out
-if it's something your company would be interested in providing.</p>
-</blockquote>
-
-<p></p>]]></description>
-            <guid>https://lwn.net/Articles/1115151/</guid>
-            <pubDate>Fri, 18 Dec 2026 19:36:24 +0000</pubDate>
-            <dc:creator>jzb</dc:creator>
         </item>
     </channel>
 </rss>
