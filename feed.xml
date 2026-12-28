@@ -8,11 +8,44 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Mon, 28 Dec 2026 07:00:54 +0000</pubDate>
-        <lastBuildDate>Mon, 28 Dec 2026 07:27:10 +0000</lastBuildDate>
+        <pubDate>Mon, 28 Dec 2026 17:24:09 +0000</pubDate>
+        <lastBuildDate>Mon, 28 Dec 2026 18:02:55 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
+        <item>
+            <title>Security updates for Monday</title>
+            <link>https://lwn.net/Articles/1116733/</link>
+            <description><![CDATA[Security updates have been issued by <b>AlmaLinux</b> (valkey), <b>Debian</b> (connman, docker.io, emacs, freeradius, ntfs-3g, and ruby-rack), <b>Fedora</b> (cloud-init, condor, dotnet11.0, erlang, fontforge, forgejo, geany, heimdal, helm, hplip, libspf2, nodejs26, patch, perl-CPAN, perl-Crypt-JWT, perl-CryptX, perl-Template-Toolkit, perl-Text-JSCalendar, perl-Text-JSContact, perl-Text-VCardFast, prusa-slicer, python-discovery, python-linkify-it-py, python-python-multipart, python-python-sbom-backend, python3.16, rabbitmq-server, spamassassin, sstp-client, and suricata), <b>Mageia</b> (eog, hostapd, wpa_supplicant, libgsf, libtomcrypt, memcached, spamassassin, spamassassin-rules, and virtualbox, virtualbox-kvm, kmod-virtualbox), <b>Slackware</b> (bind, floppy, lz4, nethack, and stunnel), <b>SUSE</b> (avahi, ca-certificates-mozilla, cosign, distribution, freerdp, glibc, grub2, ImageMagick, json-glib, kernel, kubernetes, kubernetes-old, kubernetes1.23, kubernetes1.24, ldb, samba, sssd, talloc, tevent, libimobiledevice, librelp, libsndfile, libsoup, open-vm-tools, perl-Net-SSLeay, perl-XML-LibXML, psqlODBC, python-tornado, samba, sssd, talloc, tevent, shadow, spamassassin, strongswan, valkey, wpa_supplicant, and xdg-desktop-portal), and <b>Ubuntu</b> (anacron, php8.1, pillow, sudo, and vim).]]></description>
+            <guid>https://lwn.net/Articles/1116733/</guid>
+            <pubDate>Mon, 28 Dec 2026 14:12:43 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
+        <item>
+            <title>OpenSSH 10.7 released</title>
+            <link>https://lwn.net/Articles/1116736/</link>
+            <description><![CDATA[<a href="https://lwn.net/ml/all/616bb0c7ae99fba7@cvs.openbsd.org">OpenSSH
+10.7</a> has been released with "<q>an unprecedented number of bug
+fixes</q>".
+<p>
+<blockquote class="bq">
+	This release also constitutes the OpenSSH project's initial
+	response to the growing uncertainty about classical cryptography,
+	especially Finite Field cryptography and Elliptic Curve
+	cryptography in 256-bit prime fields. Our focus is to facilitate
+	the move to post-quantum cryptography as quickly as possible, to
+	prefer interim classical algorithms with increased security margin
+	for cases where this is not immediately practical and to accelerate
+	deprecation of classical algorithms, starting with those with the
+	least security margin.
+</blockquote>
+<p>
+The list of changes is long and includes some new cryptographic algorithms,
+along with lots of fixes and general tightening of security.]]></description>
+            <guid>https://lwn.net/Articles/1116736/</guid>
+            <pubDate>Mon, 28 Dec 2026 15:12:20 +0000</pubDate>
+            <dc:creator>corbet</dc:creator>
+        </item>
         <item>
             <title>Security updates for Friday</title>
             <link>https://lwn.net/Articles/1116495/</link>
@@ -407,32 +440,6 @@ fixes for vulnerabilities in several other components; see the release notes for
 a full list. Updating is strongly recommended.</p>]]></description>
             <guid>https://lwn.net/Articles/1115634/</guid>
             <pubDate>Mon, 21 Dec 2026 19:48:17 +0000</pubDate>
-            <dc:creator>jzb</dc:creator>
-        </item>
-        <item>
-            <title>Security updates for Monday</title>
-            <link>https://lwn.net/Articles/1115619/</link>
-            <description><![CDATA[Security updates have been issued by <b>AlmaLinux</b> (php, php:7.4, and php:8.3), <b>Debian</b> (bubblewrap, chromium, davical, expat, fastnetmon, flatpak, ruby-graphql, symfony, and wordpress), <b>Fedora</b> (antiword, chromium, composer, dropbear, goaccess, golang, gosec, grub2, httpd, id3lib, kernel, knot, libcdio, mingw-djvulibre, moby-engine, NetworkManager, nextcloud, nginx, nginx-mod-brotli, nginx-mod-fancyindex, nginx-mod-headers-more, nginx-mod-js-challenge, nginx-mod-modsecurity, nginx-mod-naxsi, nginx-mod-vts, nodejs-cssnano, nodejs-cssnano-preset-advanced, perl-CPAN-Meta-YAML, perl-File-Path, perl-YAML-Tiny, pie, postgresql-odbc, python-urllib3, python-zstandard, python3.14, rclone, shadow-utils, staticcheck, and valgrind), <b>Mageia</b> (cups, libass, nginx, packages, perl-Email-Address-XS, php8.5, php8.4, postgis, re2c, samba, shadow-utils, smb4k, suricata, tomcat, and unbound), <b>Oracle</b> (evince, freerdp, glibc, go-toolset:ol8, grafana, kernel, kernel-uek, libreswan, libxml2, mod_security, postgresql-odbc, thunderbird, and tigervnc), <b>Red Hat</b> (kernel, kernel-rt, and samba), <b>Slackware</b> (kernel, krb5, and proftpd), <b>SUSE</b> (apache2, apache2-mod_auth_mellon, appstream, aws-nitro-enclaves-binaryblobs-upstream, c-ares, ccache, chromium, chromium-builddeps-crubit-20261030,, clamav, cockpit, coredns, criu, cups-filters, dhcp, dnsdist, dnsmasq, dpkg, emacs, erlang26, expat, ffmpeg-7, firefox, fltk, fluidsynth, frr, gcc15, gdm, gh, git-annex, glib-networking, glibc, gnome-podcasts, go-containerregistry, go1.26, go1.27, google-extension-manager, google-guest-agent, google-guest-agent, govulncheck-vulndb, gpgme, grub2, hashcat, helm, hivex, ImageMagick, imagemagick, iperf, json-glib, jupyter-nbconvert, kernel, keylime, krb5, libblockdev, libgpg-error, libheif, libical, libimobiledevice, libjxl, libmediainfo, librelp, libreoffice, libselinux, libsemanage, libsoup, libsoup2, libssh, libtirpc, libvirt, libvisio, libxfont2, libxls, libyang, mbedtls, minisat, ModemManager, net-snmp, netpbm, nginx, nm-configurator, ntfs-3g_ntfsprogs, nvidia-open-driver-g06-signed, openCryptoki, opencryptoki, openexr, openssh, openssl-3, openvpn, p11-kit, PackageKit, perl-convert-asn1, perl-cpanel-json-xs, perl-mime-tools, perl-spreadsheet-xlsx, perl-xml-libxml, php7, php8, policycoreutils, poppler, poppler, poppler-qt, poppler-qt5, postgresql-jdbc, postgresql16, postgresql17, protoc-gen-go-grpc, psqlodbc, putty, python-aiohttp, python-asyncssh, python-Authlib, python-authlib, python-configobj, python-django, python-feedparser, python-fsspec, python-graphql-core, python-httpx, python-Markdown, python-mistune, python-orjson, python-Pillow, python-pillow, python-pymongo, python-pypdf, python-reportlab, python-ruff, python-scp, python-tornado6, python-vobject, python-weasyprint, python310, python313-asyncssh, python313-nibabel, python313-PyMuPDF, python313-social-auth-core, raptor, re2c, rpm, rsyslog, rubygem-rails-html-sanitizer, samba, selinux-sandbox, shadow, shadowsocks-rust, shadowsocks-libev, spice, sqlmap, sssd, stgit, strongswan, sudo, thrift, tomcat, tomcat10, tomcat11, tree-sitter, trento and related packages, trivy, util-linux, vlc, xen, xmlgraphics-fop, xmlgraphics-batik,, xrdp, and zstd), and <b>Ubuntu</b> (krb5).]]></description>
-            <guid>https://lwn.net/Articles/1115619/</guid>
-            <pubDate>Mon, 21 Dec 2026 14:15:50 +0000</pubDate>
-            <dc:creator>jzb</dc:creator>
-        </item>
-        <item>
-            <title>Darktable 5.8.0 released</title>
-            <link>https://lwn.net/Articles/1115620/</link>
-            <description><![CDATA[<a
-href="https://github.com/darktable-org/darktable/releases/tag/release-5.8.0">Version
-5.8.0</a> of the <a href="https://www.darktable.org/">Darktable</a> digital
-light table and darkroom has been released. Notable changes in this release
-include a analog-film simulation tone mapper to give photos the look of real
-film, a long list of user-experience improvements, as well as support for
-Wayland's <a
-href="https://wayland.app/protocols/color-management-v1">color-management
-protocol</a>. See the release notes for a full list of changes.</p>
-
-<p></p>]]></description>
-            <guid>https://lwn.net/Articles/1115620/</guid>
-            <pubDate>Mon, 21 Dec 2026 14:25:28 +0000</pubDate>
             <dc:creator>jzb</dc:creator>
         </item>
     </channel>
