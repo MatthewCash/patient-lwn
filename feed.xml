@@ -8,11 +8,54 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Wed, 30 Dec 2026 10:42:46 +0000</pubDate>
-        <lastBuildDate>Wed, 30 Dec 2026 10:44:57 +0000</lastBuildDate>
+        <pubDate>Wed, 30 Dec 2026 16:40:31 +0000</pubDate>
+        <lastBuildDate>Wed, 30 Dec 2026 18:08:28 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
+        <item>
+            <title>Security updates for Wednesday</title>
+            <link>https://lwn.net/Articles/1117027/</link>
+            <description><![CDATA[Security updates have been issued by <b>Debian</b> (exim4, ruby-mustache, and samba), <b>Fedora</b> (baresip, buildstream, libdigidocpp, libre, perl-Cache-Cache, proftpd, prometheus-podman-exporter, prosody, qdigidoc, relval, and seamonkey), <b>Gentoo</b> (glibc), <b>Mageia</b> (aide, armagetron, graphicsmagick, imagemagick, oath-toolkit, openssl, plexus-utils, webkit2, and zoneminder), <b>Slackware</b> (glibc and openssh), <b>SUSE</b> (blosc2-devel, chromedriver, corepack24, cpp7, dcmtk, glibc, grub2, helm, kernel, kubernetes1.24, kubernetes1.27, kubernetes1.28, kyverno, minidlna, openssh, perl, perl-timedate, perl-yaml-tiny, python-opentelemetry-api, python-urllib3, python-urllib3_1, and python313-pydantic-settings), and <b>Ubuntu</b> (condor, cryptsetup, sqlite3, and ukui-control-center).]]></description>
+            <guid>https://lwn.net/Articles/1117027/</guid>
+            <pubDate>Wed, 30 Dec 2026 13:50:41 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
+        <item>
+            <title>Three stable kernels for Wednesday</title>
+            <link>https://lwn.net/Articles/1117028/</link>
+            <description><![CDATA[<p>Greg Kroah-Hartman has announced the release of the <a
+href="https://lwn.net/Articles/1117029/">6.12.124</a>, <a
+href="https://lwn.net/Articles/1117030/">6.6.167</a>, and <a
+href="https://lwn.net/Articles/1117031/">6.1.197</a> stable kernels. He has also <a
+href="https://lwn.net/ml/all/2026123052-passably-asleep-5e84@gregkh/">explained</a>
+why there was no -rc announcement ahead of their release:</p>
+
+<blockquote class="bq">
+<p>I was trying to take it a bit easy over the holiday break, but the
+constant "why isn't this CVE fix in this older LTS kernel release yet"
+emails finally wore me down.  These releases all contain a few handfuls
+of known kernel bugfixes that have all been in newer kernel releases
+(i.e. 6.18.y and newer) and so users of those kernels have benefited
+from those fixes.  But for those odd users who still rely on the older
+LTS releases for some reason, here's some releases for these issues that
+you are now free to upgrade to in order to feel better (you can just
+ignore the other few hundred unfixed CVEs in those trees for some reason
+just fine allowing yourself to stick to these old kernel trees, so hey,
+whatever makes you sleep better...)</p>
+
+<p>Anyway, that's why these are out, and yes, anyone still using these LTS
+kernels should update in order to get these fixes.  Normal -rc stable
+release cycles will resume next week when we start to dig out under the
+huge onslaught of the -rc1 merge window (I count over 2500 cc: stable
+patches so far in that release, with I'm sure more to come...)</p>
+</blockquote>
+
+<p></p>]]></description>
+            <guid>https://lwn.net/Articles/1117028/</guid>
+            <pubDate>Wed, 30 Dec 2026 13:59:55 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
         <item>
             <title>Security updates for Tuesday</title>
             <link>https://lwn.net/Articles/1116900/</link>
