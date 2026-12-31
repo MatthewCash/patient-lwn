@@ -8,11 +8,47 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Thu, 31 Dec 2026 11:55:54 +0000</pubDate>
-        <lastBuildDate>Thu, 31 Dec 2026 11:57:57 +0000</lastBuildDate>
+        <pubDate>Thu, 31 Dec 2026 18:46:03 +0000</pubDate>
+        <lastBuildDate>Thu, 31 Dec 2026 19:37:15 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
+        <item>
+            <title>Rust version 1.101.0 released</title>
+            <link>https://lwn.net/Articles/1116414/</link>
+            <description><![CDATA[<p>
+The Rust project has <a href="https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/">announced</a> version 1.101.0 of the language. Notable changes include 
+<a href="https://rust-lang.github.io/rfcs//2412-optimize-attr.html">
+new annotations</a> to change the compiler's optimization settings on a per-function basis and a new <a href="https://doc.rust-lang.org/std/sync/struct.SyncView.html"><tt>SyncView</tt></a> wrapper type for data that is sent to multiple threads, but only becomes readable when a single reference to it remains. Additionally, the <tt>cargo</tt> build tool now fetches remote repositories using Git's command-line tools, and so respects the users global Git configuration.
+</p>]]></description>
+            <guid>https://lwn.net/Articles/1116414/</guid>
+            <pubDate>Thu, 24 Dec 2026 16:03:22 +0000</pubDate>
+            <dc:creator>daroc</dc:creator>
+        </item>
+        <item>
+            <title>Security updates for Thursday</title>
+            <link>https://lwn.net/Articles/1117143/</link>
+            <description><![CDATA[Security updates have been issued by <b>Debian</b> (activemq, ark, collectd, imagemagick, kernel, and wpa), <b>Fedora</b> (fltk, lemonldap-ng, libgit2, libmodsecurity, limnoria, mariadb-connector-c, micropython, mod_security, nginx-mod-modsecurity, perl-Email-MIME-ContentType, perl-Email-Simple, podman-tui, and vyper), <b>Gentoo</b> (Portage), <b>Mageia</b> (inih, jxrlib, kernel, and openvpn), <b>Slackware</b> (libvncserver and rsync), <b>SUSE</b> (amazon-ecs-init, axis, diffutils, gimp, grub2, gtk-vnc, haproxy, krb5, kubernetes1.23, kubernetes1.25, kubernetes1.26, ldb, samba, sssd, talloc, tevent, libQt6Pdf6, libsdb2_6_2, perl-Net-SSLeay, psqlODBC, python-soupsieve, rsyslog, sccache, sqlite3, tekton-cli, valkey, wpa_supplicant, xmlgraphics-batik, and xmlgraphics-fop), and <b>Ubuntu</b> (graphviz, libbluray, libtirpc, linux-realtime, linux-realtime-7.0, ocaml-cry, liquidsoap, and sox).]]></description>
+            <guid>https://lwn.net/Articles/1117143/</guid>
+            <pubDate>Thu, 31 Dec 2026 14:03:58 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
+        <item>
+            <title>Niri 26.12 released</title>
+            <link>https://lwn.net/Articles/1117144/</link>
+            <description><![CDATA[<p><a href="https://github.com/niri-wm/niri/releases/tag/v26.12">Version
+26.12</a> of the <a href="https://github.com/niri-wm/niri#readme">niri</a>
+scrollable-tiling Wayland compositor has been released. Some of the notable
+changes in this release include new keybinding features for creating shortcuts,
+addition of remote access features, enhancements for ultra-wide monitors, and
+many other improvements. LWN <a
+href="https://lwn.net/Articles/1025866/">covered</a> niri in July 2025.</p>
+
+<p></p>]]></description>
+            <guid>https://lwn.net/Articles/1117144/</guid>
+            <pubDate>Thu, 31 Dec 2026 14:17:58 +0000</pubDate>
+            <dc:creator>jzb</dc:creator>
+        </item>
         <item>
             <title>Security updates for Wednesday</title>
             <link>https://lwn.net/Articles/1117027/</link>
@@ -164,30 +200,6 @@ for full details.</p>
 <p></p>]]></description>
             <guid>https://lwn.net/Articles/1116502/</guid>
             <pubDate>Fri, 25 Dec 2026 17:25:31 +0000</pubDate>
-            <dc:creator>jzb</dc:creator>
-        </item>
-        <item>
-            <title>Security updates for Thursday</title>
-            <link>https://lwn.net/Articles/1116405/</link>
-            <description><![CDATA[Security updates have been issued by <b>AlmaLinux</b> (grub2, kernel, net-snmp, nodejs:22, nss, and valkey), <b>Debian</b> (haproxy, spip, sssd, and sudo), <b>Fedora</b> (apptainer, asnmap, chromium, firefox, gopls, hplip, id3lib, libgit2_1.9, msgpack-c, nbdkit, NetworkManager-ssh, perl-Authen-WebAuthn, perl-Clone, perl-CryptX, pgadmin4, realmd, sstp-client, wasmedge, and wildmidi), <b>Mageia</b> (libgsasl, patool, and unshield), <b>Oracle</b> (container-tools:ol8, criu, glibc, grafana, grafana-pcp, grub2, gstreamer1, hplip, httpd:2.4, kernel, libtalloc, net-snmp, NetworkManager, nodejs24, nodejs26, nodejs:22, nodejs:24, nodejs:26, nss, oci-delta, php, php8.4, php:7.4, php:8.2, php:8.3, redis, redis:6, samba, shadow-utils, speech-tools, sqlite, sssd, tuned, and valkey), <b>SUSE</b> (cloud-init, ffmpeg-4, gpgme, hawk-apiserver, openssl-certs, perl, perl-Error, perl-File-Path, perl-MIME-Base32, perl-URI, perl-TimeDate, prometheus-ha_cluster_exporter, python-Markdown, python-python-multipart, python312, python39.SUSE_SLE-15-SP3_Update, and xen), and <b>Ubuntu</b> (glibc, kernel, libheif, linux, linux-aws, linux-aws-hwe, linux-azure, linux-azure-4.15, linux-fips, linux-gcp, linux-gcp-4.15, linux-gcp-fips, linux-hwe, linux-kvm, linux-oracle, linux, linux-aws, linux-azure, linux-azure-6.8, linux-azure-fde, linux-azure-fde-6.8, linux-azure-fips, linux-gcp, linux-gcp-6.8, linux-gcp-fips, linux-gke, linux-gkeop, linux-lowlatency, linux-nvidia, linux-nvidia-lowlatency, linux-oracle-6.8, linux, linux-aws, linux-fips, linux-kvm, linux-lts-xenial, linux, linux-aws-5.4, linux-aws-fips, linux-azure-5.4, linux-bluefield, linux-gcp, linux-gcp-fips, linux-iot, linux-oracle-5.4, linux-raspi-5.4, linux-xilinx-zynqmp, linux, linux-aws-fips, linux-azure, linux-azure-5.15, linux-azure-fips, linux-fips, linux-gcp, linux-gcp-fips, linux-gkeop, linux-ibm, linux-ibm-5.15, linux-lowlatency-hwe-5.15, linux-nvidia, linux-oracle, linux-oracle-5.15, linux, linux-azure, linux-gcp, linux-gcp-7.0, linux-gke, linux-oem-7.0, linux-oracle-7.0, linux, linux-gcp, linux-oem-7.3, linux-aws, linux-azure, linux-fips, linux-gcp-5.4, linux-hwe-5.4, linux-ibm, linux-ibm-5.4, linux-kvm, linux-oracle, linux-raspi, linux-aws, linux-azure-fde, linux-gke, linux-kvm, linux-lowlatency, linux-aws-5.15, linux-gcp-5.15, linux-hwe-5.15, linux-aws-6.8, linux-aws-fips, linux-fips, linux-ibm, linux-ibm-6.8, linux-oracle, linux-aws-fips, linux-azure, linux-azure-fips, linux-azure-7.0, linux-azure-fde, linux-azure-fde-7.0, linux-ibm, linux-azure-fde-5.15, linux-intel-iot-realtime, linux-realtime, linux-azure-fips, linux-hwe-6.8, linux-lowlatency-hwe-6.8, linux-hwe-7.0, linux-nvidia, linux-nvidia-7.0, linux-nvidia-6.8, linux-nvidia-tegra, linux-nvidia-tegra, linux-nvidia-tegra-5.15, linux-nvidia-tegra-igx, linux-oracle, linux-vmware, linux-raspi, linux-realtime, linux-realtime-6.8, linux-vmware, linux-xilinx, linux-xilinx-zynqmp, and php7.0, php7.2, php7.4).]]></description>
-            <guid>https://lwn.net/Articles/1116405/</guid>
-            <pubDate>Thu, 24 Dec 2026 14:03:54 +0000</pubDate>
-            <dc:creator>jzb</dc:creator>
-        </item>
-        <item>
-            <title>GNU coreutils 9.13 released</title>
-            <link>https://lwn.net/Articles/1116407/</link>
-            <description><![CDATA[<p><a
-href="https://lists.gnu.org/archive/html/info-gnu/2026-12/msg00009.html">Version
-9.13</a> of GNU coreutils has been released with 450 commits by 25 people since
-the last release. Notable changes include performance improvements for several
-utilities, addition of a <tt>-q</tt> (quiet) option for <tt>timeout</tt>, the
-ability to save and restore speeds with <tt>stty -g</tt>, and more. See the
-announcement for a full list of changes.</p>
-
-<p></p>]]></description>
-            <guid>https://lwn.net/Articles/1116407/</guid>
-            <pubDate>Thu, 24 Dec 2026 14:25:36 +0000</pubDate>
             <dc:creator>jzb</dc:creator>
         </item>
         <item>
