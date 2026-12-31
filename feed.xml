@@ -8,8 +8,8 @@
         listing all articles which are posted to the site front page.</description>
         <language>en-us</language>
         <webMaster>lwn@lwn.net</webMaster>
-        <pubDate>Thu, 31 Dec 2026 01:44:52 +0000</pubDate>
-        <lastBuildDate>Thu, 31 Dec 2026 03:55:00 +0000</lastBuildDate>
+        <pubDate>Thu, 31 Dec 2026 11:55:54 +0000</pubDate>
+        <lastBuildDate>Thu, 31 Dec 2026 11:57:57 +0000</lastBuildDate>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <atom:link href="https://lwn.net/headlines/rss" rel="self" type="application/rss+xml">
         </atom:link>
@@ -201,120 +201,6 @@ new annotations</a> to change the compiler's optimization settings on a per-func
             <guid>https://lwn.net/Articles/1116414/</guid>
             <pubDate>Thu, 24 Dec 2026 16:03:22 +0000</pubDate>
             <dc:creator>daroc</dc:creator>
-        </item>
-        <item>
-            <title>[$] LWN.net Weekly Edition for December 17, 2026</title>
-            <link>https://lwn.net/Articles/1112856/</link>
-            <description><![CDATA[Inside this week's LWN.net Weekly Edition:
-        <p>
-        <ul>
-<li> <a href="https://lwn.net/Articles/1112856/">Front</a>: openSUSE governance; Removing high memory; Python late-bound arguments; BPF cancellation; Correct scheduling for heterogenous systems.
-            <li> <a href="https://lwn.net/Articles/1112858/">Briefs</a>: shadow-utils security; Home Assistant security; OpenWrt security policy; Xenomai explanation; Fedora elections; Kdenlive 26.12; Quote; ...
-            <li> <a href="https://lwn.net/Articles/1112859/">Announcements</a>: Newsletters, conferences, security updates, patches, and more.
-            </ul>]]></description>
-            <guid>https://lwn.net/Articles/1112856/</guid>
-            <pubDate>Thu, 17 Dec 2026 00:15:32 +0000</pubDate>
-            <dc:creator>daroc</dc:creator>
-        </item>
-        <item>
-            <title>[$] Late-bound argument defaults for Python</title>
-            <link>https://lwn.net/Articles/1112333/</link>
-            <description><![CDATA[Argument defaults for Python functions are calculated when the function is
-defined, which can lead to some unexpected behavior at times.  Five years
-ago, Chris Angelico <a href="https://lwn.net/Articles/875441/">proposed</a> a way to
-generate those default values at run time, when the function is called, in
-<a href="https://peps.python.org/pep-0671/">PEP&#160;671</a> ("Syntax for
-late-bound function argument defaults").  There was a lot of discussion at
-the time, along with <a href="https://lwn.net/Articles/904777/">efforts</a> to turn it
-into a more general <a href="https://lwn.net/Articles/904900/">deferred-computation</a>
-scheme, which seemed to derail the PEP.  Now, Angelico is back
-with an updated PEP that he <a
-href="https://discuss.python.org/t/pep-671-syntax-for-late-bound-function-argument-defaults/110297">posted
-for discussion</a> at the end of November.]]></description>
-            <guid>https://lwn.net/Articles/1112333/</guid>
-            <pubDate>Wed, 16 Dec 2026 15:53:02 +0000</pubDate>
-            <dc:creator>jake</dc:creator>
-        </item>
-        <item>
-            <title>[$] Cancellation support in BPF</title>
-            <link>https://lwn.net/Articles/1112695/</link>
-            <description><![CDATA[<p>
-BPF programs can exit abnormally for many reasons: a loop that
-runs too long, a
-recursive function that uses too much stack, or an explicit call to
-<a href="https://lwn.net/Articles/938435/">
-<tt>bpf_throw()</tt></a>. Until now, those eventualities have all been
-implemented in different ways. Now, Kumar Kartikeya Dwivedi has shared
-<a href="https://lwn.net/ml/all/cover.1796099737.git.memxor@gmail.com/">
-a patch set</a> that implements a uniform way for BPF programs to be canceled
-mid-execution. This mechanism includes a way for the kernel to automatically
-release resources held by BPF programs, opening the possibility of such programs
-being canceled in more circumstances than is currently possible, but also
-introduces a security restriction on how such programs can be loaded.
-</p>]]></description>
-            <guid>https://lwn.net/Articles/1112695/</guid>
-            <pubDate>Tue, 15 Dec 2026 14:50:44 +0000</pubDate>
-            <dc:creator>daroc</dc:creator>
-        </item>
-        <item>
-            <title>[$] openSUSE governance referendum 2026</title>
-            <link>https://lwn.net/Articles/1112708/</link>
-            <description><![CDATA[<p>The openSUSE Project has largely retained the same governance model since its
-<a href="https://en.opensuse.org/openSUSE:Guiding_principles">guiding
-principles</a> were <a
-href="https://news.opensuse.org/2007/11/08/opensuse-guiding-principles-take-effect/">adopted</a>
-in 2007, even as the sponsor company behind the project has changed hands
-several times. Now, however, the <a
-href="https://en.opensuse.org/openSUSE:Members">project's membership</a> is
-voting on <a
-href="https://github.com/openSUSE/opensuse-project-documents/blob/62a24658fcbc0e5ae6eaea84a3e2af622834932d/proposals/2026/governance.md">a
-governance proposal</a> that would add two new governing committees as well as
-provide more clarity about the powers of the <a
-href="https://en.opensuse.org/openSUSE:Board">openSUSE board</a>. Some members say the
-proposal would grant the board too much power and weaken the autonomy of
-volunteers, others argue that it is a necessary step to allow contributors
-outside of SUSE to make their voices heard and drive changes. Despite the impact
-that the new governance could have on the project, so far the participation by
-openSUSE members seems subdued.</p>]]></description>
-            <guid>https://lwn.net/Articles/1112708/</guid>
-            <pubDate>Mon, 14 Dec 2026 17:02:34 +0000</pubDate>
-            <dc:creator>jzb</dc:creator>
-        </item>
-        <item>
-            <title>[$] Better response time on heterogeneous systems</title>
-            <link>https://lwn.net/Articles/1112689/</link>
-            <description><![CDATA[The Linux CPU scheduler is the result of the work of developers over
-decades, always trying to ensure that the right processes receive the CPU
-time they need without delay.  The <a href="https://lwn.net/Articles/224865/">rotating
-staircase deadline scheduler</a> attempt by Con Kolivas, the <a
-href="https://lwn.net/Articles/230574/">completely fair scheduler</a>, the <a
-href="https://lwn.net/Articles/925371/">EEVDF scheduler</a>, and the <a
-href="https://lwn.net/Articles/922405/">extensible scheduler class</a> all have focus on
-picking the correct task to run.  But <i>how</i> a task runs is also
-important for responsiveness, especially on today's complex CPUs.  <a
-href="https://lwn.net/ml/all/20261126051429.14091-1-qyousef@layalina.io">This series from
-Qais Yousef</a> is aimed at ensuring that latency-sensitive tasks not only
-run quickly, but that they run on the correct CPU, operating at at the
-right frequency as well.]]></description>
-            <guid>https://lwn.net/Articles/1112689/</guid>
-            <pubDate>Fri, 11 Dec 2026 15:04:35 +0000</pubDate>
-            <dc:creator>corbet</dc:creator>
-        </item>
-        <item>
-            <title>[$] Progress in the slow removal of high memory</title>
-            <link>https://lwn.net/Articles/1111617/</link>
-            <description><![CDATA[The Linux kernel has evolved considerably over the years, a process that
-often requires moving beyond core architectural decisions that no longer
-make sense.  Doing so can take a long time; the <a
-href="https://lwn.net/Articles/424657/">removal of the big kernel lock</a> required a
-focused effort over many years.  The high-memory abstraction is another
-aspect of the kernel's design that reflects an earlier era; on current
-systems, it adds considerable complexity without bringing any benefits.
-Removing high memory will be a multi-year task, but it would appear that
-the pace of this work is about to pick up somewhat.]]></description>
-            <guid>https://lwn.net/Articles/1111617/</guid>
-            <pubDate>Thu, 10 Dec 2026 15:17:05 +0000</pubDate>
-            <dc:creator>corbet</dc:creator>
         </item>
     </channel>
 </rss>
